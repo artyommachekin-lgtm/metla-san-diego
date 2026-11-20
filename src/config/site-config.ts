@@ -156,7 +156,7 @@ export const SITE_CONFIG = {
         bbb: "https://www.bbb.org/us/ca/san-diego/profile/house-cleaning/metla-house-cleaning-san-diego-1126-1000113404", // Verified A+ Accredited
         facebook: "https://www.facebook.com/metlacleanteam", // Verified Metla House Cleaning San Diego
         // yelp: "",
-        // instagram: "",
+        instagram: "https://www.instagram.com/metlahousecleaning",
     },
 
     // ============================================
@@ -193,7 +193,7 @@ export const SITE_CONFIG = {
     socialProof: {
         aggregateRating: {
             ratingValue: "4.9",
-            ratingCount: "248",
+            ratingCount: "282",
         },
         foundingDate: "2023",
         employeeCount: {

@@ -53,8 +53,8 @@ const ScrippsRanchDeepCleanPage: React.FC = () => {
             answer: "Yes. For larger homes in Stonebridge Estates and similar neighborhoods, we allocate additional time so our team can work through every room systematically. A 5,000 sq ft home typically takes a full day depending on condition — we assess scope during booking and plan accordingly."
         },
         {
-            question: "Are your Scripps Ranch cleaners background-checked and insured?",
-            answer: "Every member of our Scripps Ranch cleaning team is background-checked, fully insured, and experienced with executive-level homes. We understand the care required for premium finishes, and we carry full liability coverage for your peace of mind."
+            question: "Are your Scripps Ranch cleaners insured?",
+            answer: "Yes. Metla is licensed, bonded and insured, and our Scripps Ranch team is experienced with executive-level homes. We understand the care required for premium finishes, and we carry full liability coverage for your peace of mind."
         }
     ];
 
@@ -92,7 +92,7 @@ const ScrippsRanchDeepCleanPage: React.FC = () => {
                 description="Real before-and-after results from a professional deep clean in Scripps Ranch (92131). Room-by-room walkthrough covering master bedroom, marble bathroom vanity, jetted bathtub, and breakfast nook."
                 slug="deep-cleaning-scripps-ranch-before-after"
                 datePublished="2026-03-06"
-                dateModified="2026-03-06"
+                dateModified="2026-11-20"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"

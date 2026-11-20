@@ -100,7 +100,7 @@ const LaJollaCondoCleaningPage: React.FC = () => {
                 description="A practical guide to apartment and condo cleaning in La Jolla — covering high-rise logistics, beachfront salt and sand challenges, compact layout strategies, UCSD turnover, and sub-neighborhood differences from Bird Rock to UTC."
                 slug="la-jolla-condo-cleaning-guide"
                 datePublished="2026-05-02"
-                dateModified="2026-05-02"
+                dateModified="2026-11-20"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -204,7 +204,7 @@ const LaJollaCondoCleaningPage: React.FC = () => {
                                 <KeyRound className="w-6 h-6 text-teal-600 flex-shrink-0 mt-1" />
                                 <div>
                                     <h3 className="font-bold text-slate-900">Building access and vendor registration</h3>
-                                    <p className="text-slate-600 text-sm">Many La Jolla condo buildings require vendors to be registered before entering. This means providing insurance certificates, business licenses, and sometimes a background check confirmation to the property management office. We handle this paperwork before your first appointment so there are no delays at the front desk.</p>
+                                    <p className="text-slate-600 text-sm">Many La Jolla condo buildings require vendors to be registered before entering. This means providing insurance certificates and business licenses to the property management office. We handle this paperwork before your first appointment so there are no delays at the front desk.</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg">

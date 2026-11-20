@@ -20,7 +20,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 
   const title = LOCATION_TITLE_OVERRIDES[params.slug]
     || `Top-Rated House Cleaning in ${location.name}, San Diego | Professional Cleaning Services`;
-  const description = location.metaDescription || `Professional house cleaning and maid services in ${location.name}, San Diego. ${location.description} Insured, background-checked cleaners. Book today!`;
+  const description = location.metaDescription || `Professional house cleaning and maid services in ${location.name}, San Diego. ${location.description} Licensed, bonded and insured.`;
 
   return {
     title,

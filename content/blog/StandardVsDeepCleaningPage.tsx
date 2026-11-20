@@ -57,7 +57,7 @@ const StandardVsDeepCleaningPage: React.FC = () => {
                 description="Compare standard and deep cleaning services in San Diego. Learn what each includes, pricing differences, and which option fits your home."
                 slug="standard-vs-deep-cleaning-san-diego"
                 datePublished="2026-03-11"
-                dateModified="2026-03-11"
+                dateModified="2026-11-20"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -349,7 +349,7 @@ const StandardVsDeepCleaningPage: React.FC = () => {
                         <div className="bg-teal-700 text-white p-8 rounded-xl my-10 text-center not-prose">
                             <h3 className="text-2xl font-bold mb-3">Ready to Book?</h3>
                             <p className="text-teal-100 mb-2">
-                                Whether you need a one-time deep clean or recurring standard service, {COMPANY_NAME} serves homes across San Diego County with insured, vetted cleaning professionals.
+                                Whether you need a one-time deep clean or recurring standard service, {COMPANY_NAME} serves homes across San Diego County with licensed, bonded and insured cleaning professionals.
                             </p>
                             <p className="text-teal-200 mb-6">
                                 Call us at <strong>{PHONE_NUMBER}</strong> or book online.

@@ -50,7 +50,7 @@ function HillcrestApartmentDeepCleanPageInner() {
         },
         {
             question: "Can you clean original hardwood and vintage tile safely?",
-            answer: "Yes. We use proven all-purpose products and microfiber techniques on original hardwood and vintage tile across Hillcrest. For specialty surface care — pH-neutral wood treatments, marble-safe polishing, or grout restoration — let us know at booking and we will bring the right products. Standard cleaning uses safe products that work across most surfaces, but specialty treatments are available on request."
+            answer: "Yes. We use proven all-purpose products and microfiber techniques on original hardwood and vintage tile across Hillcrest. Specialty surface care — wood treatments, marble polishing, or grout restoration — is an add-on: request it at booking. Standard cleaning uses safe all-purpose products that work across most surfaces."
         },
         {
             question: "Do you clean studio apartments and small one-bedrooms?",
@@ -96,7 +96,7 @@ function HillcrestApartmentDeepCleanPageInner() {
                 description="A practical deep cleaning guide for Hillcrest apartments — HOA quiet hours, century-old plaster and original hardwood, vintage tile, cast-iron radiators, and compact urban layout priorities."
                 slug="hillcrest-apartment-deep-cleaning"
                 datePublished="2026-04-29"
-                dateModified="2026-04-29"
+                dateModified="2026-11-20"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -262,7 +262,7 @@ function HillcrestApartmentDeepCleanPageInner() {
                             </div>
                             <div className="p-4 bg-green-50 rounded-lg border border-green-200">
                                 <h3 className="font-bold text-slate-900 mb-1">Hexagonal tile and vintage bathroom tile</h3>
-                                <p className="text-slate-600 text-sm">Acidic products can etch or discolor old tile. We use pH-neutral cleaners on vintage tile and pay attention to the grout lines, where dirt accumulates faster than the tile surface itself. Grout restoration is a specialty add-on, not standard.</p>
+                                <p className="text-slate-600 text-sm">Acidic products can etch or discolor old tile, so we keep them off vintage tile and pay attention to the grout lines, where dirt accumulates faster than the tile surface itself. Grout restoration is a specialty add-on, not standard.</p>
                             </div>
                             <div className="p-4 bg-purple-50 rounded-lg border border-purple-200">
                                 <h3 className="font-bold text-slate-900 mb-1">Cast-iron radiators and vintage chrome fixtures</h3>

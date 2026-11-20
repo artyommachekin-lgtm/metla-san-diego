@@ -15,7 +15,7 @@ const SERVICE_FAQS: Record<string, FAQItem[]> = {
   'standard-cleaning': [
     { question: 'What is included in a standard house cleaning?', answer: 'Our standard cleaning includes dusting all surfaces, vacuuming and mopping floors, cleaning bathrooms (toilet, sink, shower/tub, mirrors), kitchen cleaning (counters, stovetop, sink, exterior of appliances), and general tidying. We follow a 50-point checklist to ensure consistent results.' },
     { question: 'How often should I schedule standard cleaning?', answer: 'Most clients choose weekly or bi-weekly cleanings to maintain their home, though we also offer monthly house cleaning in San Diego for lighter needs. Weekly service is ideal for busy households, families with children or pets, while a biweekly maid service works well for smaller homes or individuals. We recommend starting with bi-weekly and adjusting based on your needs.' },
-    { question: 'Do I need to be home during the cleaning?', answer: 'No, many of our clients provide a key, code, or smart lock access. All our cleaners are background-checked, insured, and bonded for your peace of mind. We will coordinate secure access arrangements during scheduling.' },
+    { question: 'Do I need to be home during the cleaning?', answer: 'No, many of our clients provide a key, code, or smart lock access. Metla is licensed, bonded and insured. We will coordinate secure access arrangements during scheduling.' },
   ],
   'deep-cleaning': [
     { question: 'What is the difference between deep cleaning and regular cleaning?', answer: 'A whole house deep clean in San Diego is more intensive and thorough than regular cleaning. It includes everything in a standard clean plus: washing baseboards and door frames, cleaning ceiling fans and light fixtures, dusting blinds and window sills, cleaning cabinet fronts, detailed bathroom sanitization, and addressing built-up grime in hard-to-reach areas. Inside oven, inside refrigerator, and inside cabinets are available as add-on services.' },
@@ -23,7 +23,7 @@ const SERVICE_FAQS: Record<string, FAQItem[]> = {
     { question: 'How often should I get a deep cleaning?', answer: 'We recommend deep cleaning every 3-6 months, or as a first time deep cleaning before starting a recurring service in San Diego. Seasonal deep cleans (spring and fall) help maintain a healthy home environment throughout the year.' },
   ],
   'post-construction-cleaning': [
-    { question: 'What does post-construction or post-renovation cleaning include?', answer: 'Post-construction cleaning removes all construction debris, fine dust from every surface, sticker residue from windows and fixtures, paint splatters, and sanitizes the entire space. We clean inside new cabinets and closets, wipe down all fixtures, and make your renovated space move-in ready.' },
+    { question: 'What does post-construction or post-renovation cleaning include?', answer: 'Post-construction cleaning removes all construction debris, fine dust from every surface, sticker residue from windows and fixtures, and sanitizes the entire space. We clean inside new cabinets and closets, wipe down all fixtures, and make your renovated space move-in ready.' },
     { question: 'When should I schedule post-construction cleaning?', answer: 'Schedule the cleaning after all construction work is complete, fixtures are installed, and contractors have finished their rough cleaning. We recommend waiting 24-48 hours after final construction to allow any remaining dust to settle.' },
     { question: 'Is post-construction cleaning safe for new surfaces?', answer: 'Yes, we use appropriate cleaning methods and products for new materials including hardwood floors, granite countertops, stainless steel appliances, and painted surfaces. Our team is trained in proper techniques to protect your investment.' },
   ],
@@ -34,7 +34,7 @@ const SERVICE_FAQS: Record<string, FAQItem[]> = {
   ],
   'move-in-out-cleaning': [
     { question: 'What areas are covered in move-in/move-out cleaning?', answer: 'This exhaustive cleaning covers every inch of an empty property: inside all cabinets, closets, and drawers; inside all appliances (oven, refrigerator, dishwasher); bathrooms sanitized top to bottom; light fixtures cleaned; baseboards and door frames; and all floors deep cleaned.' },
-    { question: 'Can move-out cleaning help with my deposit?', answer: 'A professional move-out cleaning, sometimes called end of lease cleaning in San Diego, can significantly improve your chances of getting your full security deposit returned. We meet or exceed property management cleaning standards and can provide a cleaning receipt for documentation.' },
+    { question: 'Can move-out cleaning help with my deposit?', answer: 'A professional move-out cleaning, sometimes called end of lease cleaning in San Diego, is designed to meet property-management standards and can maximize your chances of getting your security deposit back. We can provide a cleaning receipt for your records.' },
     { question: 'Should I clean before or after movers?', answer: 'For move-out: Schedule cleaning after all belongings are removed for the most thorough results. For move-in: Clean before your furniture arrives so we can reach all areas and you can move into a fresh, sanitized home.' },
   ],
 };
@@ -186,7 +186,7 @@ const ServicePageContent: React.FC<ServicePageContentProps> = ({ slug }) => {
                 At Metla House Cleaning, we believe you deserve to know exactly what you&apos;re getting before we arrive. Every quote is personalized to your home&apos;s size, condition, and specific needs&mdash;with no hidden fees or surprise charges. We communicate clearly at every step, from scheduling through completion.
               </p>
               <p className="text-slate-600 leading-relaxed">
-                Our cleaning professionals are fully insured, background-checked, and trained in our proprietary 50-point protocol. If anything doesn&apos;t meet your standards, our satisfaction commitment means we&apos;ll return and make it right at no extra cost. Your trust is what keeps us in business, and we work hard to earn it every visit.
+                Metla is licensed, bonded and insured, and our cleaners are trained in our proprietary 50-point protocol. If anything doesn&apos;t meet your standards, our satisfaction commitment means we&apos;ll return and make it right at no extra cost. Your trust is what keeps us in business, and we work hard to earn it every visit.
               </p>
             </div>
 

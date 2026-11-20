@@ -47,7 +47,7 @@ const Hero: React.FC = () => {
 
           <p className="text-lg md:text-xl text-slate-300 mb-8 leading-relaxed">
             {originTagline}
-            {' '}Whether you need a one-time deep clean or a recurring housekeeper, our professional house cleaners in San Diego handle every room—<strong>kitchen</strong>, <strong>bathroom</strong>, and beyond. Fully vetted, insured, and detail-obsessed.
+            {' '}Whether you need a one-time deep clean or a recurring housekeeper, our professional house cleaners in San Diego handle every room—<strong>kitchen</strong>, <strong>bathroom</strong>, and beyond. Licensed, bonded, insured and detail-obsessed.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4" style={{ minHeight: 'var(--cta-min-height, 112px)' }}>
@@ -77,9 +77,7 @@ const Hero: React.FC = () => {
               4.9/5 Rating
             </span>
             <span className="w-1 h-1 bg-slate-600 rounded-full"></span>
-            <span>Licensed &amp; Bonded</span>
-            <span className="w-1 h-1 bg-slate-600 rounded-full hidden sm:block"></span>
-            <span className="hidden sm:inline">Background Checked</span>
+            <span>Licensed, Bonded and Insured</span>
           </div>
         </div>
       </div>

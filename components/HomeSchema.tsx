@@ -169,6 +169,7 @@ const HomeSchema: React.FC = () => {
             ...(SITE_CONFIG.socialProfiles.thumbtack ? [SITE_CONFIG.socialProfiles.thumbtack] : []),
             ...(SITE_CONFIG.socialProfiles.bbb ? [SITE_CONFIG.socialProfiles.bbb] : []),
             ...(SITE_CONFIG.socialProfiles.facebook ? [SITE_CONFIG.socialProfiles.facebook] : []),
+            ...(SITE_CONFIG.socialProfiles.instagram ? [SITE_CONFIG.socialProfiles.instagram] : []),
         ],
         "potentialAction": {
             "@type": "ReserveAction",

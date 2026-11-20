@@ -144,11 +144,11 @@ export default function LocationsPage() {
           <div className="flex flex-wrap justify-center gap-8 md:gap-16">
             <div className="flex items-center gap-3">
               <Shield className="w-6 h-6 text-teal-600" />
-              <span className="text-slate-700 font-medium">100% Insured</span>
+              <span className="text-slate-700 font-medium">Licensed, Bonded and Insured</span>
             </div>
             <div className="flex items-center gap-3">
               <Users className="w-6 h-6 text-teal-600" />
-              <span className="text-slate-700 font-medium">Background-Checked Teams</span>
+              <span className="text-slate-700 font-medium">1 in 50 Applicants Hired</span>
             </div>
             <div className="flex items-center gap-3">
               <Star className="w-6 h-6 text-teal-600" />
@@ -169,7 +169,7 @@ export default function LocationsPage() {
             Popular Service Areas
           </h2>
           <p className="text-slate-600 text-center mb-12 max-w-2xl mx-auto">
-            Our most requested neighborhoods. Each area has a dedicated team that knows the local homes and their unique cleaning needs.
+            Our most requested neighborhoods. Our cleaners know the local homes and their cleaning needs.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {featuredLocations.map((location) => (

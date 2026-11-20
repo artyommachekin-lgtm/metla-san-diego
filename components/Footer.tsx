@@ -95,22 +95,22 @@ const Footer: React.FC = () => {
               <li className="flex items-start gap-3 text-sm group">
                 <div className="w-1.5 h-1.5 bg-teal-500 rounded-full flex-shrink-0 mt-1.5" />
                 <span>
-                  <strong className="text-slate-200 block">100% Satisfaction Promise</strong>
-                  We reclean for free if you aren&apos;t happy.
+                  <strong className="text-slate-200 block">100% Satisfaction Commitment</strong>
+                  Tell us within 24 hours and we re-clean the area at no charge.
                 </span>
               </li>
               <li className="flex items-start gap-3 text-sm group">
                 <div className="w-1.5 h-1.5 bg-teal-500 rounded-full flex-shrink-0 mt-1.5" />
                 <span>
-                  <strong className="text-slate-200 block">Fully Insured</strong>
-                  Fully insured for your protection.
+                  <strong className="text-slate-200 block">Licensed, Bonded and Insured</strong>
+                  Covered while we work in your home.
                 </span>
               </li>
               <li className="flex items-start gap-3 text-sm group">
                 <div className="w-1.5 h-1.5 bg-teal-500 rounded-full flex-shrink-0 mt-1.5" />
                 <span>
-                  <strong className="text-slate-200 block">Strictly Vetted</strong>
-                  Background checked &amp; interviewed.
+                  <strong className="text-slate-200 block">Carefully Selected</strong>
+                  Only 1 in 50 applicants joins our team.
                 </span>
               </li>
             </ul>

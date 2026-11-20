@@ -47,8 +47,8 @@ const LaMesaHouseCleaningPage: React.FC = () => {
             answer: "Coastal homes fight salt air and sand. La Mesa homes deal with East County dust, higher temperatures, lower humidity, hard water mineral deposits, and seasonal Santa Ana winds that push fine grit and pollen through the area. Our cleaning approach adapts to these inland challenges."
         },
         {
-            question: "Are your La Mesa cleaners background checked and insured?",
-            answer: "Every member of our La Mesa cleaning team is background-checked, fully insured, and experienced with both historic Village properties and mid-century ranch homes throughout East County."
+            question: "Are your La Mesa cleaners insured?",
+            answer: "Yes. Metla is licensed, bonded and insured, and our La Mesa team is experienced with both historic Village properties and mid-century ranch homes throughout East County."
         }
     ];
 
@@ -61,7 +61,7 @@ const LaMesaHouseCleaningPage: React.FC = () => {
                 description="Everything you need to know about professional house cleaning in La Mesa, CA. Covers La Mesa Village, Grossmont, Lake Murray neighborhoods — plus East County cleaning challenges and tips."
                 slug="house-cleaning-la-mesa-guide"
                 datePublished="2026-02-25"
-                dateModified="2026-02-25"
+                dateModified="2026-11-20"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -257,7 +257,7 @@ const LaMesaHouseCleaningPage: React.FC = () => {
                             </li>
                             <li className="flex items-start gap-2">
                                 <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
-                                <span><strong>Are your cleaners background-checked and insured?</strong> This is non-negotiable. La Mesa is a community where neighbors know each other — you want a service you can trust inside your home.</span>
+                                <span><strong>Are you licensed, bonded and insured?</strong> This is non-negotiable. La Mesa is a community where neighbors know each other — you want a service you can trust inside your home.</span>
                             </li>
                             <li className="flex items-start gap-2">
                                 <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />

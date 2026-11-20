@@ -99,7 +99,7 @@ const DeepCleaningCostPage: React.FC = () => {
                 description="Complete guide to deep cleaning prices in San Diego. See costs by home size, factors that affect pricing, and how to get the best value."
                 slug="how-much-does-a-deep-house-cleaning-cost"
                 datePublished="2024-01-10"
-                dateModified="2026-02-17"
+                dateModified="2026-11-20"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -131,7 +131,7 @@ const DeepCleaningCostPage: React.FC = () => {
                             <Calendar className="w-4 h-4" />
                             <span>Published January 10, 2024</span>
                             <span className="text-slate-600">&middot;</span>
-                            <span>Updated February 17, 2026</span>
+                            <span>Updated November 20, 2026</span>
                         </div>
                     </div>
                 </div>
@@ -364,7 +364,7 @@ const DeepCleaningCostPage: React.FC = () => {
                         <div className="bg-teal-600 text-white p-8 rounded-xl my-10 text-center">
                             <h3 className="text-2xl font-bold mb-3">Get Your Free Deep Cleaning Quote</h3>
                             <p className="text-teal-100 mb-6">
-                                {COMPANY_NAME} provides transparent, flat-rate quotes with no hidden fees. Fully insured, background-checked professionals serving all San Diego neighborhoods.
+                                {COMPANY_NAME} provides transparent, flat-rate quotes with no hidden fees. Licensed, bonded and insured, serving all San Diego neighborhoods.
                             </p>
                             <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                 <Link

@@ -293,8 +293,8 @@ export default function SameDayCleaningPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="text-center p-6 bg-slate-50 rounded-xl">
               <Shield className="w-10 h-10 text-teal-600 mx-auto mb-4" />
-              <h3 className="font-bold text-slate-900 mb-2">Fully Insured</h3>
-              <p className="text-sm text-slate-600">Licensed, bonded, and insured for your complete peace of mind.</p>
+              <h3 className="font-bold text-slate-900 mb-2">Licensed, Bonded and Insured</h3>
+              <p className="text-sm text-slate-600">Licensed, bonded and insured while we work in your home.</p>
             </div>
             <div className="text-center p-6 bg-slate-50 rounded-xl">
               <Star className="w-10 h-10 text-yellow-500 mx-auto mb-4" />
@@ -303,8 +303,8 @@ export default function SameDayCleaningPage() {
             </div>
             <div className="text-center p-6 bg-slate-50 rounded-xl">
               <Check className="w-10 h-10 text-teal-600 mx-auto mb-4" />
-              <h3 className="font-bold text-slate-900 mb-2">Background Checked</h3>
-              <p className="text-sm text-slate-600">Every cleaner is thoroughly vetted and professionally trained.</p>
+              <h3 className="font-bold text-slate-900 mb-2">Carefully Selected</h3>
+              <p className="text-sm text-slate-600">Only 1 in 50 applicants joins our team.</p>
             </div>
           </div>
 
@@ -316,7 +316,7 @@ export default function SameDayCleaningPage() {
                 When you need cleaning on short notice, the last thing you want is confusion about what to expect. That&apos;s why we&apos;re upfront from the very first call. We&apos;ll honestly communicate our availability, provide a clear quote before confirming your appointment, and explain exactly what&apos;s included so there are no surprises.
               </p>
               <p className="text-slate-600 leading-relaxed">
-                Every cleaner who walks through your door is fully insured, background-checked, and trained in our 50-point cleaning protocol. We communicate when our team is en route, notify you upon arrival, and send a completion update when the job is done. If anything doesn&apos;t meet your expectations, our satisfaction commitment means we&apos;ll come back and make it right—at no additional cost.
+                Metla is licensed, bonded and insured, and every cleaner who walks through your door is trained in our 50-point cleaning protocol. We communicate when our team is en route, notify you upon arrival, and send a completion update when the job is done. If anything doesn&apos;t meet your expectations, our satisfaction commitment means we&apos;ll come back and make it right—at no additional cost.
               </p>
             </div>
           </div>

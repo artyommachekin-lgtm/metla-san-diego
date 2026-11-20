@@ -89,7 +89,7 @@ const UpholsteryCleaningPage: React.FC = () => {
                 description="Complete guide to cleaning sofas, chairs, and all upholstered furniture. Safe techniques for every fabric type."
                 slug="how-to-deep-clean-and-sanitize-upholstered-furniture"
                 datePublished="2024-01-16"
-                dateModified="2026-02-17"
+                dateModified="2026-11-20"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -141,7 +141,7 @@ const UpholsteryCleaningPage: React.FC = () => {
                             <Calendar className="w-4 h-4" />
                             <span>Published January 16, 2024</span>
                             <span className="text-slate-600">&middot;</span>
-                            <span>Updated February 17, 2026</span>
+                            <span>Updated November 20, 2026</span>
                         </div>
                     </div>
                 </div>
@@ -339,7 +339,7 @@ const UpholsteryCleaningPage: React.FC = () => {
                         <div className="bg-teal-600 text-white p-8 rounded-xl my-10 text-center not-prose">
                             <h3 className="text-2xl font-bold mb-3">Need Professional Upholstery Cleaning?</h3>
                             <p className="text-teal-100 mb-6">
-                                A {COMPANY_NAME} deep cleaning includes vacuuming upholstered furniture surfaces. For stubborn stains or pet odors, ask about our specialized add-on options.
+                                A {COMPANY_NAME} deep cleaning can include vacuuming upholstered furniture surfaces on request. For stubborn stains or pet odors, ask about our specialized add-on options.
                             </p>
                             <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                 <Link

@@ -54,12 +54,12 @@ export default function HouseCleaningPage() {
       answer: "For most households, weekly or bi-weekly cleaning maintains optimal cleanliness. Homes with pets, children, or allergies benefit from weekly service. Monthly deep cleaning is recommended for well-maintained homes. We'll help you determine the right frequency during your consultation."
     },
     {
-      question: "Are your house cleaners insured and background checked?",
-      answer: "Yes, all Metla House Cleaning professionals are fully insured and undergo thorough background checks. We only hire 1 in 50 applicants, ensuring you receive service from vetted, trustworthy professionals."
+      question: "Are your house cleaners insured?",
+      answer: "Yes. Metla House Cleaning is licensed, bonded and insured. We hire only 1 in 50 applicants, and every cleaner is interviewed before joining."
     },
     {
       question: "Can I leave my house while the cleaners are working?",
-      answer: "Absolutely! Many of our clients provide access through lockboxes, smart locks, or doormen so they don't need to be present. Our insured and background-checked cleaners can work independently while you're at work, running errands, or simply relaxing elsewhere. We'll update you when we arrive and send a completion notification when finished."
+      answer: "Absolutely! Many of our clients provide access through lockboxes, smart locks, or doormen so they don't need to be present. Our cleaners can work independently while you're at work, running errands, or simply relaxing elsewhere. We'll update you when we arrive and send a completion notification when finished."
     },
     {
       question: "What areas in San Diego do you serve?",
@@ -177,7 +177,7 @@ export default function HouseCleaningPage() {
               Professional House Cleaning Services in San Diego
             </h1>
             <p className="text-xl text-slate-300 mb-8 max-w-3xl mx-auto">
-              From routine maintenance to deep cleaning, Metla House Cleaning delivers hospitality-grade service to homes across San Diego County. Fully insured, background-checked professionals you can trust.
+              From routine maintenance to deep cleaning, Metla House Cleaning delivers hospitality-grade service to homes across San Diego County. Licensed, bonded and insured professionals you can trust.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -210,8 +210,7 @@ export default function HouseCleaningPage() {
               <p className="text-slate-700">
                 <strong>House cleaning in San Diego</strong> costs $120-$350 depending on home size and service type.
                 Standard maintenance cleaning runs $120-180 for a 2-bedroom home, while deep cleaning ranges from $200-400.
-                Professional cleaning saves homeowners 5-7 hours weekly and reduces indoor allergens by up to 60%.
-                Metla House Cleaning serves all of San Diego County with fully insured, background-checked professionals.
+                Metla House Cleaning serves all of San Diego County and is licensed, bonded and insured.
               </p>
             </div>
 
@@ -462,18 +461,18 @@ export default function HouseCleaningPage() {
                 <div className="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Shield className="w-8 h-8 text-teal-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">Fully Insured</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-2">Licensed, Bonded and Insured</h3>
                 <p className="text-slate-600">
-                  Full liability coverage protects you and your property. Clean with complete peace of mind.
+                  Licensed, bonded and insured, so you and your property are covered while we work.
                 </p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <CheckCircle className="w-8 h-8 text-teal-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">Background Checked</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-2">Carefully Selected</h3>
                 <p className="text-slate-600">
-                  Every cleaner passes thorough background screening. Only 1 in 50 applicants joins our team.
+                  Only 1 in 50 applicants joins our team, and every cleaner is interviewed before joining.
                 </p>
               </div>
               <div className="text-center">
@@ -482,7 +481,7 @@ export default function HouseCleaningPage() {
                 </div>
                 <h3 className="text-xl font-bold text-slate-900 mb-2">Reliable Service</h3>
                 <p className="text-slate-600">
-                  Backup protocols minimize disruptions. Our team protocol ensures your cleaning happens as scheduled.
+                  If your cleaner is out sick, we arrange a backup so your cleaning can go ahead whenever possible.
                 </p>
               </div>
             </div>
@@ -502,7 +501,7 @@ export default function HouseCleaningPage() {
                 Trained Cleaning Professionals
               </h3>
               <p className="text-slate-600 leading-relaxed mb-6">
-                Every Metla cleaner undergoes extensive training in our proprietary methods, eco-friendly product usage, and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in San Diego.
+                Every Metla cleaner is trained in our proprietary methods and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in San Diego.
               </p>
               <p className="text-slate-600 leading-relaxed">
                 We also invest in ongoing training, ensuring our team stays current with the latest cleaning techniques, products, and equipment. Every home gets safe, tested all-purpose products that work on any surface. For specialized treatments — marble polishing, hardwood conditioning, natural stone care — just let us know when booking and we&apos;ll bring the right products for the job.

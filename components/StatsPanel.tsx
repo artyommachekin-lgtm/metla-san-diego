@@ -32,7 +32,7 @@ const StatsPanel: React.FC = () => {
               <span className="text-4xl font-light font-serif">1000+</span>
             </div>
             <p className="text-sm uppercase tracking-widest text-gray-300 font-semibold">Recurring Clients</p>
-            <p className="text-xs text-gray-300 mt-1">{SITE_CONFIG.originStory.enabled ? `Trusted since ${SITE_CONFIG.originStory.originCity}` : 'Trusted partners'}</p>
+            <p className="text-xs text-gray-300 mt-1">Trusted since {SITE_CONFIG.socialProof.foundingDate}</p>
           </div>
 
           <div className="p-6 flex flex-col items-center md:items-start group hover:bg-white/5 transition-colors duration-300">
@@ -55,7 +55,7 @@ const StatsPanel: React.FC = () => {
               <span className="text-2xl font-serif">100%</span>
             </div>
             <p className="text-sm uppercase tracking-widest font-bold">Metla Commitment</p>
-            <p className="text-xs text-white/90 mt-1">We reclean for free if unsatisfied.</p>
+            <p className="text-xs text-white/90 mt-1">Tell us within 24 hours and we re-clean the area at no charge.</p>
           </div>
 
         </div>

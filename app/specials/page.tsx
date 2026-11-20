@@ -557,7 +557,7 @@ export default function SpecialsPage() {
           </div>
           <p className="mt-8 text-teal-200 text-sm">
             <Shield className="w-4 h-4 inline-block mr-1 -mt-0.5" />
-            Fully Insured &bull; Background-Checked &bull;{' '}
+            Licensed, Bonded and Insured &bull;{' '}
             {SITE_CONFIG.socialProof.aggregateRating.ratingCount}+ Five-Star Reviews
           </p>
         </div>

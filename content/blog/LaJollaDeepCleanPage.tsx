@@ -102,7 +102,7 @@ const LaJollaDeepCleanPage: React.FC = () => {
                 description="What professional deep cleaning addresses in La Jolla coastal homes — salt corrosion on fixtures, sand tracking, marine layer mildew, and luxury surface care across Bird Rock, Shores, the Village, and Muirlands."
                 slug="deep-cleaning-la-jolla-coastal-home"
                 datePublished="2026-04-18"
-                dateModified="2026-04-18"
+                dateModified="2026-11-20"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -266,7 +266,7 @@ const LaJollaDeepCleanPage: React.FC = () => {
                             Deep cleaning addresses interior glass and window sills throughout the home. We pay extra attention to ocean-facing and wind-exposed windows where deposits are heaviest. Window sills are also key collection points — salt, sand, and moisture all accumulate on sills and create a combined residue that standard dusting misses.
                         </p>
                         <p className="text-slate-600 text-sm italic">
-                            Interior window cleaning is included in our deep clean. Full interior-exterior window service is available as an add-on.
+                            Window sills are included in our deep clean. Interior window washing is available as an add-on.
                         </p>
 
                         {/* Section 5: Luxury Surface Care */}

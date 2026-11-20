@@ -282,7 +282,7 @@ export default function AboutPage() {
               Whether you need a weekly reset for your Downtown condo, a seasonal deep clean for your Del Mar beach house, or a high-stakes turnover for your vacation rental, Metla brings a hospitality mindset to every job.
             </p>
             <p className="text-lg text-slate-300 mb-10 leading-relaxed font-light">
-              We are not just a cleaning crew; we are a team of vetted professionals who treat your home with the same respect we demanded for our own properties. Experience the difference of a cleaning service born from the demands of luxury property management.
+              We are not just a cleaning crew; we are a team of carefully selected professionals who treat your home with the same respect we demanded for our own properties. Experience the difference of a cleaning service born from the demands of luxury property management.
             </p>
             <Link
               href="/booking"

@@ -41,17 +41,17 @@ export const SERVICES: Service[] = [
 
 When you book a Standard Cleaning with Metla, you're not just getting a surface wipe-down—you're investing in a systematic approach to home maintenance developed over years of serving San Diego homeowners. Our trained cleaning professionals follow a detailed checklist that covers every room in your home, ensuring nothing is overlooked.
 
-Before your first appointment, we'll discuss your specific needs and any areas that require extra attention. We believe in complete transparency: you'll know exactly what's included before we arrive, and our team will walk through the home with you afterward to ensure your complete satisfaction.
+Before your first appointment, we'll discuss your specific needs and any areas that require extra attention. We believe in complete transparency: you'll know exactly what's included before we arrive, and our team will walk through the home with you afterward so you can point out anything you'd like touched up.
 
 ## Our Commitment to Transparency
 
-We know that inviting someone into your home requires trust. That's why we're upfront about our process from the very beginning. Every Metla cleaner undergoes thorough background checks, carries proper insurance, and has been trained in our proprietary 50-point cleaning protocol.
+We know that inviting someone into your home requires trust. That's why we're upfront about our process from the very beginning. Metla is licensed, bonded and insured, and every cleaner has been trained in our proprietary 50-point cleaning protocol.
 
 You'll receive a confirmation before each visit with your assigned cleaner's name and expected arrival time. After the cleaning, we provide a summary of the work completed and invite your feedback. If something doesn't meet your expectations, simply let us know within 24 hours and we'll make it right—that's our satisfaction commitment.
 
 ## Customer Service That Sets Us Apart
 
-We're not just a cleaning company—we're your partners in maintaining a comfortable home. Our local San Diego-based support team is available to answer questions, adjust schedules, and handle any concerns promptly. You'll never be transferred to an overseas call center or left waiting for days for a response.
+We're not just a cleaning company—we're your partners in maintaining a comfortable home. Our support team is available to answer questions, adjust schedules, and handle any concerns promptly, so you're never left waiting for days for a response.
 
 Need to reschedule? Just give us 24 hours' notice and we'll find a new time that works for you. Have a last-minute request for extra attention in a particular room? Our team can accommodate most requests on the spot. We're flexible because we understand that life doesn't always go according to plan.
 
@@ -106,7 +106,7 @@ We focus on maintaining the baseline of cleanliness and order:`,
       points: [
         "You want a reliable recurring cleaning schedule—weekly, biweekly, or monthly.",
         "Your home is generally organized but requires professional surface management.",
-        "You want to ensure a consistently spotless environment without the effort.",
+        "You want to have a consistently clean home without the effort.",
         "You do not currently need deep tasks like inside-appliance cleaning (available as add-ons)."
       ],
       footer: "Still unsure if we cover a specific area? Go through the thorough checklist below to see exactly what we touch!"
@@ -177,14 +177,14 @@ We focus on maintaining the baseline of cleanliness and order:`,
     id: 'deep',
     title: "Deep Cleaning",
     slug: "deep-cleaning",
-    shortDescription: "The ultimate home restoration. A top-to-bottom detail designed to eliminate heavy buildup and return your home to immaculate condition.",
+    shortDescription: "A top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline.",
     fullDescription: `Our Deep Cleaning is the foundational service for a truly healthy home. Whether it's your first professional deep clean or a quarterly reset, this rigorous detail goes far beyond surface maintenance. We target the "invisible" layer of dirt—the grime that accumulates on baseboards, the dust clinging to ceiling fans, and the residue on cabinet fronts.
 
 ## What Makes Deep Cleaning Different
 
 A Standard Cleaning maintains your home's cleanliness. A Deep Cleaning transforms it. Think of it as pressing the reset button—we address the buildup that accumulates over months or even years, returning your home to a baseline of true cleanliness that's easier to maintain going forward.
 
-This service takes significantly more time than a standard cleaning because we're not just wiping surfaces—we're detail-cleaning every area of your home. From scrubbing grout lines to removing hard water deposits, from dusting individual blinds to cleaning the tops of door frames, we leave nothing untouched.
+This service takes significantly more time than a standard cleaning because we're not just wiping surfaces—we're detail-cleaning every area of your home. From removing hard water deposits to dusting individual blinds and cleaning the tops of door frames, we work through every room in detail. Deep grout scrubbing is available as an add-on.
 
 ## Complete Transparency in Our Process
 
@@ -204,9 +204,9 @@ Throughout the cleaning, we're available to answer questions or address concerns
 
 ## Our Rigorous Training and Standards
 
-Every Metla cleaner has undergone extensive training in our Deep Cleaning protocol. They understand the proper techniques for different surfaces—how to safely clean natural stone versus tile, how to address stainless steel without leaving streaks, how to remove buildup without damaging finishes.
+Every Metla cleaner has undergone extensive training in our Deep Cleaning protocol. They use safe, proven all-purpose products and know how to clean stainless steel without leaving streaks and remove buildup without damaging finishes. Specialized care for natural stone is available on request.
 
-We're fully insured and bonded, and every team member has passed thorough background checks. When you trust us with your home, you can have confidence that our team is professional, reliable, and committed to excellence.
+We're licensed, bonded and insured. When you trust us with your home, you can have confidence that our team is professional, reliable, and committed to excellence.
 
 ## When You Need a Deep Cleaning
 
@@ -370,7 +370,7 @@ This isn't about making a dirty home look clean—it's about transitioning a con
 
 Before we begin, we walk through your property together (virtually or in person) to assess the scope of work. We'll identify areas with heavy dust accumulation, check for adhesive residue on new windows, and note any surfaces requiring special attention. You'll receive a clear explanation of what we'll address and how long the process typically takes.
 
-We communicate openly about what post-construction cleaning does and doesn't include. For example, we clean construction dust but don't remove paint splatters (that's the contractor's responsibility) or deep-clean carpets (a separate specialty service). By setting clear expectations upfront, we ensure your complete satisfaction with the results.
+We communicate openly about what post-construction cleaning does and doesn't include. For example, we clean construction dust but don't remove paint splatters (that's the contractor's responsibility) or deep-clean carpets (a separate specialty service). By setting clear expectations upfront, you know exactly what you're getting before we start.
 
 ## Protecting Your Investment
 
@@ -398,7 +398,7 @@ After completing the cleaning, we do a detailed walkthrough together. We want yo
 
 Post-Construction Cleaning requires specialized skills that not every cleaning service possesses. Our team has extensive experience with renovation cleanups throughout San Diego County, from condo renovations in Downtown to whole-house remodels in La Jolla and Coronado.
 
-We're fully insured with coverage specifically designed for post-construction work. This protects your investment and gives you confidence that we stand behind our service completely.
+We're licensed, bonded and insured, and we walk through the finished space with you before we leave.
 
 Your renovation deserves a proper finishing touch. Let us reveal the beauty of your investment.`,
     focusPoints: [
@@ -518,7 +518,7 @@ Your renovation deserves a proper finishing touch. Let us reveal the beauty of y
     id: 'vacation-rental',
     title: "Vacation Rental Cleaning",
     slug: "vacation-rental-cleaning-airbnb",
-    shortDescription: "Smooth Airbnb and VRBO turnovers for high-performing hosts in San Diego. We ensure your vacation rental is hotel-ready for every single guest check-in.",
+    shortDescription: "Reliable Airbnb and VRBO turnovers for San Diego hosts: fresh linens, clean bathrooms and a guest-ready reset between stays.",
     fullDescription: `In the competitive San Diego short-term rental market, cleanliness is the single biggest factor in your guest ratings. Our vacation rental turnover cleaning in San Diego is not just a cleaning—it's a "hospitality turnover." We act as your eyes and ears on the ground, staging your property for maximum visual impact and ensuring that every guest feels they're the first person to stay there. We help hosts maintain their reputation with consistent, reliable quality on every turnover.
 
 ## Built for Airbnb, VRBO, and Short-Term Rental Hosts in San Diego
@@ -584,7 +584,7 @@ Whether you manage one Airbnb, a VRBO listing, or a portfolio of San Diego vacat
       },
       {
         title: "Sanitization Focus",
-        description: "Priority disinfection of high-touch points to ensure guest safety and peace of mind.",
+        description: "Priority disinfection of high-touch points: switches, handles, remotes and faucets.",
         iconName: 'Sparkles'
       }
     ],
@@ -631,7 +631,7 @@ Whether you manage one Airbnb, a VRBO listing, or a portfolio of San Diego vacat
         "Staging: Fluff sofa cushions, arrange throw blankets, straighten decor",
         "Sanitize High-Touch: Disinfect TV remotes, WiFi router, and light switches",
         "Furniture: Dust coffee tables, TV stands, and shelves",
-        "Floors: Vacuum area rugs, sofas (under cushions), and mop floors",
+        "Floors: Vacuum area rugs and mop floors (sofa and upholstery vacuuming on request)",
         "Patio/Entry: Sweep entrance and wipe down outdoor furniture"
       ],
       "Dining Room": [
@@ -716,7 +716,7 @@ Your new beginning—or your successful property turnover—starts with a truly 
       },
       {
         title: "Full Sanitization",
-        description: "A complete disinfection of all surfaces, switches, and handles to ensure a hygienic environment for the new resident.",
+        description: "Disinfection of surfaces, switches, and handles before the new resident moves in.",
         iconName: 'ShieldCheck'
       },
       {

@@ -67,8 +67,8 @@ const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug }) => {
         answer: `Yes, Metla House Cleaning provides full coverage throughout ${location.name} and surrounding areas. Our team knows the area well and can typically accommodate same-week or even same-day appointments depending on availability.`
       },
       {
-        question: `Are your ${location.name} cleaners background checked?`,
-        answer: `Every member of our ${location.name} cleaning team undergoes a thorough background check, is fully insured and bonded, and receives professional training. Your safety and peace of mind are our top priorities.`
+        question: `Is Metla insured for work in ${location.name} homes?`,
+        answer: `Yes. Metla House Cleaning is licensed, bonded and insured, and only 1 in 50 applicants joins our team. Every ${location.name} cleaner follows the same 50-point checklist.`
       },
     ];
 
@@ -137,16 +137,16 @@ const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug }) => {
                       <h3 className="font-bold text-slate-900">Reliability</h3>
                     </div>
                     <p className="text-sm text-slate-600">
-                      We show up on time, every time. We use systems, not guesswork &mdash; so your {location.name} home is cleaned on schedule.
+                      We show up when we say we will. We use systems, not guesswork &mdash; so your {location.name} home is cleaned on schedule.
                     </p>
                   </div>
                   <div className="p-5 bg-slate-50 rounded-xl">
                     <div className="flex items-center gap-3 mb-2">
                       <Shield className="w-6 h-6 text-teal-600" />
-                      <h3 className="font-bold text-slate-900">Vetted Professionals</h3>
+                      <h3 className="font-bold text-slate-900">Licensed, Bonded and Insured</h3>
                     </div>
                     <p className="text-sm text-slate-600">
-                      We work with experienced, background-checked and vetted cleaners who are fully insured and familiar with {location.name} homes.
+                      We work with experienced cleaners, chosen 1 in 50 applicants and familiar with {location.name} homes.
                     </p>
                   </div>
                   <div className="p-5 bg-slate-50 rounded-xl">

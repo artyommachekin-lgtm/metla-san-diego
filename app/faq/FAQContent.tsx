@@ -74,7 +74,7 @@ export default function FAQContent() {
         },
         {
           question: "Do I need to be home during the clean?",
-          answer: "No, you don't need to be home. Many of our San Diego clients provide access via lockbox, smart lock, garage code, or building manager. Our insured, background-checked cleaners can work independently. We'll text you when we arrive and when we're finished."
+          answer: "No, you don't need to be home. Many of our San Diego clients provide access via lockbox, smart lock, garage code, or building manager. Our cleaners can work independently, and Metla is licensed, bonded and insured. We'll text you when we arrive and when we're finished."
         }
       ]
     },
@@ -114,11 +114,11 @@ export default function FAQContent() {
       questions: [
         {
           question: "Why shouldn't I hire an independent cleaner?",
-          answer: "Independent cleaners often lack insurance, background checks, and accountability. If they cancel, you're stuck. If something breaks, you're unprotected. With Metla, you get insured professionals, backup protocols to minimize disruptions, quality assurance, and customer support. The peace of mind is worth it."
+          answer: "Independent cleaners often lack insurance, bonding, and accountability. If they cancel, you're stuck. If something breaks, you're unprotected. With Metla, you get insured professionals, backup protocols to minimize disruptions, quality assurance, and customer support. The peace of mind is worth it."
         },
         {
           question: "Do you bring all the necessary equipment and solutions?",
-          answer: "Yes, we bring everything needed\u2014professional-grade vacuums, microfiber cloths, mops, and EPA-approved cleaning solutions. We use eco-friendly products by default. If you have specific products you prefer or allergies to consider, just let us know and we'll accommodate."
+          answer: "Yes, we bring everything needed\u2014professional-grade vacuums, microfiber cloths, mops, and EPA-approved cleaning solutions. Eco-friendly products are available on request. If you have specific products you prefer or allergies to consider, just let us know and we'll accommodate."
         },
         {
           question: "How do cleaning technicians clean so fast?",
@@ -126,7 +126,7 @@ export default function FAQContent() {
         },
         {
           question: "Are you licensed and insured?",
-          answer: "Absolutely. Metla House Cleaning is fully licensed and carries full liability insurance. Every team member is background-checked and bonded. You're protected from the moment we walk in until long after we leave. Ask us for proof of insurance anytime."
+          answer: "Yes. Metla House Cleaning is licensed, bonded and insured, with full liability coverage. Ask us for proof of insurance anytime."
         }
       ]
     },
@@ -136,7 +136,7 @@ export default function FAQContent() {
       questions: [
         {
           question: "What is your satisfaction commitment?",
-          answer: "We stand behind our work. If you're not satisfied with any aspect of your cleaning, contact us within 24 hours and we'll return to re-clean the area at no charge. Our goal is your complete satisfaction\u2014we're not happy until you are."
+          answer: "We stand behind our work. If you're not satisfied with any aspect of your cleaning, contact us within 24 hours and we'll return to re-clean the area at no charge. We want you to be happy with every visit."
         }
       ]
     }
@@ -191,7 +191,7 @@ export default function FAQContent() {
             </div>
             <div>
               <div className="text-3xl font-bold">100%</div>
-              <div className="text-teal-100 text-sm">Insured & Bonded</div>
+              <div className="text-teal-100 text-sm">Licensed, Bonded and Insured</div>
             </div>
           </div>
         </div>

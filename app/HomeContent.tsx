@@ -28,18 +28,18 @@ export default function HomeContent() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
             <div className="p-6 bg-slate-50 rounded-lg border border-slate-100">
               <ShieldCheck className="w-10 h-10 text-teal-500 mb-4" />
-              <h3 className="font-bold text-xl mb-2 text-slate-900">100% Insured</h3>
-              <p className="text-slate-600">Your property is fully protected. We treat your sanctuary with the respect it deserves.</p>
+              <h3 className="font-bold text-xl mb-2 text-slate-900">Licensed, Bonded and Insured</h3>
+              <p className="text-slate-600">Covered while we work. We treat your home with the respect it deserves.</p>
             </div>
             <div className="p-6 bg-slate-50 rounded-lg border border-slate-100">
               <UserCheck className="w-10 h-10 text-teal-500 mb-4" />
-              <h3 className="font-bold text-xl mb-2 text-slate-900">Strictly Vetted</h3>
-              <p className="text-slate-600">Only 1 in 50 applicants joins our team. Background checked and interviewed.</p>
+              <h3 className="font-bold text-xl mb-2 text-slate-900">Carefully Selected</h3>
+              <p className="text-slate-600">Only 1 in 50 applicants joins our team. Every cleaner is interviewed before joining.</p>
             </div>
             <div className="p-6 bg-slate-50 rounded-lg border border-slate-100">
               <Clock className="w-10 h-10 text-teal-500 mb-4" />
               <h3 className="font-bold text-xl mb-2 text-slate-900">Reliability Protocol</h3>
-              <p className="text-slate-600">Backup protocols minimize disruptions. Our backup teams ensure your service happens, no matter what.</p>
+              <p className="text-slate-600">If your cleaner is out sick, we arrange a backup so your visit can go ahead whenever possible.</p>
             </div>
             <div className="p-6 bg-slate-50 rounded-lg border border-slate-100">
               <Star className="w-10 h-10 text-teal-500 mb-4" />
@@ -216,7 +216,7 @@ export default function HomeContent() {
               Our <strong>weekly</strong>, <strong>biweekly</strong>, and monthly scheduling options let you choose the cadence that fits your lifestyle. Many families start with a <Link href="/service/deep-cleaning" className="text-teal-700 font-medium hover:text-teal-800 underline">deep cleaning</Link> to reset their home, then transition to a <Link href="/service/standard-cleaning" className="text-teal-700 font-medium hover:text-teal-800 underline">standard cleaning</Link> plan to keep it spotless week after week.
             </p>
             <p>
-              From La Jolla to Pacific Beach, Coronado to Hillcrest—our cleaning professionals bring the same attention to detail to every San Diego neighborhood we serve. Each cleaner is background-checked, fully insured, and trained in our 50-point protocol.
+              From La Jolla to Pacific Beach, Coronado to Hillcrest—our cleaning professionals bring the same attention to detail to every San Diego neighborhood we serve. Metla is licensed, bonded and insured, and each cleaner is trained in our 50-point protocol.
             </p>
           </div>
           <div className="text-center mt-8">
@@ -241,7 +241,7 @@ export default function HomeContent() {
               <p className="text-slate-700"><strong>50-Point Cleaning Checklist</strong> — Every appointment follows a standardized protocol so nothing is missed, from countertops to floor corners.</p>
             </div>
             <div className="bg-slate-50 p-6 rounded-xl border border-slate-100">
-              <p className="text-slate-700"><strong>Insured &amp; Background-Checked</strong> — Every cleaner on our team is fully vetted, insured, and trained before entering your home.</p>
+              <p className="text-slate-700"><strong>Licensed, Bonded and Insured</strong> — Only 1 in 50 applicants joins our team, and every cleaner is trained before entering your home.</p>
             </div>
             <div className="bg-slate-50 p-6 rounded-xl border border-slate-100">
               <p className="text-slate-700"><strong>Same-Day Availability</strong> — Need your home cleaned today? Check our <Link href="/same-day-cleaning" className="text-teal-700 font-medium hover:text-teal-800 underline">same-day cleaning</Link> page for open slots.</p>

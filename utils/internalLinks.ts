@@ -346,6 +346,7 @@ export const LOCATION_TYPE_BLOG_MAP: Record<string, string[]> = {
         'salt-air-la-jolla-home-cleaning',
         'la-jolla-vacation-rental-cleaning-guide',
         'deep-cleaning-la-jolla-coastal-home',
+        'pacific-beach-vacation-rental-turnover-cleaning',
     ],
     'Urban Core': [
         'benefits-of-regular-cleaning-service',
