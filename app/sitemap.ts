@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { SERVICES, LOCATIONS } from '@/constants';
 import { BLOG_POSTS } from '@/data/blog-posts';
 import { SITE_CONFIG } from '@/src/config/site-config';
+import { isRecentCleansPublic, getRecentCleansLastModified } from '@/data/recent-cleans';
 
 // Real "last modified" dates, kept by hand: change a date only when that page's
 // content changes. (Before 11/20/2026 every page claimed the build time.)
@@ -52,5 +53,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticPages, ...servicePages, ...locationPages, ...blogPages];
+  // Only when 8+ jobs are approved (data/recent-cleans.ts safety switch); dated by the newest approval.
+  const recentCleansPages: MetadataRoute.Sitemap = isRecentCleansPublic()
+    ? [{ url: `${baseUrl}/recent-cleans`, lastModified: getRecentCleansLastModified() ?? updated('/recent-cleans'), changeFrequency: 'weekly', priority: 0.7 }]
+    : [];
+
+  return [...staticPages, ...recentCleansPages, ...servicePages, ...locationPages, ...blogPages];
 }

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Phone, Mail, MapPin, Clock, Star } from 'lucide-react';
 import { LOCATIONS, SERVICES, COMPANY_NAME, PHONE_NUMBER, COMPANY_EMAIL, COMPANY_ADDRESS, BUSINESS_HOURS } from '../constants';
 import { SITE_CONFIG, getCountiesString } from '../src/config/site-config';
+import { isRecentCleansPublic } from '../data/recent-cleans';
 
 const Footer: React.FC = () => {
   return (
@@ -82,6 +83,9 @@ const Footer: React.FC = () => {
               <li><Link href="/house-cleaning" className="hover:text-teal-400 transition-colors text-sm">House Cleaning {SITE_CONFIG.regional.primaryCity}</Link></li>
               <li><Link href="/blog" className="hover:text-teal-400 transition-colors text-sm">Cleaning Tips &amp; Blog</Link></li>
               <li><Link href="/faq" className="hover:text-teal-400 transition-colors text-sm">FAQ</Link></li>
+              {isRecentCleansPublic() && (
+                <li><Link href="/recent-cleans" className="hover:text-teal-400 transition-colors text-sm">Recent Cleans</Link></li>
+              )}
               <li><Link href="/same-day-cleaning" className="hover:text-teal-400 transition-colors text-sm">Same Day Cleaning</Link></li>
               <li><Link href="/specials" className="hover:text-teal-400 transition-colors text-sm text-teal-400 font-medium">Current Specials</Link></li>
               <li><Link href="/booking" className="hover:text-teal-400 transition-colors text-sm font-medium text-teal-400">Book Now →</Link></li>

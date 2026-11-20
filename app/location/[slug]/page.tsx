@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { LOCATIONS, COMPANY_NAME } from '@/constants';
 import LocationPageContent from './LocationPageContent';
+import RecentCleansBlock from '@/components/RecentCleansBlock';
 import { DEFAULT_OG_IMAGES, fitTitle } from '@/utils/seo';
 
 export function generateStaticParams() {
@@ -48,5 +49,10 @@ export default function LocationRoute({ params }: { params: { slug: string } }) 
   const location = LOCATIONS.find(l => l.slug === params.slug);
   if (!location) notFound();
 
-  return <LocationPageContent slug={params.slug} />;
+  return (
+    <LocationPageContent
+      slug={params.slug}
+      recentCleans={<RecentCleansBlock areaSlug={params.slug} areaName={location!.name} />}
+    />
+  );
 }

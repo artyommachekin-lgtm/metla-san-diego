@@ -28,7 +28,7 @@ const getRecommendedService = (locationType: string) => {
       return {
         slug: 'vacation-rental-cleaning-airbnb',
         title: 'Vacation Rental Cleaning',
-        description: 'Fast, thorough turnover cleaning for Airbnb and VRBO properties. We handle same-day turnovers, sanitize high-touch surfaces, and prepare your rental for five-star reviews.'
+        description: 'Fast, thorough turnover cleaning for Airbnb and VRBO properties. We handle same-day turnovers, sanitize high-touch surfaces, and get your rental ready for the next guest.'
       };
     case 'Urban Core':
       return {
@@ -47,9 +47,11 @@ const getRecommendedService = (locationType: string) => {
 
 interface LocationPageContentProps {
   slug: string;
+  /** Server-rendered "Recent cleans in [area]" block (empty unless approved jobs exist). */
+  recentCleans?: React.ReactNode;
 }
 
-const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug }) => {
+const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug, recentCleans }) => {
   const location = LOCATIONS.find(l => l.slug === slug);
   if (!location) return null;
 
@@ -356,6 +358,8 @@ const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug }) => {
           </div>
         </div>
       </section>
+
+      {recentCleans}
 
       {/* All Services */}
       <section className="py-12 bg-white">

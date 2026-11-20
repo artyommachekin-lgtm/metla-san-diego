@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { LOCATIONS, SERVICES, COMPANY_NAME, PHONE_NUMBER } from '@/constants';
 import { MapPin, CheckCircle, Phone, ArrowRight, Clock, Shield, Star, Users, Home } from 'lucide-react';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
+import { isRecentCleansPublic } from '@/data/recent-cleans';
 
 const DOMAIN = 'metlahousecleaningsandiego.com';
 
@@ -204,6 +205,13 @@ export default function LocationsPage() {
               </Link>
             ))}
           </div>
+          {isRecentCleansPublic() && (
+            <p className="text-center mt-10">
+              <Link href="/recent-cleans" className="inline-flex items-center text-teal-700 font-semibold underline hover:text-teal-900">
+                See recent cleans across San Diego <ArrowRight className="ml-1 w-4 h-4" />
+              </Link>
+            </p>
+          )}
         </div>
       </section>
 
