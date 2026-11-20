@@ -20,6 +20,10 @@ export interface BlogPost {
     readTime: string;
     datePublished: string;
     dateModified: string;
+    /** Title tag when \"<title> | Metla\" would run past 60 characters (the H1 keeps the full title). */
+    metaTitle?: string;
+    /** Meta description when the excerpt runs past 155 characters (cards keep the excerpt). */
+    metaDescription?: string;
     image: string;
     imageAlt: string;
     iconName: string;
@@ -29,6 +33,8 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
     {
         slug: 'pacific-beach-vacation-rental-turnover-cleaning',
+        metaTitle: "Pacific Beach Airbnb Turnover Cleaning Guide | Metla",
+        metaDescription: "What a Pacific Beach turnover covers between summer guests in 92109, where it stops short of a deep clean, and how sand and salt stay off every surface.",
         title: "Pacific Beach Airbnb Turnover Cleaning: A Host's Summer Playbook",
         excerpt: 'A Pacific Beach Airbnb host\'s playbook for fast, reliable turnovers between summer guests in 92109 — what a turnover covers, where it stops short of a deep clean, and how we keep sand and salt off every surface. Honest scope from a house cleaning San Diego team.',
         category: 'Local Guide',
@@ -42,6 +48,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'poway-wildfire-season-home-cleaning',
+        metaTitle: "Poway Wildfire Ash & Dust: Home Cleaning Guide | Metla",
+        metaDescription: "Clearing settled wildfire ash and Santa Ana dust from a Poway home (92064): a damp-first, top-down workflow, interior-only scope and a fire-season cadence.",
         title: 'Poway Wildfire Ash & Dust: Post-Fire Season Home Cleaning',
         excerpt: 'How to clear settled wildfire ash and Santa Ana dust from a Poway home (92064) — a damp-first, top-down workflow that does not re-suspend fine particles, honest scope on interior-only surfaces, and a fire-season booking cadence.',
         category: 'Local Guide',
@@ -55,6 +63,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'north-park-eco-friendly-cleaning',
+        metaTitle: "Eco-Friendly Cleaning in North Park | Metla",
+        metaDescription: "Safer all-purpose products around kids and pets, fragrance-free options, and what stays request-only on North Park (92104) Craftsman surfaces.",
         title: 'Eco-Friendly Cleaning in North Park: Safer Products for Pets, Kids, and Heritage Homes',
         excerpt: 'A practical guide to eco-friendly house cleaning in North Park (92104) — safer all-purpose products around kids and pets, fragrance-free options for sensitive households, and honest framing on what stays request-only on heritage Craftsman surfaces.',
         category: 'Local Guide',
@@ -68,6 +78,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'large-home-cleaning-poway',
+        metaTitle: "Large Home Cleaning in Poway | Metla",
+        metaDescription: "Cleaning 2,500 to 4,500 sq ft Poway homes: multi-bathroom sequencing, a room-by-room workflow, and how often 4-to-6-bedroom homes book.",
         title: 'Large Home Cleaning in Poway: Multi-Bedroom Homes Done Right',
         excerpt: 'A practical house cleaning guide for large Poway homes — the time math for 2,500–4,500 sqft, multi-bathroom sequencing, room-by-room workflow, and the booking cadence for 4-to-6-bedroom homes.',
         category: 'Local Guide',
@@ -81,6 +93,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'craftsman-home-cleaning-north-park',
+        metaTitle: "Craftsman Home Cleaning in North Park | Metla",
+        metaDescription: "Caring for North Park Craftsman bungalows: original fir floors, picture rails, built-ins, vintage tile, and the deep-versus-standard rhythm for old homes.",
         title: 'Craftsman Home Cleaning in North Park: Historic Detail, Modern Standard',
         excerpt: 'A practical house cleaning guide for North Park Craftsman bungalows — original Douglas fir floors, picture rails, built-in cabinetry, vintage tile, and the deep-vs-standard rhythm for 1900s–1920s heritage homes.',
         category: 'Local Guide',
@@ -94,6 +108,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'hillcrest-apartment-deep-cleaning',
+        metaDescription: "Deep cleaning a Hillcrest apartment: HOA quiet hours, century-old plaster and hardwood, vintage tile, cast-iron radiators and compact layouts.",
         title: 'Hillcrest Apartment Deep Clean: Urban Living Guide',
         excerpt: 'A practical deep cleaning guide for Hillcrest apartments — HOA quiet hours, century-old plaster and original hardwood, vintage tile, cast-iron radiators, and compact urban layout priorities.',
         category: 'Local Guide',
@@ -107,6 +122,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'university-city-seasonal-cleaning-guide',
+        metaTitle: "University City Seasonal Cleaning Calendar | Metla",
+        metaDescription: "A season-by-season plan for University City homes: Rose Canyon spring pollen, UTC construction dust, fall Santa Ana winds and holiday hosting.",
         title: 'University City Seasonal Cleaning Guide: A Year-Round Calendar',
         excerpt: 'A season-by-season cleaning calendar for University City homes — Rose Canyon spring pollen, UTC summer construction dust, fall Santa Ana winds, and winter holiday hosting.',
         category: 'Local Guide',
@@ -120,6 +137,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'deep-cleaning-guide-san-diego',
+        metaDescription: "Deep clean your San Diego home like a pro: a step-by-step, room-by-room guide to coastal dust, allergens, bathrooms and kitchens.",
         title: 'The Ultimate Deep Cleaning Guide for San Diego Homes',
         excerpt: 'Learn how to deep clean your San Diego home like a professional. Our step-by-step guide covers everything from tackling coastal dust and allergens to sanitizing every room.',
         category: 'Cleaning Guides',
@@ -172,6 +190,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'how-much-does-a-deep-house-cleaning-cost',
+        metaTitle: "Deep House Cleaning Cost in San Diego | Metla",
         title: 'How Much Does a Deep House Cleaning Cost in San Diego?',
         excerpt: 'Deep cleaning in San Diego runs $300–$600. See exactly what drives pricing — home size, condition, add-ons — and get a personalized quote in 60 seconds.',
         category: 'Pricing',
@@ -276,6 +295,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'benefits-of-regular-cleaning-service',
+        metaDescription: "Why recurring house cleaning pays off in San Diego: time back every week, less dust build-up, and a home that stays ready for guests.",
         title: 'Benefits of Hiring a Regular Cleaning Service',
         excerpt: 'Why recurring house cleaning pays for itself in San Diego. Health benefits, time savings, and long-term home value from consistent professional cleaning service.',
         category: 'Cleaning Tips',
@@ -445,6 +465,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'weekly-cleaning-schedule-guide',
+        metaDescription: "A room-by-room weekly cleaning schedule for your San Diego home between professional visits, with daily, weekly and monthly task lists.",
         title: 'Weekly Cleaning Schedule Guide',
         excerpt: 'A room-by-room weekly cleaning schedule to maintain your San Diego home between professional visits. Daily, weekly, and monthly task breakdowns to keep every room fresh.',
         category: 'Guides',
@@ -484,6 +505,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'house-cleaning-la-mesa-guide',
+        metaDescription: "What La Mesa homeowners should know about house cleaning: Village historic homes, Lake Murray, East County dust, hard water and Santa Ana winds.",
         title: 'House Cleaning in La Mesa: Your Complete Local Guide',
         excerpt: 'Everything La Mesa homeowners need to know about professional house cleaning — from Village historic homes to Lake Murray, East County dust, hard water, and Santa Ana wind challenges.',
         category: 'Local Guide',
@@ -497,6 +519,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'deep-cleaning-scripps-ranch-before-after',
+        metaTitle: "Scripps Ranch Deep Clean: Before & After | Metla",
+        metaDescription: "Before-and-after photos from a deep clean in Scripps Ranch (92131), room by room: master bedroom, marble vanity, jetted tub and breakfast nook.",
         title: 'Deep Cleaning a Scripps Ranch Home: Before & After Room by Room',
         excerpt: 'Real before-and-after results from a professional deep clean in Scripps Ranch (92131). Room-by-room walkthrough of a Stonebridge Estates home — master bedroom, marble bathroom vanity, jetted tub, and breakfast nook.',
         category: 'Before & After',
@@ -510,6 +534,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'fire-season-eucalyptus-scripps-ranch',
+        metaTitle: "Fire Season & Eucalyptus Cleaning in Scripps Ranch | Metla",
+        metaDescription: "How eucalyptus debris, fire-season ash and Lake Miramar dust affect Scripps Ranch homes (92131), with a seasonal cleaning calendar.",
         title: 'Fire Season and Eucalyptus: Why Scripps Ranch Homes Need Specialized Cleaning',
         excerpt: 'How eucalyptus debris, fire season ash, and Lake Miramar dust create unique cleaning challenges for Scripps Ranch homes in the 92131 zip code — and a seasonal cleaning calendar to stay ahead of it.',
         category: 'Environmental Guide',
@@ -523,6 +549,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'how-often-house-cleaning-san-diego',
+        metaTitle: "How Often to Get Your House Cleaned in San Diego | Metla",
+        metaDescription: "Weekly, biweekly or monthly? Compare cleaning frequencies by home size, lifestyle and budget to find the schedule that fits your San Diego home.",
         title: 'How Often Should You Get Your House Cleaned in San Diego?',
         excerpt: 'How often should you schedule house cleaning in San Diego? Compare weekly, biweekly, and monthly cleaning frequencies based on home size, lifestyle, and budget to find your ideal schedule.',
         category: 'Guides',
@@ -536,6 +564,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'standard-vs-deep-cleaning-san-diego',
+        metaTitle: "Standard vs Deep Cleaning in San Diego | Metla",
         title: 'Standard vs Deep Cleaning in San Diego: Which Do You Need?',
         excerpt: 'A clear breakdown of what standard and deep cleaning each cover, what they cost, and how to decide which one your San Diego home needs right now.',
         category: 'Guides',
@@ -549,6 +578,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'scripps-ranch-quarterly-cleaning-guide',
+        metaTitle: "Scripps Ranch Quarterly Cleaning Guide | Metla",
+        metaDescription: "Quarterly deep-clean checklists for Scripps Ranch homes (92131), timed around eucalyptus debris, fire-season ash and Lake Miramar dust.",
         title: 'Scripps Ranch Quarterly Cleaning Guide: A Seasonal Deep Clean Calendar for 92131',
         excerpt: 'A season-by-season deep cleaning calendar for Scripps Ranch homes covering eucalyptus debris, fire season ash, and Lake Miramar dust — with quarterly checklists for the 92131.',
         category: 'Cleaning Guides',
@@ -562,6 +593,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'university-city-house-cleaning-guide',
+        metaTitle: "University City House Cleaning Guide | Metla",
+        metaDescription: "For UTC and University City homeowners: canyon pollen, construction dust, Santa Ana winds, ranch homes versus condos, and UCSD move-out timing.",
         title: 'UC Home Cleaning: What UTC Families Need to Know About House Cleaning in San Diego',
         excerpt: 'A University City homeowner\'s guide to house cleaning in San Diego — covering canyon pollen, UTC construction dust, Santa Ana winds, ranch homes vs condos, and UCSD student housing turnover scheduling.',
         category: 'Local Guide',
@@ -575,6 +608,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'salt-air-la-jolla-home-cleaning',
+        metaTitle: "How Salt Air Affects Your La Jolla Home | Metla",
+        metaDescription: "Salt air, sand tracking and marine-layer moisture in La Jolla homes, and what house cleaning addresses in Bird Rock, the Shores and the Village.",
         title: 'How Salt Air Affects Your La Jolla Home — and What to Do About It',
         excerpt: 'How salt air, sand tracking, and marine layer moisture affect La Jolla homes — and what professional house cleaning in San Diego addresses in coastal properties across Bird Rock, Shores, and the Village.',
         category: 'Local Guide',
@@ -588,6 +623,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'la-jolla-vacation-rental-cleaning-guide',
+        metaTitle: "La Jolla Vacation Rental Turnover Guide | Metla",
+        metaDescription: "Turnover cleaning for La Jolla vacation rentals: same-day turnovers, salt-air wear on linens, sand tracking, and guest-ready staging by the coast.",
         title: 'La Jolla Vacation Rental Cleaning: Coastal Turnover Guide',
         excerpt: 'A La Jolla vacation rental host\'s guide to turnover cleaning — covering same-day turnovers, salt air wear on linens, sand tracking, and guest-ready staging across Bird Rock, The Shores, and The Village.',
         category: 'Local Guide',
@@ -601,6 +638,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'deep-cleaning-la-jolla-coastal-home',
+        metaTitle: "Deep Cleaning a La Jolla Coastal Home | Metla",
+        metaDescription: "What a deep clean addresses in La Jolla coastal homes: salt on fixtures, marine-layer moisture and sand, from Bird Rock to Muirlands and the Village.",
         title: 'Deep Cleaning a La Jolla Coastal Home: What Salt and Sand Do to Your Surfaces',
         excerpt: 'What professional deep cleaning addresses in La Jolla coastal homes — salt corrosion on fixtures, marine layer moisture, sand tracking, and luxury surface care across Bird Rock, Muirlands, and The Village.',
         category: 'Local Guide',
@@ -627,6 +666,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'hillcrest-craftsman-home-cleaning',
+        metaTitle: "Hillcrest Craftsman Home Cleaning | Metla",
         title: 'Hillcrest Craftsman Home Cleaning: Historic Character, Modern Clean',
         excerpt: 'Cleaning Hillcrest craftsman homes — caring for century-old hardwood, vintage tile, and urban dust from University Ave without damaging historic character.',
         category: 'Local Guide',
@@ -640,6 +680,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         slug: 'la-jolla-condo-cleaning-guide',
+        metaTitle: "La Jolla Condo Cleaning Guide | Metla",
+        metaDescription: "For La Jolla condo owners: beachfront high-rises on Coast Blvd, UTC-area complexes, building vendor rules, and getting compact layouts clean.",
         title: 'La Jolla Condo Cleaning: High-Rise and Beachfront Living Guide',
         excerpt: 'Everything La Jolla condo and apartment owners need to know about professional cleaning — from beachfront high-rises along Coast Blvd to UTC-adjacent complexes, UCSD student housing turnover, and compact layout efficiency.',
         category: 'Local Guide',

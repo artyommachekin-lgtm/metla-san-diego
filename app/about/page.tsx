@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Sun, Waves, Building2, ArrowRight, ShieldCheck, HeartHandshake, MapPin } from 'lucide-react';
 import { COMPANY_NAME, LOCATIONS, COMPANY_ADDRESS, BUSINESS_HOURS, PHONE_NUMBER } from '@/constants';
 import { SITE_CONFIG } from '@/src/config/site-config';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = `About Us | ${COMPANY_NAME}`;
 const pageDescription = 'Meet the team behind Metla House Cleaning. Former property managers bringing hospitality-grade cleaning standards to San Diego homes for over 3 years.';
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: pageDescription,
   alternates: { canonical: '/about' },
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
     url: '/about',

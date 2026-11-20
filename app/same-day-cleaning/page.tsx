@@ -5,6 +5,7 @@ import { SITE_CONFIG } from '@/src/config/site-config';
 import { Clock, Phone, ArrowRight, Check, Star, Calendar, Zap, Shield, MapPin, CheckCircle } from 'lucide-react';
 import FAQSchema, { FAQItem } from '@/components/FAQSchema';
 import { BLOG_POSTS } from '@/data/blog-posts';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 // Same Day Cleaning FAQs for rich snippets
 const SAME_DAY_FAQS: FAQItem[] = [
@@ -30,14 +31,15 @@ const SAME_DAY_FAQS: FAQItem[] = [
   },
 ];
 
-const pageTitle = `Same Day Cleaning Service San Diego | Emergency House Cleaning | ${SITE_CONFIG.companyName}`;
-const pageDescription = `Need cleaning today? ${SITE_CONFIG.companyName} offers same day house cleaning in San Diego, La Jolla, Pacific Beach & surrounding areas. Call ${SITE_CONFIG.phone} for urgent cleaning requests.`;
+const pageTitle = `Same-Day House Cleaning in San Diego | Metla`;
+const pageDescription = `Need a cleaner today? How same-day house cleaning works in San Diego, La Jolla and Pacific Beach, what it covers, and how to get on the schedule.`;
 
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   alternates: { canonical: '/same-day-cleaning' },
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
     url: '/same-day-cleaning',

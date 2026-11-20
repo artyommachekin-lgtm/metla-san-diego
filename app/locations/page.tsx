@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { LOCATIONS, SERVICES, COMPANY_NAME, PHONE_NUMBER } from '@/constants';
 import { MapPin, CheckCircle, Phone, ArrowRight, Clock, Shield, Star, Users, Home } from 'lucide-react';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const DOMAIN = 'metlahousecleaningsandiego.com';
 
@@ -9,14 +10,15 @@ interface LocationsByType {
   [key: string]: typeof LOCATIONS;
 }
 
-const pageTitle = `Areas We Serve | House Cleaning Services in San Diego County | ${COMPANY_NAME}`;
-const pageDescription = `Professional house cleaning services across San Diego County. We serve ${LOCATIONS.length}+ neighborhoods including La Jolla, Pacific Beach, Hillcrest, Coronado, and more. Book online or call today!`;
+const pageTitle = `Areas We Serve in San Diego County | ${COMPANY_NAME}`;
+const pageDescription = `Metla cleans homes in ${LOCATIONS.length} San Diego County neighborhoods, from La Jolla and Pacific Beach to Hillcrest, Coronado and Eastlake.`;
 
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   alternates: { canonical: '/locations' },
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
     url: '/locations',

@@ -18,15 +18,17 @@ import { SERVICES, LOCATIONS, COMPANY_NAME, PHONE_NUMBER } from '@/constants';
 import { SITE_CONFIG } from '@/src/config/site-config';
 import FAQSchema, { FAQItem } from '@/components/FAQSchema';
 import { BLOG_POSTS } from '@/data/blog-posts';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
-const pageTitle = `House Cleaning San Diego — 245+ Five-Star Reviews | ${COMPANY_NAME}`;
-const pageDescription = 'House cleaning in San Diego with 245+ five-star reviews. 1-2 insured cleaners, the time the work actually takes, no shortcuts. Standard, deep, move-in/out & Airbnb turnover. Book online.';
+const pageTitle = `House Cleaning San Diego: ${SITE_CONFIG.socialProof.aggregateRating.ratingCount} Google Reviews | Metla`;
+const pageDescription = 'Prices, visit lengths and what each service includes: standard, deep, move-in/out and Airbnb turnover cleaning by 1-2 insured cleaners.';
 
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   alternates: { canonical: '/house-cleaning' },
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
     url: '/house-cleaning',

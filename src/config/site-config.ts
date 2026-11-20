@@ -163,9 +163,9 @@ export const SITE_CONFIG = {
     // SOCIAL & OG IMAGES
     // ============================================
     social: {
-        ogImage: "/images/og-san-diego.jpg",
-        ogImageWidth: 1200,
-        ogImageHeight: 630,
+        ogImage: "/images/logo512.png",
+        ogImageWidth: 512,
+        ogImageHeight: 512,
         logoUrl: "/images/logo.png",
     },
 
@@ -174,7 +174,7 @@ export const SITE_CONFIG = {
     // ============================================
     seo: {
         siteTitle: "Metla House Cleaning San Diego | Premium House Cleaning Services",
-        metaDescription: "San Diego's trusted house cleaning services. Professional house cleaners from La Jolla to Chula Vista — deep cleaning, standard cleaning, vacation rental turnovers, and move-in/out cleaning. Fully insured.",
+        metaDescription: "Recurring, deep, move-in/out and Airbnb turnover cleaning from La Jolla to Chula Vista, on a 50-point checklist. Licensed, bonded and insured.",
         keywords: [
             "house cleaning San Diego",
             "maid service San Diego",

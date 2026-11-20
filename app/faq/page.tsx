@@ -1,15 +1,17 @@
 import type { Metadata } from 'next';
 import FAQContent from './FAQContent';
 import { COMPANY_NAME } from '@/constants';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = `Frequently Asked Questions | ${COMPANY_NAME} San Diego`;
-const pageDescription = 'Get answers to common questions about house cleaning services in San Diego. Learn about pricing, scheduling, our cleaning process, and what makes Metla different.';
+const pageDescription = 'Answers about house cleaning in San Diego: pricing, scheduling, what each service includes, payment, and our 24-hour satisfaction commitment.';
 
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   alternates: { canonical: '/faq' },
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
     url: '/faq',

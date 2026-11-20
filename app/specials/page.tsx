@@ -14,15 +14,17 @@ import { COMPANY_NAME, PHONE_NUMBER, LOCATIONS } from '@/constants';
 import { SITE_CONFIG } from '@/src/config/site-config';
 import FAQSchema, { FAQItem } from '@/components/FAQSchema';
 import { BLOG_POSTS } from '@/data/blog-posts';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
-const pageTitle = `House Cleaning Specials & Discounts | San Diego | ${COMPANY_NAME}`;
-const pageDescription = `Host-Ready Holiday Clean in San Diego: book a deep clean by December 15 for a visit December 16 to 23. New clients take $40 off with code HOLIDAY40. Call ${PHONE_NUMBER}.`;
+const pageTitle = `House Cleaning Specials in San Diego | Metla`;
+const pageDescription = `Host-Ready Holiday Clean: book a San Diego deep clean by December 15 for a visit December 16 to 23. New clients take $40 off with code HOLIDAY40.`;
 
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   alternates: { canonical: '/specials' },
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
     url: '/specials',

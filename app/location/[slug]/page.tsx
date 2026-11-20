@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { LOCATIONS, COMPANY_NAME } from '@/constants';
 import LocationPageContent from './LocationPageContent';
+import { DEFAULT_OG_IMAGES, fitTitle } from '@/utils/seo';
 
 export function generateStaticParams() {
   return LOCATIONS.map((location) => ({
@@ -19,14 +20,18 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!location) return {};
 
   const title = LOCATION_TITLE_OVERRIDES[params.slug]
-    || `Top-Rated House Cleaning in ${location.name}, San Diego | Professional Cleaning Services`;
-  const description = location.metaDescription || `Professional house cleaning and maid services in ${location.name}, San Diego. ${location.description} Licensed, bonded and insured.`;
+    || fitTitle(
+      `Top-Rated House Cleaning in ${location.name}, San Diego | Metla`,
+      `Top-Rated House Cleaning in ${location.name} | Metla`,
+    );
+  const description = location.metaDescription || `House cleaning in ${location.name}, San Diego: ${location.description} Licensed, bonded and insured.`;
 
   return {
     title,
     description,
     alternates: { canonical: `/location/${params.slug}` },
     openGraph: {
+      images: DEFAULT_OG_IMAGES,
       title,
       description,
       url: `/location/${params.slug}`,

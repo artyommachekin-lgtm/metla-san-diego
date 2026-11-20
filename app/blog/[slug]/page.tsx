@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { BLOG_POSTS } from '@/data/blog-posts';
+import { fitTitle } from '@/utils/seo';
 import { COMPANY_NAME } from '@/constants';
 import BlogPostContent from './BlogPostContent';
 
@@ -14,15 +15,16 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const post = BLOG_POSTS.find(p => p.slug === params.slug);
   if (!post) return {};
 
-  const title = `${post.title} | ${COMPANY_NAME}`;
+  const title = post.metaTitle ?? fitTitle(`${post.title} | ${COMPANY_NAME}`, `${post.title} | Metla`);
+  const description = post.metaDescription ?? post.excerpt;
 
   return {
     title,
-    description: post.excerpt,
+    description,
     alternates: { canonical: `/blog/${params.slug}` },
     openGraph: {
       title,
-      description: post.excerpt,
+      description,
       url: `/blog/${params.slug}`,
       images: [{ url: post.image, alt: post.imageAlt }],
       type: 'article',
@@ -32,7 +34,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     twitter: {
       card: 'summary_large_image',
       title,
-      description: post.excerpt,
+      description,
     },
   };
 }

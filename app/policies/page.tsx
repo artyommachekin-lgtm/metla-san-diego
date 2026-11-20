@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { PHONE_NUMBER, COMPANY_NAME } from '@/constants';
 import { ShieldAlert, CreditCard, Clock, Ban, AlertTriangle, CheckCircle } from 'lucide-react';
 import { SITE_CONFIG } from '@/src/config/site-config';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = `Company Policies | ${COMPANY_NAME}`;
 const pageDescription = 'Transparent policies for Metla House Cleaning including pricing, cancellation, payment terms, and our satisfaction commitment.';
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description: pageDescription,
   alternates: { canonical: '/policies' },
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
     url: '/policies',
