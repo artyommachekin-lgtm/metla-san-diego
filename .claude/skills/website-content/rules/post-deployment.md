@@ -4,6 +4,8 @@ description: MANDATORY post-deployment checklist. Run after every git push that 
 
 # Post-Deployment Workflow
 
+> **Updated Nov 20, 2026:** where this file disagrees with `page-checklist.md` (same folder), page-checklist.md wins. Reasons: `.agent-memory/rules-review-2026-11-20.md`.
+
 ## 1. Build Verification
 - Run `next build` locally before pushing
 - Verify no TypeScript errors, no missing imports, no broken links
@@ -24,10 +26,11 @@ After every git push that adds or changes content:
 ## 3. Schema Validation
 For new blog posts, verify schemas at https://validator.schema.org:
 - ArticleSchema renders correctly
-- FAQSchema renders correctly
-- HowToSchema renders correctly (if applicable)
+- FAQSchema renders correctly (only if present; it is optional)
+- (HowTo is not added to new pages; Google's test tool no longer covers FAQ or HowTo results)
 
 ## 4. Live Page Check
 - Visit the deployed page on Vercel
 - Verify OG tags via social media debugger
 - Verify meta description matches intent
+- Live HTML (page-checklist H): status 200, title ≤60, description ≤155, one H1, canonical, the part-B links present in the source; "Updated" date honest

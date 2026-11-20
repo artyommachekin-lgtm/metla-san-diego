@@ -18,7 +18,7 @@ description: Protocol for using multiple agents in parallel for content creation
 
 ## Context Each Agent Needs
 Every content-writing agent must receive:
-- The specific workflow files to follow (blog-seo.md, content-accuracy.md, brand_voice.md, keyword-optimization.md)
+- The specific workflow files to follow (page-checklist.md as the tie-breaker, blog-seo.md, content-accuracy.md, brand_voice.md, keyword-optimization.md)
 - The target keywords for that piece
 - The content accuracy risk flags for that topic
 - The zone alignment from location_logic.md
@@ -27,6 +27,6 @@ Every content-writing agent must receive:
 ## Post-Agent Verification
 After all agents complete:
 1. Run `next build` to verify no errors
-2. Spot-check 1 random blog for keyword density compliance
+2. Spot-check 1 random blog against page-checklist.md (title, description, word floor, links)
 3. Verify internal links resolve correctly
 4. Git commit + push → run post-deployment.md workflow

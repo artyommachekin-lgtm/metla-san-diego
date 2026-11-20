@@ -89,7 +89,7 @@ Our cleaners are vetted independent pros; equipment varies between teams. So:
 
 ### 4f. Channel-specific hard rules
 - **GBP posts & offers: NO phone numbers in the text** — Google auto-rejects them. Drive action with the CTA button instead.
-- **Blogs & web pages: the literal phrase "house cleaning San Diego" must appear** (see §7).
+- **Blogs & web pages: each page's own search phrase appears in the title, H1 and first paragraph** (see §7; the old sitewide "house cleaning San Diego" rule is retired — page-checklist.md D5).
 
 ---
 
@@ -139,22 +139,22 @@ Source of truth: `constants.ts → SERVICES`. Summary:
 
 ## 7. SEO & keyword must-dos (blogs & web pages)
 
-**Primary keyword:** `house cleaning san diego` — must appear in the **title tag, H1, first 100 words, and meta description**, and at least once in body. Density cap: **max 3 exact-match uses per 1,500 words**; use variations otherwise.
+**Keyword:** each page's own search phrase ("[service] in [area]") in the **title tag, H1 and first paragraph**, then write naturally. No density arithmetic. `house cleaning san diego` belongs to the main pages; it is no longer required on every page (retired Nov 20, 2026 — page-checklist.md D5).
 
 Variations: *san diego house cleaning, house cleaning services in san diego, professional house cleaners san diego, residential cleaning san diego, maid service san diego, home cleaning san diego.*
 Service-specific: deep cleaning SD / move-in(out) cleaning SD / post-construction cleaning SD / **airbnb cleaning san diego, VRBO cleaning san diego, vacation rental turnover cleaning.**
 
 **Anti-stuffing:** never two keyword phrases in consecutive sentences; max 1 per sentence; only ~50% of H2s carry the primary keyword. If it sounds forced, rewrite.
 
-**GEO (local authority):** name **2 specific landmarks**, an **intersection/freeway access**, and **adjacent neighborhoods**; use local vernacular (SD: marine layer, Santa Ana dust, canyon breeze).
+**GEO (local authority):** real jobs and facts for the area; landmarks or freeway access only where true and natural; adjacent neighborhoods; local vernacular where true (SD: marine layer, Santa Ana dust, canyon breeze).
 
 **AI-Overview:** the **first sentence under each H2 is a direct factual answer** (e.g., "A deep clean for a 2-bed North Park home typically runs $300–$450."). Add an FAQ section.
 
-**Structure:** H1 = "[Service] in [Neighborhood]…"; Title = "[Keyword] | [Neighborhood] | Metla Cleaning"; meta starts with a verb, ≤155 chars.
+**Structure:** H1 = "[Service] in [Neighborhood]…"; Title = "[Keyword] | [Neighborhood] | Metla Cleaning"; meta starts with a verb, ≤155 chars. Title ≤60 characters incl. brand; meta must not restate the title (page-checklist.md D).
 
 **Internal links — every page needs ≥3:** up to the city hub, sideways to a related service/blog, and a conversion link to `/booking`.
 
-**Anti-duplicate (doorway penalty):** rotate the intro hook per page — **A) Local Pain**, **B) Lifestyle**, **C) Real Estate** — and never use the same hook on two consecutive pages. Check `data/blog-posts.ts` for topic overlap before writing; new post must carry the neighborhood name and a meta that shares ≤3 consecutive words with any existing post.
+**Anti-duplicate (doorway penalty):** no rotating hooks (retired Nov 20, 2026). Pages differ because their jobs and facts differ; run the swap test in `.agent/workflows/page-checklist.md` (A3). Check `data/blog-posts.ts` for topic overlap before writing; new post must carry the neighborhood name and a meta that shares ≤3 consecutive words with any existing post.
 
 ## 8. Channel notes
 
@@ -171,10 +171,30 @@ Service-specific: deep cleaning SD / move-in(out) cleaning SD / post-constructio
 - [ ] No HEPA/Dyson/"hospital-grade"; "professional-grade" used instead
 - [ ] No team size implying 3+ ; no specialty-surface-care-as-standard
 - [ ] No banned Anti-AI words; reads like a human
-- [ ] (Blog/page) "house cleaning San Diego" present; keyword placement + GEO + ≥3 internal links + rotated hook
+- [ ] (Blog/page) page's own phrase in title, H1, first paragraph; title ≤60, meta ≤155; real local facts (swap test passes); ≥3 internal links in and out; dates honest — page-checklist.md
 - [ ] (GBP) no phone number in text; CTA button set
 - [ ] Right location/profile (San Diego vs La Jolla vs Miami) — no cross-contamination
 
 ## 10. Sources consolidated here
 
 `.claude/skills/website-content/rules/brand-voice.md` · `.agent/workflows/content-accuracy.md` · `.claude/skills/website-content/rules/seo-rules.md` · `.claude/skills/website-content/rules/keyword-optimization.md` · `constants.ts → SERVICES` · `content/blog/VacationRentalTipsPage.tsx` · `content/blog/LaJollaVacationRentalPage.tsx` · `app/faq/FAQContent.tsx`. Mirror articles also live in `Metla-Vault/wiki/content-playbook/`.
+
+## Captions and post text — the owner's rules (set Nov 17–19, 2026)
+Applies to every Facebook and Instagram caption and every Google post text, in both cities. These came from the owner correcting drafts line by line; they override anything looser above.
+
+1. **Write the feeling, not the picture.** Never describe what is in the photo ("A dining room in North Miami Beach after a clean" is wrong). Write how a person feels in the clean space.
+2. **Positive feelings only.** Guests walk into a clean, welcoming space and enjoy it; they praise the home; the host feels proud and happy. Never remind people of shame, mess, embarrassment or rushing to hide things, not even as a contrast ("for once you're not rushing to hide anything" was rejected).
+3. **Sound like a person.** No choppy sales lines, no scene-setting, no explaining the obvious (that a rental is cleaned between guests), no itemised list of what gets cleaned.
+4. **Never imply how long a job takes**, and never state hours ("we spent last weekend…" was rejected; a turnover is a few hours).
+5. **Shape:** one or two sentences of feeling → the areas we serve, by their real names (the SEO words stay) → the current offer in one plain sentence → phone and link → 3 to 5 hashtags.
+6. **Approved model (San Diego, 11/19/2026):**
+   > Guests notice the bathroom first. When it looks like this, they relax, and so do you.
+   >
+   > We clean vacation rentals and homes all over San Diego: Clairemont, Pacific Beach, La Jolla, Mission Valley, Chula Vista. Family coming for the holidays? There's still time to book a deep clean for the week before Christmas (book by December 15), and new clients get $40 off with code HOLIDAY40.
+   >
+   > Call or text (707) 414-8930, or book at metlahousecleaningsandiego.com/specials.
+7. **Photos:** a whole room, beautifully presented — a kitchen, a spotless bathroom, a bedroom, a living or dining room. Never a sink close-up ("anybody can clean a sink"). A stove close-up only when the post is specifically about the stove. Posts are rendered images (brand, area label, short headline), not plain photo dumps. Offer images for Google carry no city; social images carry a city or area label.
+8. **Area names:** name a neighbourhood for a photo only when the job record says the job was there; otherwise the city. Areas we serve may always be listed in the caption.
+9. **Always:** no cleaner names, nothing that identifies a home, no promised outcomes; the website checklists are the authority on what a service includes.
+10. **Google:** promos go up as Update posts with a Learn more button (Offer posts alone did not show publicly, 11/17/2026).
+11. **Facebook and Instagram web links are rationed (found 11/19/2026).** Meta allows this page 2 posts with a web link per calendar month on the free plan ("Get Meta One" is the paid way out — not used). A caption with a web address cannot be published once the two are spent; the allowance resets on the 1st. So: social captions end on the phone number only ("Call or text (707) 414-8930." / "Call (786) 723-7533."), and the two links a month are saved for the posts where the click matters most (one San Diego, one Miami). Before writing a social caption with a link, check the composer's "links remaining" badge. Google posts are not affected: the Learn more button stays.

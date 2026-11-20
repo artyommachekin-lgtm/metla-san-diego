@@ -23,14 +23,16 @@ Determine scope based on context:
 
 Read every rule file completely before scanning any content. **Start with the consolidated guide — it summarizes and prioritizes everything below, plus the house voice:**
 
+**TIE-BREAKER: [rules/page-checklist.md](rules/page-checklist.md) (Nov 20, 2026; master copy `.agent/workflows/page-checklist.md`). Where any rule file below disagrees with it, page-checklist.md wins. Read it first.**
+
 0. **[../../../.agent-memory/copywriter.md](../../../.agent-memory/copywriter.md) — the single source of truth for voice (incl. §2.5 house style), per-service scope (turnover ≠ deep clean), and claim rules. Read it first.**
 1. [rules/content-accuracy.md](rules/content-accuracy.md) — Legal/truth: service inclusions, forbidden guarantees, team size, surface care, equipment claims, scope of work
 2. [rules/brand-voice.md](rules/brand-voice.md) — Tone: forbidden AI words, active voice, key differentiators
-3. [rules/blog-seo.md](rules/blog-seo.md) — Blog SEO: triple schema, E-E-A-T, internal links (5 min), headings, quick-answer box, word count
-4. [rules/blog-images.md](rules/blog-images.md) — Images: verified Unsplash URLs, alt text, lazy loading, uniqueness
-5. [rules/keyword-optimization.md](rules/keyword-optimization.md) — Keywords: density caps, anti-stuffing, cannibalization check
+3. [rules/blog-seo.md](rules/blog-seo.md) — Blog SEO: Article schema, E-E-A-T, internal links (3+ out, 2+ in), headings, quick-answer box, word floor (page-checklist C)
+4. [rules/blog-images.md](rules/blog-images.md) — Images: our own photos only, alt text, lazy loading, uniqueness
+5. [rules/keyword-optimization.md](rules/keyword-optimization.md) — Keywords: each page's own phrase, anti-stuffing, cannibalization check
 6. [rules/location-logic.md](rules/location-logic.md) — Zone alignment: correct service focus per neighborhood
-7. [rules/seo-rules.md](rules/seo-rules.md) — GEO/AI SEO: micro-location signals, direct answers, duplicate prevention hooks
+7. [rules/seo-rules.md](rules/seo-rules.md) — GEO/AI SEO: real local facts, direct answers, swap test
 
 ### Step 2: Deep-read every content file
 
@@ -64,14 +66,15 @@ Brand voice (brand-voice.md):
 
 SEO structure (blog-seo.md):
 - ArticleSchema present with authorType="Person"
-- FAQSchema present with 4+ real Q&As
-- HowToSchema present (when applicable) with 4+ steps, no brand names in supplies
-- quick-answer CSS class on first content section
-- 5+ outbound internal links (up to hub, service page, location page, related blog, /booking CTA)
+- FAQ markup optional; if present it matches a visible FAQ (do not flag absence)
+- HowTo markup: not added to new pages; existing markup left alone (do not flag)
+- Quick-answer box on first content section (for readers; Speakable not required)
+- 3+ outbound links (up to hub, sideways to a related page, /booking), real <a href> in the server HTML
 - 2+ inbound links from other content pages (orphan page detection — blog-seo.md §6b)
 - H1→H2→H3 hierarchy (no skipped levels)
-- Word count 1200+ (estimate from JSX text content)
-- Published/Updated dates displayed
+- Word count at or above the page-type floor (page-checklist C) — a thin-page check, never a target
+- Published/Updated dates displayed; Updated changes only when content changed
+- Title 60 characters or fewer incl. brand; meta description 155 or fewer and not a restatement of the title
 - AuthorBio component at bottom
 
 Images (blog-images.md):
@@ -79,21 +82,20 @@ Images (blog-images.md):
 - decoding="async" on all images
 - Explicit width and height attributes
 - Descriptive alt text (not generic "cleaning service")
-- Verified Unsplash CDN URL format
-- No duplicate photo IDs across blog posts
-- **Broken image check**: curl every Unsplash URL in `data/blog-posts.ts` and every `<img src=` in blog post components — must return HTTP 200. Flag any non-200 as LEGAL RISK (broken thumbnails visible to users and Google).
+- Our own photo (photo door), whole room; no stock or generated images on new or refreshed pages
+- No duplicate photos across posts
+- **Broken image check**: curl every image URL in `data/blog-posts.ts` and every `<img src=` in blog post components — must return HTTP 200. Flag any non-200 as LEGAL RISK (broken thumbnails visible to users and Google).
 
 Keywords (keyword-optimization.md):
-- Primary keyword in title, H1, first 100 words, and meta description
-- Max 3 exact-match primary keyword per 1500 words
+- The page's own search phrase in title, H1 and first paragraph
+- No keyword-density arithmetic; write naturally
 - No same keyword phrase in consecutive sentences
 - No more than 1 keyword per sentence
-- 50% of H2s contain primary keyword, rest use variations
 
 **For location pages** (`app/location/`):
 - Zone alignment (location-logic.md): service focus matches zone (coastal=vacation rental, suburban=deep clean, urban=standard)
-- GEO signals (seo-rules.md): 2+ specific landmarks, intersection/highway access, nearby neighborhoods mentioned, local vernacular used
-- Duplicate prevention (seo-rules.md): narrative hook (A/B/C) varies from adjacent pages
+- GEO signals (seo-rules.md): real jobs and facts for the area; landmarks only where true; nearby neighborhoods; local vernacular where true
+- Duplicate prevention: swap test (replace the area name; if the text still reads true, it is not about that area)
 - Content accuracy: all rules from above
 - Brand voice: all rules from above
 
@@ -120,8 +122,8 @@ Present findings as tables grouped by severity:
 ## SEO (fix before next deployment)
 | File | Line | Issue | Rule |
 |------|------|-------|------|
-| content/blog/Example.tsx | — | Missing FAQSchema | blog-seo.md §1C |
-| content/blog/Example.tsx | — | Only 3 internal links (need 5) | blog-seo.md §6 |
+| content/blog/Example.tsx | — | Title over 60 characters | page-checklist.md D1 |
+| content/blog/Example.tsx | — | Only 2 links out (need 3) | page-checklist.md B2 |
 
 ## STYLE (fix when convenient)
 | File | Line | Issue | Rule |

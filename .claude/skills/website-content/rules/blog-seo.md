@@ -4,20 +4,22 @@ description: MANDATORY BLOG SEO CHECKLIST. Must be used for every new blog post 
 
 # Blog Post SEO Optimization Workflow
 
-## 1. Triple Schema Markup (REQUIRED)
-Every blog post MUST render all three JSON-LD schemas at the top of the component:
+> **Updated Nov 20, 2026:** where this file disagrees with `page-checklist.md` (same folder), page-checklist.md wins. Reasons: `.agent-memory/rules-review-2026-11-20.md`.
+
+## 1. Schema Markup (Article required; FAQ optional; HowTo not added)
+Every blog post MUST render ArticleSchema at the top of the component. FAQ and HowTo below are not required:
 
 ### A. ArticleSchema
 - `title`: Post headline (matches H1)
-- `description`: Post summary (matches meta description). ⚠️ MUST NOT be identical to the `title` — write a unique 1-2 sentence summary.
+- `description`: Post summary (matches meta description). ⚠️ MUST NOT be identical to the `title` — write a unique 1-2 sentence summary, 155 characters or fewer, not a restatement of the title.
 - `slug`: URL slug
 - `datePublished`: ISO date (YYYY-MM-DD)
-- `dateModified`: ISO date (YYYY-MM-DD) — update when content changes
+- `dateModified`: ISO date (YYYY-MM-DD) — change ONLY when the content really changed
 - `authorName`: "Art Machekin" (or new author)
 - `authorType`: "Person" (NOT "Organization" — Person gives E-E-A-T signals)
 - `authorJobTitle`: "Founder" (or appropriate title)
 
-### B. HowToSchema (when applicable)
+### B. HowToSchema (RETIRED: Google removed HowTo rich results in 2023; do not add to new pages, leave existing ones alone)
 - `name`: "How to [action] in [location]"
 - `description`: Brief overview
 - `totalTime`: ISO 8601 duration (e.g., "PT6H")
@@ -26,8 +28,8 @@ Every blog post MUST render all three JSON-LD schemas at the top of the componen
 - `tool`: Array of tool names
 - ⚠️ Follows content-accuracy.md constraints (no HEPA, no chemical promises)
 
-### C. FAQSchema
-- `faqs`: Array of {question, answer} — minimum 4 FAQs
+### C. FAQSchema (OPTIONAL: FAQ rich results ended May 7, 2026; existing markup stays; a visible FAQ for readers is fine)
+- `faqs`: if used, {question, answer} matching the visible FAQ
 - Questions must be real queries people search for
 - Answers must be direct and factual (AI SEO snippable)
 - ⚠️ Follows content-accuracy.md constraints (no guarantees)
@@ -46,19 +48,19 @@ Every blog post MUST render all three JSON-LD schemas at the top of the componen
 - `datePublished` and `dateModified` in blog-posts.ts metadata
 - These flow to OG `article:published_time` and `article:modified_time` automatically
 
-## 4. Quick Answer Box (AI SEO + Voice Search)
+## 4. Quick Answer Box (for readers)
 - First content section after hero
-- MUST include CSS class `quick-answer` (for SpeakableSchema selector)
+- Keep CSS class `quick-answer` for styling. Speakable markup is not required.
 - First sentence must be a **direct, factual answer** to the page's primary query
 - Format: `<div className="quick-answer bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg">`
 
 ## 5. Heading Hierarchy
-- **H1**: One per page (in hero), includes primary keyword + location
+- **H1**: One per page (in hero), includes the page's own search phrase
 - **H2**: Section headers, each starts with direct answer sentence
 - **H3**: Sub-sections within H2s
 - Never skip levels (H1 → H3 is wrong, must go H1 → H2 → H3)
 
-## 6. Internal Linking (Spider Web — 5 minimum)
+## 6. Internal Linking (3+ out: up to the hub, sideways, /booking — page-checklist B2)
 Every blog post must link to:
 1. **Up**: `/locations` or `/` (city hub)
 2. **Service**: Relevant service page (e.g., `/service/deep-cleaning`)
@@ -82,8 +84,8 @@ Every blog post must be linked TO from at least 2 other content pages (blog post
 ## 7. Image Optimization
 - All images: `loading="lazy"`, `decoding="async"`, explicit `width`/`height`
 - Alt text: Descriptive of the specific subject (per blog-images.md)
-- Featured image: Verified Unsplash URL (per blog-images.md)
-- In-content images: Real photos preferred, Unsplash fallback
+- Featured image: our own whole-room after-photo from the photo door (page-checklist F). No stock or generated images.
+- In-content images: our own photos only
 
 ## 8. Registration (4 files to update)
 1. `data/blog-posts.ts` — Add metadata entry
@@ -101,7 +103,7 @@ These are handled automatically by the infrastructure:
 - ✅ Resource hints (preconnect) — from `layout.tsx`
 - ✅ CollectionPage schema on blog listing — from `app/blog/page.tsx`
 
-## 10. Word Count Target
-- Minimum: 1200 words for ranking strength
-- Ideal: 1500-2000 words for comprehensive coverage
+## 10. Word Count Floor (page-checklist C)
+- Floor: 800 words for a blog post — a thin-page check, not a target
+- No ideal length: stop when the question is answered; never pad
 - Never pad with fluff — every sentence must add value
