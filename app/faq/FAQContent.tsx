@@ -114,7 +114,7 @@ export default function FAQContent() {
       questions: [
         {
           question: "Why shouldn't I hire an independent cleaner?",
-          answer: "Independent cleaners often lack insurance, bonding, and accountability. If they cancel, you're stuck. If something breaks, you're unprotected. With Metla, you get insured professionals, backup protocols to minimize disruptions, quality assurance, and customer support. The peace of mind is worth it."
+          answer: "Independent cleaners often lack insurance, bonding, and accountability. If they cancel, you're stuck. If something breaks, you're unprotected. With Metla, you get licensed, bonded and insured professionals, backup protocols to minimize disruptions, quality assurance, and customer support. The peace of mind is worth it."
         },
         {
           question: "Do you bring all the necessary equipment and solutions?",

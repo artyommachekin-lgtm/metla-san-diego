@@ -57,7 +57,7 @@ export default function HouseCleaningPage() {
     },
     {
       question: "Are your house cleaners insured?",
-      answer: "Yes. Metla House Cleaning is licensed, bonded and insured. We hire only 1 in 50 applicants, and every cleaner is interviewed before joining."
+      answer: "Yes. Metla House Cleaning is licensed, bonded and insured. Only 1 in 50 applicants joins our team, and every technician is interviewed before joining."
     },
     {
       question: "Can I leave my house while the cleaners are working?",
@@ -495,7 +495,7 @@ export default function HouseCleaningPage() {
                 Carefully Selected Cleaning Professionals
               </h3>
               <p className="text-slate-600 leading-relaxed mb-6">
-                Every Metla cleaner follows our tested cleaning checklists and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in San Diego.
+                Every Metla cleaner follows our tested cleaning checklists and customer service standards. We work with cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in San Diego.
               </p>
               <p className="text-slate-600 leading-relaxed">
                 The same checklists apply on every visit, whichever cleaner comes. Every home gets safe, tested all-purpose products that work on any surface. For specialized treatments — marble polishing, hardwood conditioning, natural stone care — just let us know when booking and we&apos;ll bring the right products for the job.

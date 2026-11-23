@@ -151,7 +151,7 @@ export default function LocationsPage() {
             </div>
             <div className="flex items-center gap-3">
               <Users className="w-6 h-6 text-teal-600" />
-              <span className="text-slate-700 font-medium">1 in 50 Applicants Hired</span>
+              <span className="text-slate-700 font-medium">1 in 50 Applicants Selected</span>
             </div>
             <div className="flex items-center gap-3">
               <Star className="w-6 h-6 text-teal-600" />
