@@ -93,3 +93,6 @@ Checked against Google's own AI guide (May 2026), the AI-search sections of loca
 8. **Fresh, honest dates.** Pages whose facts changed get updated and say so; nothing claims a date it did not earn.
 9. **Off the website** (most of AI visibility for a local business lives here): complete Google profiles with services and regular posts; a steady flow of recent reviews that mention the service and the area; Bing Places and Bing Webmaster (ChatGPT search leans on Bing's index); the same name, address and phone everywhere; real mentions on local sites.
 10. **Do not chase.** `llms.txt` (both sites have one; Google ignores it and no major AI provider has confirmed using it), "chunking", special AI markup, bought or planted mentions. No points are owed to any tool's score.
+
+## Insurance wording (owner rule, 11/23/2026)
+"Licensed, bonded and insured" is true for both cities (San Diego and Miami) and stays on the sites. When a sentence that mentioned insurance is reworded, the insurance part is replaced with that exact wording, never dropped. Every service meta description ends with "Licensed, bonded and insured." and stays at 155 characters or fewer.

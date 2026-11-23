@@ -21,7 +21,7 @@ import { BLOG_POSTS } from '@/data/blog-posts';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = `House Cleaning San Diego: ${SITE_CONFIG.socialProof.aggregateRating.ratingCount} Google Reviews | Metla`;
-const pageDescription = 'Prices, visit lengths and what each service includes: standard, deep, move-in/out and Airbnb turnover cleaning by 1-2 insured cleaners.';
+const pageDescription = 'Prices, visit lengths and what each service includes: standard, deep, move-in/out and Airbnb turnovers, by 1-2 cleaners. Licensed, bonded and insured.';
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -61,7 +61,7 @@ export default function HouseCleaningPage() {
     },
     {
       question: "Can I leave my house while the cleaners are working?",
-      answer: "Absolutely! Many of our clients provide access through lockboxes, smart locks, or doormen so they don't need to be present. Our cleaners can work independently while you're at work, running errands, or simply relaxing elsewhere. We'll update you when we arrive and send a completion notification when finished."
+      answer: "Absolutely! Many of our clients provide access through lockboxes, smart locks, or doormen so they don't need to be present. Metla is licensed, bonded and insured, and our cleaners can work independently while you're at work, running errands, or simply relaxing elsewhere. We'll update you when we arrive and send a completion notification when finished."
     },
     {
       question: "What areas in San Diego do you serve?",

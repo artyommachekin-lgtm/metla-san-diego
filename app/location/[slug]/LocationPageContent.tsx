@@ -148,7 +148,7 @@ const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug, recentC
                       <h3 className="font-bold text-slate-900">Licensed, Bonded and Insured</h3>
                     </div>
                     <p className="text-sm text-slate-600">
-                      We work with experienced cleaners, chosen 1 in 50 applicants and familiar with {location.name} homes.
+                      Metla is licensed, bonded and insured, and we work with experienced cleaners, chosen 1 in 50 applicants and familiar with {location.name} homes.
                     </p>
                   </div>
                   <div className="p-5 bg-slate-50 rounded-xl">
