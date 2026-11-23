@@ -316,7 +316,7 @@ const LaMesaHouseCleaningPage: React.FC = () => {
                         <div className="bg-teal-600 text-white p-8 rounded-xl my-10 text-center">
                             <h3 className="text-2xl font-bold mb-3">Ready for a Cleaner La Mesa Home?</h3>
                             <p className="text-teal-100 mb-6">
-                                {COMPANY_NAME} serves all of La Mesa — the Village, Grossmont, Lake Murray, and Mount Nebo. Our trained teams understand East County's unique cleaning challenges and adapt their approach to your home's specific materials and needs.
+                                {COMPANY_NAME} serves all of La Mesa — the Village, Grossmont, Lake Murray, and Mount Nebo. Our teams understand East County's unique cleaning challenges and adapt their approach to your home's specific materials and needs.
                             </p>
                             <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                 <Link

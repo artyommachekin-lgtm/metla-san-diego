@@ -122,7 +122,7 @@ export default function FAQContent() {
         },
         {
           question: "How do cleaning technicians clean so fast?",
-          answer: "Our cleaners are trained professionals, not casual laborers. They follow optimized workflows, use professional equipment, and work in teams of two. Years of experience mean they know exactly what to prioritize. Quality isn't sacrificed\u2014efficiency comes from expertise."
+          answer: "Our cleaners are experienced professionals, not casual laborers. They follow our tested cleaning checklists, use professional equipment, and work in teams of two. Years of experience mean they know exactly what to prioritize. Quality isn't sacrificed\u2014efficiency comes from expertise."
         },
         {
           question: "Are you licensed and insured?",

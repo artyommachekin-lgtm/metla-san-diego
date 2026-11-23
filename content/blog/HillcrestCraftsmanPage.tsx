@@ -39,7 +39,7 @@ const HillcrestCraftsmanPage: React.FC = () => {
         },
         {
             question: "Can you clean a 100-year-old Craftsman without damaging the original finishes?",
-            answer: "Yes. Our team is trained to work carefully around original hardwood, vintage tile, and carved millwork — no wet mopping, no abrasive pads, no harsh chemicals. We do not wax, seal, or refinish hardwood floors. We do not strip or re-glaze vintage tile. The goal is careful maintenance, not restoration. Specialized wood conditioning or tile sealing is handled by a flooring specialist, not a cleaning service."
+            answer: "Yes. Every cleaner follows our tested cleaning checklists and works carefully around original hardwood, vintage tile, and carved millwork — no wet mopping, no abrasive pads, no harsh chemicals. We do not wax, seal, or refinish hardwood floors. We do not strip or re-glaze vintage tile. The goal is careful maintenance, not restoration. Specialized wood conditioning or tile sealing is handled by a flooring specialist, not a cleaning service."
         },
         {
             question: "Should I book a deep clean or standard cleaning for my Hillcrest home?",
@@ -177,7 +177,7 @@ const HillcrestCraftsmanPage: React.FC = () => {
                         <div className="quick-answer bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg mb-8 not-prose">
                             <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
                             <p className="text-slate-700">
-                                <strong>Careful cleaning of a Hillcrest Craftsman starts with dry dusting and gentle methods</strong> — avoid harsh chemicals, abrasive pads, and excess moisture on century-old hardwood, vintage tile, and original millwork. Our team is trained to work carefully around these surfaces: no vinegar, no bleach, no ammonia, no steam mops. Most owners in 92103 start with one deep clean to reset the home, then move to biweekly standard cleaning for ongoing maintenance. A deep clean every 3 to 4 months keeps the home caught up between recurring visits.
+                                <strong>Careful cleaning of a Hillcrest Craftsman starts with dry dusting and gentle methods</strong> — avoid harsh chemicals, abrasive pads, and excess moisture on century-old hardwood, vintage tile, and original millwork. Every cleaner follows our tested cleaning checklists and works carefully around these surfaces: no vinegar, no bleach, no ammonia, no steam mops. Most owners in 92103 start with one deep clean to reset the home, then move to biweekly standard cleaning for ongoing maintenance. A deep clean every 3 to 4 months keeps the home caught up between recurring visits.
                             </p>
                         </div>
 

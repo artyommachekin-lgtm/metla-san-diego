@@ -96,3 +96,6 @@ Checked against Google's own AI guide (May 2026), the AI-search sections of loca
 
 ## Insurance wording (owner rule, 11/23/2026)
 "Licensed, bonded and insured" is true for both cities (San Diego and Miami) and stays on the sites. When a sentence that mentioned insurance is reworded, the insurance part is replaced with that exact wording, never dropped. Every service meta description ends with "Licensed, bonded and insured." and stays at 155 characters or fewer.
+
+## No training claims (owner rule, 11/23/2026)
+Metla works with 1099 contractors, so the sites never say cleaners or teams are trained, receive training, or that Metla trains anyone — on any page, blog posts included, and in titles, descriptions, structured data and llms.txt. The standard wording is "follows our tested cleaning checklists", fitted to the sentence; where the sentence does not need a replacement, delete the claim. Do not touch "Licensed, bonded and insured" while doing this. Check: zero matches for "trained" or "training" about cleaners on any page.

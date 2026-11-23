@@ -241,7 +241,7 @@ export default function HomeContent() {
               <p className="text-slate-700"><strong>50-Point Cleaning Checklist</strong> — Every appointment follows a standardized protocol so nothing is missed, from countertops to floor corners.</p>
             </div>
             <div className="bg-slate-50 p-6 rounded-xl border border-slate-100">
-              <p className="text-slate-700"><strong>Licensed, Bonded and Insured</strong> — Only 1 in 50 applicants joins our team, and every cleaner is trained before entering your home.</p>
+              <p className="text-slate-700"><strong>Licensed, Bonded and Insured</strong> — Only 1 in 50 applicants joins our team, and every cleaner follows our tested cleaning checklists.</p>
             </div>
             <div className="bg-slate-50 p-6 rounded-xl border border-slate-100">
               <p className="text-slate-700"><strong>Same-Day Availability</strong> — Need your home cleaned today? Check our <Link href="/same-day-cleaning" className="text-teal-700 font-medium hover:text-teal-800 underline">same-day cleaning</Link> page for open slots.</p>

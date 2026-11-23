@@ -190,7 +190,7 @@ Metla serves the full island — Coronado Village, the Cays, Silver Strand, and 
         slug: "mission-hills",
         type: "Urban Core",
         description: "Professional cleaning for Mission Hills' historic estates and charming homes.",
-        metaDescription: "Protect Mission Hills' irreplaceable Craftsman details and Talavera tile with pH-safe cleaning from insured teams trained for canyon-edge estates.",
+        metaDescription: "Protect Mission Hills' irreplaceable Craftsman details and Talavera tile with pH-safe cleaning from insured teams who know canyon-edge estates.",
         tagline: "Historic elegance, modern cleanliness.",
         detailedContent: `Mission Hills homes command premium prices because they offer something no new subdivision can — original 1920s Craftsman details, Spanish Colonial character, canyon views toward the harbor, and walkable access to Washington Street and Goldfinch Street. Protecting that investment means maintaining finishes that are irreplaceable if damaged by the wrong cleaning products or neglected maintenance.
 
@@ -563,7 +563,7 @@ Metla serves all of 4S Ranch along with Del Sur, Pacific Highlands Ranch, and pa
             { question: "How much does house cleaning cost in 4S Ranch?", answer: "Standard cleaning in 4S Ranch typically ranges from $140-$350 based on home size, and deep cleaning ranges from $250-$550. Contact us for a free personalized estimate for your 4S Ranch home." },
             { question: "What areas of 4S Ranch do you serve?", answer: "We serve all of 4S Ranch along with Del Sur, Pacific Highlands Ranch, and parts of Santaluz — full coverage across the 92127 and 92130 zip codes." },
             { question: "Do you handle gated community access in 4S Ranch?", answer: "Yes. Our teams are experienced with gated community entry procedures, HOA parking rules, and access coordination throughout 4S Ranch, Del Sur, and Santaluz. We handle the logistics so cleaning happens on schedule without complications." },
-            { question: "Are your 4S Ranch cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our 4S Ranch team is trained on newer construction materials — quartz, stainless steel, engineered flooring, and frameless glass — common throughout the community." }
+            { question: "Are your 4S Ranch cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and every 4S Ranch cleaner follows our tested cleaning checklists on newer construction materials — quartz, stainless steel, engineered flooring, and frameless glass — common throughout the community." }
         ],
         propertyManagerContent: "Managing rental properties in 4S Ranch or Del Sur? We deliver thorough turnover cleaning throughout the 92127 and 92130 zip codes that meets the standards this master-planned community demands. We handle HOA and gated community access coordination so logistics never delay your schedule. Our service helps maximize your chances of fast leasing and satisfied tenants."
     },
@@ -631,7 +631,7 @@ Metla serves all of Otay Ranch including Millenia, Winding Walk, Escaya, and the
             { question: "How much does house cleaning cost in Otay Ranch?", answer: "Standard cleaning in Otay Ranch typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Contact us for a free personalized estimate for your Otay Ranch home." },
             { question: "What areas of Otay Ranch do you serve?", answer: "We serve all of Otay Ranch including Millenia, Winding Walk, Escaya, and surrounding Village neighborhoods — full coverage across the 91915 and 91913 zip codes." },
             { question: "Do you offer post-construction cleaning for new Otay Ranch homes?", answer: "Yes. New builds often need detail cleaning to remove fine dust and debris that construction crews leave behind. We handle post-construction cleaning as well as standard move-in preparation for freshly completed homes." },
-            { question: "Are your Otay Ranch cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Otay Ranch team is trained on newer construction materials — quartz, stainless steel, LVP, frameless glass — common throughout this master-planned community." }
+            { question: "Are your Otay Ranch cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and every Otay Ranch cleaner follows our tested cleaning checklists on newer construction materials — quartz, stainless steel, LVP, frameless glass — common throughout this master-planned community." }
         ],
         propertyManagerContent: "Managing rental properties in Otay Ranch? We handle lease transitions and post-construction detail work throughout the 91915 and 91913 zip codes. We coordinate gated access and HOA logistics. Our consistent results help maximize your chances of fast leasing in South Bay's fastest-growing community."
     },

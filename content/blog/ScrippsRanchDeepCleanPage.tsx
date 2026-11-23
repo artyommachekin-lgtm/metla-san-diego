@@ -410,7 +410,7 @@ const ScrippsRanchDeepCleanPage: React.FC = () => {
                         <div className="bg-teal-700 text-white p-8 rounded-xl my-10 text-center">
                             <h3 className="text-2xl font-bold mb-3">Book Your Scripps Ranch Deep Clean</h3>
                             <p className="text-teal-100 mb-2">
-                                {COMPANY_NAME} serves all of Scripps Ranch — Stonebridge Estates, the Villages, Old Scripps Ranch, and Highlands. Our trained teams use safe all-purpose products on every clean, with specialized marble and stone treatments available upon request. We send the right crew size for your home.
+                                {COMPANY_NAME} serves all of Scripps Ranch — Stonebridge Estates, the Villages, Old Scripps Ranch, and Highlands. Our teams use safe all-purpose products on every clean, with specialized marble and stone treatments available upon request. We send the right crew size for your home.
                             </p>
                             <p className="text-teal-200 mb-6">
                                 Call us at <strong>{PHONE_NUMBER}</strong> or book online.
