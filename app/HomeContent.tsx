@@ -216,7 +216,7 @@ export default function HomeContent() {
               Our <strong>weekly</strong>, <strong>biweekly</strong>, and monthly scheduling options let you choose the cadence that fits your lifestyle. Many families start with a <Link href="/service/deep-cleaning" className="text-teal-700 font-medium hover:text-teal-800 underline">deep cleaning</Link> to reset their home, then transition to a <Link href="/service/standard-cleaning" className="text-teal-700 font-medium hover:text-teal-800 underline">standard cleaning</Link> plan to keep it spotless week after week.
             </p>
             <p>
-              From La Jolla to Pacific Beach, Coronado to Hillcrest—our cleaning professionals bring the same attention to detail to every San Diego neighborhood we serve. Metla is licensed, bonded and insured, and each cleaner is trained in our 50-point protocol.
+              From La Jolla to Pacific Beach, Coronado to Hillcrest—our cleaning professionals bring the same attention to detail to every San Diego neighborhood we serve. Metla is licensed, bonded and insured, and every cleaner follows our tested cleaning checklists.
             </p>
           </div>
           <div className="text-center mt-8">

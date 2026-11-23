@@ -6,7 +6,7 @@ import { SITE_CONFIG } from '@/src/config/site-config';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = `About Us | ${COMPANY_NAME}`;
-const pageDescription = 'Meet the team behind Metla House Cleaning. Former property managers bringing hospitality-grade cleaning standards to San Diego homes for over 3 years.';
+const pageDescription = 'Meet the team behind Metla House Cleaning. Former property managers bringing hospitality-grade cleaning standards to San Diego homes since 2022.';
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -95,7 +95,7 @@ export default function AboutPage() {
             The Owner&apos;s Perspective
           </h1>
           <p className="text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-            3+ Years of Trusted Cleaning Excellence in San Diego.
+            Trusted Cleaning in San Diego Since 2022.
           </p>
         </div>
       </div>
@@ -184,7 +184,7 @@ export default function AboutPage() {
           <div className="text-center">
             <h2 className="text-3xl font-serif font-bold text-slate-900 mb-6">Built for the San Diego Lifestyle</h2>
             <p className="text-lg text-slate-600 mb-12 leading-relaxed">
-              After 3+ years serving San Diego homeowners, we understand the unique cleaning challenges of Southern California living. From coastal salt air to inland dust, we&apos;ve perfected our techniques for every neighborhood in San Diego County.
+              Serving San Diego homeowners since 2022, we understand the unique cleaning challenges of Southern California living. From coastal salt air to inland dust, we&apos;ve perfected our techniques for every neighborhood in San Diego County.
             </p>
 
             <h3 className="text-2xl font-bold text-slate-900 mb-8">Tailored for San Diego:</h3>
@@ -238,7 +238,7 @@ export default function AboutPage() {
             <span className="block text-teal-600 font-bold tracking-widest uppercase text-sm mb-3">Service Coverage</span>
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900 mb-4">Areas We Serve</h2>
             <p className="text-lg text-slate-600">
-              Proudly serving San Diego County communities with professional cleaning services for over 3 years.
+              Proudly serving San Diego County communities with professional cleaning services since 2022.
             </p>
           </div>
 

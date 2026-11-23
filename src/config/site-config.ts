@@ -129,7 +129,7 @@ export const SITE_CONFIG = {
         enabled: true,
         originCity: "San Diego",
         originDescription: "Founded by frustrated property managers who demanded perfection",
-        expansionNarrative: "3+ years of trusted cleaning excellence serving San Diego's diverse neighborhoods.",
+        expansionNarrative: "Trusted cleaning since 2022 serving San Diego's diverse neighborhoods.",
     },
 
     // ============================================
@@ -163,9 +163,9 @@ export const SITE_CONFIG = {
     // SOCIAL & OG IMAGES
     // ============================================
     social: {
-        ogImage: "/images/logo512.png",
-        ogImageWidth: 512,
-        ogImageHeight: 512,
+        ogImage: "/images/share-card-san-diego.jpg",
+        ogImageWidth: 1200,
+        ogImageHeight: 630,
         logoUrl: "/images/logo.png",
     },
 
@@ -195,7 +195,7 @@ export const SITE_CONFIG = {
             ratingValue: "4.9",
             ratingCount: "282",
         },
-        foundingDate: "2023",
+        foundingDate: "2022",
         employeeCount: {
             min: 5,
             max: 15,

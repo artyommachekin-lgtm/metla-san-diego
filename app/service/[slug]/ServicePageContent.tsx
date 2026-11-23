@@ -186,7 +186,7 @@ const ServicePageContent: React.FC<ServicePageContentProps> = ({ slug }) => {
                 At Metla House Cleaning, we believe you deserve to know exactly what you&apos;re getting before we arrive. Every quote is personalized to your home&apos;s size, condition, and specific needs&mdash;with no hidden fees or surprise charges. We communicate clearly at every step, from scheduling through completion.
               </p>
               <p className="text-slate-600 leading-relaxed">
-                Metla is licensed, bonded and insured, and our cleaners are trained in our proprietary 50-point protocol. If anything doesn&apos;t meet your standards, our satisfaction commitment means we&apos;ll return and make it right at no extra cost. Your trust is what keeps us in business, and we work hard to earn it every visit.
+                Metla is licensed, bonded and insured, and every cleaner follows our tested cleaning checklists. If anything doesn&apos;t meet your standards, our satisfaction commitment means we&apos;ll return and make it right at no extra cost. Your trust is what keeps us in business, and we work hard to earn it every visit.
               </p>
             </div>
 
