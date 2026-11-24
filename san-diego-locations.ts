@@ -1053,5 +1053,232 @@ Metla serves Mt. Helix along with neighboring Grossmont and Calavo Gardens. We b
             { question: "Are your Mt. Helix cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Mt. Helix team is experienced cleaning homes with imported stone, hand-selected hardwood, and specialty plaster. We use safe all-purpose products on every visit, with specialized surface treatments available upon request." }
         ],
         propertyManagerContent: "Managing estate properties on Mt. Helix? Our service handles multi-level logistics and hilltop environmental conditions throughout the 91941 zip code, with specialized surface treatments available upon request. Thorough move-in/move-out cleaning that addresses every level and every surface to the standard Mt. Helix tenants expect."
+    },
+    // ============================================
+    // FOCUS AREAS added 11/24/2026 (LOCATIONS-PLAN.md): where the Main San Diego profile ranks best
+    // ============================================
+    {
+        name: "Clairemont",
+        slug: "clairemont",
+        type: "Suburban",
+        description: "House cleaning for Clairemont's mid-century ranch homes, canyon-edge lots and townhomes.",
+        metaDescription: "Clairemont house cleaning for 1950s ranch homes, remodels and canyon-edge lots, 92117 and 92111. Recurring, deep, move-out. Licensed, bonded and insured.",
+        tagline: "Mid-century homes, kept the way you like them.",
+        detailedContent: `Metla provides house cleaning in Clairemont for the mid-century ranch homes, canyon-edge lots and townhomes that fill the mesa between Mission Bay and Interstate 805. Most of our Clairemont visits are recurring cleans for households who want the same routine every week or two, with deep cleans before the holidays and move-out cleans when a home changes hands.
+
+Most Clairemont homes were built in the 1950s and 1960s, when the mesa north of Mission Bay filled with single-story tract houses. Many have since been opened up, re-floored and given new kitchens, so one block can hold an original layout with tiled counters next door to a remodel with quartz and luxury vinyl plank. We ask about your surfaces when you book, use safe all-purpose products on every visit, and keep specialty care for natural stone or hardwood available on request.
+
+The community runs from Interstate 5 in the west to Interstate 805 in the east and up to State Route 52 in the north. North Clairemont, Clairemont Mesa East and West, Bay Ho and Bay Park all sit inside it, and ZIP codes 92117 and 92111 cover most homes. Tecolote Canyon Natural Park separates Clairemont from Linda Vista, and Marian Bear Memorial Park follows San Clemente Canyon along the northern edge. Houses that back onto those canyons collect more fine dust and dry plant debris than houses in the middle of the mesa, most of all when the Santa Ana winds blow in from the east.
+
+Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists, so a recurring visit in North Clairemont covers the same ground as one near Clairemont Town Square. One or two cleaners handle most homes, and you can ask for the same cleaner each time, subject to availability.`,
+        keywords: ["House cleaning Clairemont", "Clairemont house cleaners", "Maid service Clairemont San Diego", "Clairemont deep cleaning", "Move out cleaning Clairemont"],
+        popularServiceIds: ["standard", "deep-cleaning", "move-in-out"],
+        housingTypes: ["Mid-Century Ranch Homes", "Remodeled Single-Story Homes", "Canyon-Edge Homes", "Townhomes", "Apartments", "Condos"],
+        landmarks: ["Tecolote Canyon Natural Park", "Marian Bear Memorial Park", "San Clemente Canyon", "Clairemont Town Square", "Mission Bay"],
+        neighborhoods: ["North Clairemont", "Clairemont Mesa East", "Clairemont Mesa West", "Bay Ho", "Bay Park"],
+        zipCodes: ["92117", "92111"],
+        nearbySlugs: ["bay-ho", "bay-park", "kearny-mesa", "linda-vista", "university-city", "pacific-beach", "serra-mesa", "mission-valley"],
+        contentSections: [
+            {
+                title: "What a Clairemont Clean Usually Covers",
+                content: `Clairemont houses are mostly on one level, which makes every room easy to reach but means the floors carry whatever comes in from the yard. On a standard visit we dust the reachable surfaces, wipe down counters, the outside of the appliances and the microwave inside and out, clean each bathroom from the toilet to the tub, make the beds, take out the trash, and vacuum and mop every floor.\n\nOriginal homes tend to have tiled counters with grout lines and older bathroom tile that needs steady attention. Remodeled homes swap those for open kitchens where fingerprints on stainless steel and crumbs along a long island show right away. A deep clean goes further than the recurring visit: baseboards and door frames, ceiling fan blades, light fixtures, blinds and sills, the fronts of the cabinets, and soap scum in the showers. Inside the oven, inside the fridge, inside the cabinets and interior windows are add-ons you can pick when booking.\n\nHomes on the rim of Tecolote Canyon or San Clemente Canyon often book that deep clean after a windy week, when a fine layer settles on sills, blinds and fan blades.`
+            },
+            {
+                title: "Moving Into or Out of a Clairemont Home",
+                content: `Homes in Clairemont change owners and tenants all year. A move-in or move-out clean includes everything in a deep clean plus the oven and fridge interiors, every cabinet and drawer, and interior windows and sills, so the next person walks into an empty house that is ready to use. Our checklist follows what landlords and property managers look at, which helps you prepare for the final walk-through. Spot something we missed? Call or text within 24 hours and a cleaner returns to redo that spot free of charge.`
+            },
+            {
+                title: "Hosting the Holidays in Clairemont",
+                content: `Clairemont is a neighborhood of family homes, and the weeks between Thanksgiving and New Year's often bring relatives to stay. A deep clean the week before guests arrive gets the guest room, the bathrooms and the kitchen ready at once, and a standard visit after the gathering puts the house back in order. Reserve your date as soon as you know when family is coming. If you already have recurring visits with us, we can move one closer to the gathering or add a one-time deep clean on top of your usual schedule.`
+            }
+        ],
+        faqs: [
+            { question: "How much does house cleaning cost in Clairemont?", answer: "A standard clean in Clairemont typically runs $120-$300 depending on the size of the home, and a deep clean $200-$500. A quick note with your home's size gets you a free estimate." },
+            { question: "Which parts of Clairemont do you serve?", answer: "All of it: North Clairemont, Clairemont Mesa East and West, Bay Ho and Bay Park, across ZIP codes 92117 and 92111, plus neighboring Linda Vista and Kearny Mesa." },
+            { question: "Do you clean original and remodeled mid-century homes the same way?", answer: "The checklist is the same; the products follow your surfaces. Tiled counters, older bathroom tile, quartz and vinyl plank all get a safe all-purpose clean, and specialty care for natural stone or hardwood is available on request." },
+            { question: "Is Metla licensed and insured in Clairemont?", answer: "Yes. We are licensed, bonded and insured for work in Clairemont homes. Just 1 in 50 applicants is selected, and every visit follows our tested cleaning checklists." }
+        ],
+        propertyManagerContent: "Managing rentals in Clairemont? We handle move-in and move-out cleans for houses, townhomes and apartments across 92117 and 92111, with the inside of the oven, fridge and cabinets and the interior windows included. Tell us the move-out date and we schedule around the walk-through."
+    },
+    {
+        name: "Kearny Mesa",
+        slug: "kearny-mesa",
+        type: "Suburban",
+        description: "House cleaning for Kearny Mesa apartments, townhomes and newer condo communities.",
+        metaDescription: "House cleaning in Kearny Mesa for apartments, townhomes and newer condos near the Convoy District, 92111 and 92123. Licensed, bonded and insured.",
+        tagline: "Central San Diego homes, cleaned on your schedule.",
+        detailedContent: `Metla provides house cleaning in Kearny Mesa for the apartments, townhomes and newer condo communities set among the business parks of central San Diego. Much of our work here is recurring cleaning for people who live close to where they work, along with move-in and move-out cleans when a lease turns over.
+
+Kearny Mesa is better known as a place to work and eat than as a place to live. The Convoy District draws people from across the county for its Asian restaurants and markets, Montgomery-Gibbs Executive Airport is here, and so is the County of San Diego Operations Center. Homes are fewer than in the communities around it, and most are multi-family: garden apartments from earlier decades, rows of townhomes, and newer apartment buildings that have gone up as parts of the area opened to housing. Single-family streets begin at the edges, where Kearny Mesa meets Clairemont to the west and Serra Mesa to the south.
+
+Freeways ring the community. Interstate 805 runs along the west side, State Route 52 along the north, Interstate 15 along the east, and State Route 163 cuts through the middle. ZIP codes 92111 and 92123 cover most homes. Traffic, nearby construction and the open mesa add up to fine grey dust on balcony doors, sills and dark floors, and it returns fast in units that keep a window cracked.
+
+Metla is licensed, bonded and insured. Our technicians work from our tested cleaning checklists, arrive with their own supplies and professional-grade vacuums, and keep to your building's rules for parking, elevators and access. A visit is usually handled by one or two cleaners, and we try to keep the same cleaner on your home, subject to availability.`,
+        keywords: ["House cleaning Kearny Mesa", "Kearny Mesa apartment cleaning", "Maid service Kearny Mesa San Diego", "Kearny Mesa move out cleaning", "Convoy District house cleaners"],
+        popularServiceIds: ["standard", "move-in-out", "deep-cleaning"],
+        housingTypes: ["Apartments", "Townhomes", "Newer Condo Communities", "Garden Apartments", "Single-Family Homes"],
+        landmarks: ["Convoy District", "Montgomery-Gibbs Executive Airport", "County Operations Center", "State Route 163"],
+        neighborhoods: ["Convoy District", "Clairemont border", "Serra Mesa border", "Linda Vista border"],
+        zipCodes: ["92111", "92123"],
+        nearbySlugs: ["clairemont", "serra-mesa", "linda-vista", "mission-valley", "bay-ho", "university-city", "bay-park"],
+        contentSections: [
+            {
+                title: "What a Kearny Mesa Apartment or Townhome Clean Covers",
+                content: `A smaller home still gets the full list. A standard visit means dusting every reachable surface, cleaning kitchen counters, appliance exteriors and the microwave inside and out, scrubbing the bathroom from toilet to shower glass, making the beds, emptying trash, and vacuuming and mopping all floors. In newer units with stainless steel, quartz and dark vinyl plank, we watch for the smudges and streaks that show up in strong light.\n\nThe deep clean is the visit for buildup: it adds door frames and baseboards, light fixtures and ceiling fans, window sills and blinds, cabinet fronts, and the soap scum on tubs and showers. You can add the inside of the oven, the inside of the fridge, cabinet interiors and interior windows to either visit when you book. In townhomes, stair treads and railings are dusted and vacuumed as part of the visit.`
+            },
+            {
+                title: "Lease Turnovers in Kearny Mesa",
+                content: `Because most homes here are rentals, move-in and move-out cleans are a common request. On top of the full deep-clean list, a move-out visit opens up the oven, the fridge and every drawer and cabinet, and finishes the interior windows and their sills. The checklist mirrors what property managers inspect, so tenants can prepare for the walk-through and owners can get a unit ready for the next lease. If the manager points out something on our list that we missed, let us know within 24 hours and we will send someone back to fix it at no charge.`
+            },
+            {
+                title: "Cleaning Around a Kearny Mesa Work Schedule",
+                content: `Many people who live in Kearny Mesa also work nearby and would rather not be home while the cleaning happens. You can leave a key with building management, use a lockbox, or share a door code, and we note your access instructions on your account so they are ready for every visit. Tell us where pets stay and which rooms to skip, and we follow the same notes each time. Recurring visits can be set for the same weekday so you always know when the cleaning has been done, and you can move a visit when your schedule changes.`
+            }
+        ],
+        faqs: [
+            { question: "How much does house cleaning cost in Kearny Mesa?", answer: "Standard cleaning in Kearny Mesa typically ranges from $120-$300 by size and deep cleaning from $200-$500; apartments and townhomes usually land toward the lower end. Message us the unit size and floor plan for a free quote." },
+            { question: "Do you clean in apartment and condo buildings?", answer: "Yes. Tell us about parking, gate codes, elevator reservations or key pickup when you book, and we plan the visit around them. We bring our own supplies and equipment." },
+            { question: "Which areas around Kearny Mesa do you serve?", answer: "All of Kearny Mesa across 92111 and 92123, plus the neighboring communities of Clairemont, Serra Mesa and Linda Vista." },
+            { question: "Is Metla licensed and insured for Kearny Mesa homes?", answer: "Yes. Metla is licensed, bonded and insured in Kearny Mesa and across San Diego; we accept just 1 in 50 applicants, and each technician cleans by our tested checklists." }
+        ],
+        propertyManagerContent: "Managing units in Kearny Mesa? We clean apartments, townhomes and condos between leases across 92111 and 92123. Send us the unit list and move-out dates and we schedule each one, with the oven, fridge and cabinet interiors done in every vacant unit."
+    },
+    {
+        name: "Linda Vista",
+        slug: "linda-vista",
+        type: "Suburban",
+        description: "House cleaning for Linda Vista's 1940s homes, duplexes, apartments and student rentals near USD.",
+        metaDescription: "Linda Vista house cleaning for 1940s homes, duplexes and USD-area rentals, 92111 and 92110. Recurring, deep and move-out. Licensed, bonded and insured.",
+        tagline: "A historic mesa, cleaned with care.",
+        detailedContent: `Metla provides house cleaning in Linda Vista, the mesa above Mission Valley that stretches from the University of San Diego up toward Kearny Mesa. We clean small single-family homes, duplexes, apartments and student rentals here, on a recurring schedule or as one-time deep and move-out cleans.
+
+Few San Diego neighborhoods have a history as clear as Linda Vista's. It was built in the early 1940s as housing for aircraft and defense workers, laid out as a planned community on open land. Many of the original small homes still stand, often enlarged or updated, next to duplexes, garden apartments and newer townhomes. Today Linda Vista is known for its mix of cultures and for the family restaurants and markets that come with it.
+
+The community sits between Tecolote Canyon on the west and State Route 163 on the east, with Mission Valley below it to the south and Kearny Mesa to the north. Most homes share ZIP code 92111, and the university end of the mesa is 92110. The University of San Diego occupies the southwestern edge, and the Morena/Linda Vista trolley station links the neighborhood to Old Town and Mission Valley. Clairemont and Bay Park lie to the west, across the canyon.
+
+Older homes here often have compact kitchens and bathrooms with original tile, and student rentals near campus need a reset at the start and end of each term. Metla is licensed, bonded and insured, and our technicians follow our tested cleaning checklists on every Linda Vista visit. Most homes are cleaned by one or two cleaners, and we aim to send you the same person each time, subject to availability.`,
+        keywords: ["House cleaning Linda Vista", "Linda Vista house cleaners", "Maid service Linda Vista San Diego", "USD student rental cleaning", "Linda Vista move out cleaning"],
+        popularServiceIds: ["standard", "move-in-out", "deep-cleaning"],
+        housingTypes: ["1940s Single-Family Homes", "Duplexes", "Garden Apartments", "Student Rentals", "Townhomes"],
+        landmarks: ["University of San Diego", "Tecolote Canyon Natural Park", "Morena/Linda Vista Trolley Station", "Mission Valley"],
+        neighborhoods: ["Linda Vista mesa", "USD area", "Morena area", "Tecolote Canyon edge"],
+        zipCodes: ["92111", "92110"],
+        nearbySlugs: ["clairemont", "bay-park", "kearny-mesa", "mission-valley", "serra-mesa", "bay-ho"],
+        contentSections: [
+            {
+                title: "Cleaning Linda Vista's Older Homes and Duplexes",
+                content: `Compact homes show wear where they get the most use: the kitchen counter, the bathroom, and the stretch of floor between the front door and the kitchen. Our standard visit covers dusting of reachable surfaces, the counters, appliance fronts and the microwave inside and out, the bathroom from toilet to tub, fresh-made beds, emptied trash bins, and vacuumed and mopped floors in every room. Original tile gets an all-purpose clean each time; specialty grout scrubbing is an add-on you can request.\n\nFor a full reset, the deep clean adds the parts that build up slowly — baseboards, door frames, blinds, window sills, ceiling fans, light fixtures and cabinet fronts — and works on soap scum in the tub and shower. If you own a duplex, we can clean both units on the same day and quote each one separately.`
+            },
+            {
+                title: "Student Rentals Near USD",
+                content: `Rentals near the University of San Diego turn over with the academic calendar. Beyond the deep-clean list, a move-out visit here covers the oven and refrigerator interiors, the insides of drawers and cabinets, and interior glass and sills — the places landlords check first at the walk-through. Owners can book us for an empty unit between tenants; students can book us before the final inspection. Our re-clean policy applies: report a missed spot within 24 hours and we come back for it at no cost.`
+            },
+            {
+                title: "Shared Homes and Roommate Rentals in Linda Vista",
+                content: `Homes near campus are often shared by roommates. Shared kitchens and bathrooms get the heaviest use, so those rooms are where a recurring visit makes the biggest difference. When you book, tell us which rooms to include: the whole home, or only the shared kitchen, bathrooms and living room while bedrooms stay private. Write any instructions on the booking, such as which doors stay closed, where the trash and recycling bins go, or a pet that needs to stay inside, and your cleaner follows them on every visit.`
+            }
+        ],
+        faqs: [
+            { question: "How much does house cleaning cost in Linda Vista?", answer: "In Linda Vista, a standard clean typically costs $120-$300 depending on home size and a deep clean $200-$500. Compact homes and apartments usually fall at the lower end; ask us for a free estimate." },
+            { question: "Do you clean student rentals near USD?", answer: "Yes. We clean apartments and houses near the University of San Diego before move-in and after move-out, for owners and for students, with the inside of the oven, fridge and cabinets included in every move-out clean." },
+            { question: "Which parts of Linda Vista do you serve?", answer: "All of Linda Vista across 92111 and 92110, from the USD end of the mesa up toward Kearny Mesa, plus neighboring Clairemont, Bay Park, Serra Mesa and Mission Valley." },
+            { question: "Is Metla licensed and insured in Linda Vista?", answer: "Yes, Metla is licensed, bonded and insured. One applicant in fifty makes it onto our team, and our tested cleaning checklists guide every Linda Vista visit." }
+        ],
+        propertyManagerContent: "Own or manage rentals in Linda Vista? We clean duplexes, apartments and student houses between tenants across 92111 and 92110. Book one unit or a whole building around your lease dates, and tell us about keys and parking once."
+    },
+    {
+        name: "Serra Mesa",
+        slug: "serra-mesa",
+        type: "Suburban",
+        description: "House cleaning for Serra Mesa's single-story family homes on the mesa above Mission Valley.",
+        metaDescription: "House cleaning in Serra Mesa, 92123: recurring, deep and move-out cleans for single-story family homes above Mission Valley. Licensed, bonded and insured.",
+        tagline: "Family homes on the mesa, cleaned on schedule.",
+        detailedContent: `Metla provides house cleaning in Serra Mesa, the family neighborhood on the mesa between State Route 163 and Interstate 15, just above Mission Valley. Most homes here are single-story houses on quiet residential streets, and most of our Serra Mesa work is recurring cleaning for households that want the house reset every week, every two weeks or once a month.
+
+Serra Mesa was built mostly in the late 1950s and the 1960s and still has the feel of that era: modest single-story homes with yards, many updated over the years with new kitchens, opened-up living rooms and replacement floors. The community includes the Cabrillo Heights neighborhood, Kearny Mesa's business parks lie to the north, and the canyon slopes drop away to Mission Valley on the south. The whole community shares ZIP code 92123, and the Serra Mesa-Kearny Mesa Branch Library serves both neighborhoods.
+
+Living on the mesa means sun, wind and dust. Houses along the canyon rims catch dust and dry plant debris when the Santa Ana winds blow, and the building work down in Mission Valley adds fine dust on windy days. It settles on window sills, blinds and ceiling fans, which is why a deep clean a few times a year pairs well with recurring visits here.
+
+Metla is licensed, bonded and insured. Every technician uses our tested cleaning checklists and brings supplies and a professional-grade vacuum, so each room is handled the same way on every visit. Most Serra Mesa homes are cleaned by one or two cleaners, and you can request the same cleaner each time, subject to availability.`,
+        keywords: ["House cleaning Serra Mesa", "Serra Mesa house cleaners", "Maid service Serra Mesa San Diego", "Serra Mesa deep cleaning", "Cabrillo Heights house cleaning"],
+        popularServiceIds: ["standard", "deep-cleaning", "move-in-out"],
+        housingTypes: ["Single-Story Family Homes", "Updated Mid-Century Homes", "Canyon-Rim Homes", "Townhomes", "Rental Homes"],
+        landmarks: ["Serra Mesa-Kearny Mesa Branch Library", "Mission Valley", "SDSU Mission Valley", "State Route 163", "Interstate 15"],
+        neighborhoods: ["Serra Mesa", "Cabrillo Heights", "Mission Valley canyon rim", "Kearny Mesa border"],
+        zipCodes: ["92123"],
+        nearbySlugs: ["kearny-mesa", "mission-valley", "linda-vista", "clairemont", "bay-park", "university-city"],
+        contentSections: [
+            {
+                title: "What Serra Mesa Homes Usually Need",
+                content: `A single-story home with a yard brings the outdoors in: dust, leaves and pet hair at the back door, and footprints across the living room. During a standard visit our cleaners dust what can be reached, clean kitchen counters, the exterior of each appliance and the microwave inside and out, clean the bathrooms down to the shower glass, make beds, empty trash and vacuum and mop every floor, starting with the entry and the path from the yard.\n\nWhen the dust has had time to settle, a deep clean adds the slower jobs: blinds and window sills, ceiling fans and light fixtures, baseboards, door frames and cabinet fronts, plus buildup in tubs and showers. Inside the oven, inside the fridge, cabinet interiors and interior windows are add-ons you can choose when booking. Eco-friendly supplies are available on request for homes with small children or pets.`
+            },
+            {
+                title: "Moving In or Out in Serra Mesa",
+                content: `When a Serra Mesa house is sold or a lease ends, a move-in or move-out clean gets the empty home ready for the next people. Along with every deep-clean task, it includes the oven and fridge interiors, all drawers and cabinets inside and out, and window glass and sills from the inside. Our checklist follows what agents, landlords and property managers inspect, so the cleaning is one less thing to handle before you hand over the keys. Should a spot get missed, a call within 24 hours brings us back to clean it again without charge.`
+            },
+            {
+                title: "Choosing How Often to Book in Serra Mesa",
+                content: `How often to book depends on who lives in the house. Homes with young children, several pets or a lot of foot traffic from the yard tend to look their best with a weekly visit. Couples and smaller households often find every two weeks keeps the kitchen and bathrooms under control, and a monthly visit suits a home that stays fairly tidy between cleanings. You can start with a deep clean to reset the house and then move to a recurring schedule, and you can change the frequency later if your household changes.`
+            }
+        ],
+        faqs: [
+            { question: "How much does house cleaning cost in Serra Mesa?", answer: "For a Serra Mesa home, a standard clean typically ranges from $120-$300 and a deep clean from $200-$500, depending on size. A short description of the house is all we need for a free estimate." },
+            { question: "Do you clean homes with pets?", answer: "Yes. Pet hair is part of every visit: we vacuum the floors, rugs and the areas around pet beds. Vacuuming upholstery is available on request." },
+            { question: "Which areas near Serra Mesa do you serve?", answer: "All of Serra Mesa and Cabrillo Heights in 92123, plus neighboring Kearny Mesa, Mission Valley and Linda Vista." },
+            { question: "Is Metla licensed and insured in Serra Mesa?", answer: "Yes. In Serra Mesa, as everywhere we work, Metla is licensed, bonded and insured; we take on only 1 in 50 applicants, and our tested cleaning checklists set the standard." }
+        ],
+        propertyManagerContent: "Managing a rental house in Serra Mesa? We clean single-family rentals and townhomes between tenants in 92123, and can set up recurring visits for occupied homes on the owner's or tenant's schedule."
+    },
+    {
+        name: "Bay Ho",
+        slug: "bay-ho",
+        type: "Suburban",
+        description: "House cleaning for Bay Ho's mid-century homes on the hillside above Mission Bay.",
+        metaDescription: "House cleaning in Bay Ho, 92117: recurring, deep and move-out cleans for hillside and split-level homes above Mission Bay. Licensed, bonded and insured.",
+        tagline: "Hillside homes above the bay, kept fresh.",
+        detailedContent: `Metla provides house cleaning in Bay Ho, the hillside neighborhood on the western edge of Clairemont that looks out over Interstate 5 toward Mission Bay. Homes here are mostly single-family houses from the 1950s and 1960s, many of them updated, and our Bay Ho visits range from weekly and every-other-week cleans to deep cleans and move-out cleans.
+
+Bay Ho sits between Bay Park to the south and North Clairemont to the north and east, inside ZIP code 92117. Its streets climb the slope above Interstate 5, so many homes stand on hillside lots, some split across two levels, and some have west-facing windows with views toward Mission Bay and Pacific Beach. Mission Bay and the paths around it are a few minutes away, and Pacific Beach is just across the freeway.
+
+That position shapes the cleaning. Afternoon sun through west-facing glass shows every streak on mirrors and every speck of dust on hard floors. The breeze off the bay carries salt and moisture inland, leaving a light film on glass and metal and keeping bathrooms damp on foggy mornings. When the Santa Ana winds blow from the east, dust and dry leaves end up on patios, entries and window sills.
+
+Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists, so a recurring Bay Ho clean covers the same ground every time. One or two cleaners take care of most homes, and we try to send the same cleaner on each visit, subject to availability.`,
+        keywords: ["House cleaning Bay Ho", "Bay Ho house cleaners", "Maid service Bay Ho San Diego", "Bay Ho deep cleaning", "Clairemont Bay Ho cleaning service"],
+        popularServiceIds: ["standard", "deep-cleaning", "move-in-out"],
+        housingTypes: ["Mid-Century Hillside Homes", "Split-Level Homes", "Bay-View Homes", "Updated Ranch Homes", "Rental Homes"],
+        landmarks: ["Mission Bay", "Mission Bay paths", "Interstate 5", "Pacific Beach"],
+        neighborhoods: ["Bay Ho", "Bay Park border", "North Clairemont border", "Mission Bay overlook"],
+        zipCodes: ["92117"],
+        nearbySlugs: ["bay-park", "clairemont", "pacific-beach", "linda-vista", "university-city", "mission-valley", "kearny-mesa"],
+        contentSections: [
+            {
+                title: "Cleaning Hillside and Split-Level Homes in Bay Ho",
+                content: `Hillside homes come with stairs, more glass and more than one entrance, and each needs the same care as the main rooms. On every standard visit we dust surfaces within reach, wipe counters, appliance exteriors and the microwave inside and out, clean every bathroom, make the beds, empty the trash, and vacuum and mop the floors on each level, stairs included. Mirrors get a streak-free finish; interior windows are an add-on you can choose.\n\nThe deep clean takes on what builds up between visits: fan blades and fixtures, blinds, sills and baseboards, door frames and cabinet fronts, along with soap scum in showers and tubs. Nothing we do needs a ladder taller than two steps, so high clerestory windows stay outside the visit. Specialty care for hardwood or natural stone is available on request.`
+            },
+            {
+                title: "Bay Ho Homes Between Tenants or Guests",
+                content: `If you rent out a Bay Ho home, we can help on both sides of a stay. For an empty home, a move-in or move-out visit adds appliance interiors, cabinet and drawer interiors, and inside window glass to the deep-clean list. For a furnished rental between guests, a turnover resets the home for the next arrival: fresh linens, bathrooms cleaned and restocked, kitchen surfaces wiped, floors vacuumed and mopped last. A turnover is a reset, not a deep clean, so we suggest booking a deep clean every few stays. Anything missed on our list is re-cleaned for free when you flag it within a day.`
+            },
+            {
+                title: "Getting a Bay Ho Home Ready to Sell",
+                content: `Homes with a view toward the bay draw buyers who look closely, and listing photos show every streak and smudge. A deep clean before the photographer arrives covers the work that recurring visits leave for later, from blinds and baseboards to the buildup in showers, and a standard visit before each open house keeps the place ready for visitors. Once the furniture is gone, a move-out clean takes care of the empty rooms, including the inside of the appliances and cabinets. Tell us your listing and closing dates and we will plan the visits around them.`
+            }
+        ],
+        faqs: [
+            { question: "How much does house cleaning cost in Bay Ho?", answer: "Bay Ho standard cleans typically run $120-$300 and deep cleans $200-$500, based on the size of the home and the number of levels. Send us the details for a free estimate." },
+            { question: "Do you clean split-level and hillside homes?", answer: "Yes. Stairs, landings and every level are part of the visit. Tell us how many levels the home has when you book so we can plan the visit." },
+            { question: "Which areas around Bay Ho do you serve?", answer: "All of Bay Ho in 92117, plus Bay Park, the rest of Clairemont, Linda Vista and Pacific Beach." },
+            { question: "Is Metla licensed and insured in Bay Ho?", answer: "Yes. Metla is licensed, bonded and insured, chooses only 1 in 50 applicants, and cleans every Bay Ho home by our tested checklists." }
+        ],
+        propertyManagerContent: "Managing a Bay Ho rental? We handle move-out cleans for long-term rentals and turnovers for furnished homes across 92117, with photos on request after each visit. Tell us your checkout and check-in times and we plan around them."
     }
 ];
+
+/**
+ * The ten San Diego focus areas, in the order of .agent-memory/LOCATIONS-PLAN.md (11/23/2026).
+ * The /locations page shows these first; Recent Cleans places its entries on these pages.
+ */
+export const FOCUS_AREA_SLUGS = [
+    "clairemont", "bay-ho", "kearny-mesa", "linda-vista", "bay-park",
+    "serra-mesa", "university-city", "pacific-beach", "mission-valley", "la-jolla",
+] as const;

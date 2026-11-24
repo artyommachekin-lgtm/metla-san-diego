@@ -424,9 +424,10 @@ const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug, recentC
             </h2>
             <div className="flex flex-wrap justify-center gap-3">
               {[
+                ...(location.nearbySlugs || []).map(s => LOCATIONS.find(l => l.slug === s)).filter((l): l is typeof location => !!l),
                 ...LOCATIONS.filter(l => l.slug !== location.slug && l.type === location.type),
                 ...LOCATIONS.filter(l => l.slug !== location.slug && l.type !== location.type),
-              ].slice(0, 10).map((nearbyLocation) => (
+              ].filter((l, i, all) => all.findIndex(x => x.slug === l.slug) === i).slice(0, 10).map((nearbyLocation) => (
                 <Link
                   key={nearbyLocation.slug}
                   href={`/location/${nearbyLocation.slug}`}

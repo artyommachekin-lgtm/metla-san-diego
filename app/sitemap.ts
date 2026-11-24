@@ -9,6 +9,13 @@ import { isRecentCleansPublic, getRecentCleansLastModified } from '@/data/recent
 const CONTENT_UPDATED = '2026-11-20'; // claims and titles fix round
 const PAGE_UPDATED: Record<string, string> = {
   '/specials': '2026-11-17',
+  // 11/24/2026 focus-area round: five new area pages + the /locations hub
+  '/locations': '2026-11-24',
+  '/location/clairemont': '2026-11-24',
+  '/location/kearny-mesa': '2026-11-24',
+  '/location/linda-vista': '2026-11-24',
+  '/location/serra-mesa': '2026-11-24',
+  '/location/bay-ho': '2026-11-24',
 };
 const updated = (path: string) => new Date(PAGE_UPDATED[path] ?? CONTENT_UPDATED);
 

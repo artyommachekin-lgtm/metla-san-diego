@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { LOCATIONS, SERVICES, COMPANY_NAME, PHONE_NUMBER } from '@/constants';
+import { FOCUS_AREA_SLUGS } from '@/san-diego-locations';
 import { MapPin, CheckCircle, Phone, ArrowRight, Clock, Shield, Star, Users, Home } from 'lucide-react';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 import { isRecentCleansPublic } from '@/data/recent-cleans';
@@ -51,8 +52,10 @@ export default function LocationsPage() {
     return aIndex - bIndex;
   });
 
-  // Get featured locations (first 6)
-  const featuredLocations = LOCATIONS.slice(0, 6);
+  // Featured = the ten focus areas, in LOCATIONS-PLAN.md order
+  const featuredLocations = FOCUS_AREA_SLUGS
+    .map(slug => LOCATIONS.find(l => l.slug === slug))
+    .filter((l): l is (typeof LOCATIONS)[number] => !!l);
 
   return (
     <div className="bg-slate-50 min-h-screen">
@@ -169,10 +172,10 @@ export default function LocationsPage() {
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-serif font-bold text-slate-900 mb-4 text-center">
-            Popular Service Areas
+            Our San Diego Focus Areas
           </h2>
           <p className="text-slate-600 text-center mb-12 max-w-2xl mx-auto">
-            Our most requested neighborhoods. Our cleaners know the local homes and their cleaning needs.
+            Ten neighborhoods at the heart of our service area, from Clairemont and Kearny Mesa to Pacific Beach and La Jolla.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {featuredLocations.map((location) => (

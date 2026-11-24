@@ -42,6 +42,8 @@ export interface Location {
   }[];
   propertyManagerContent?: string;
   zipCodes?: string[];
+  /** Neighbouring areas listed first under "We Also Serve Nearby Areas" (the rest fill by type). */
+  nearbySlugs?: string[];
   contentSections?: {
     title: string;
     content: string;
