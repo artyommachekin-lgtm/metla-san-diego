@@ -5,7 +5,7 @@ import { getRecentCleansForArea } from '@/data/recent-cleans';
 // Server component for a location page: renders nothing unless the area has
 // approved entries AND the /recent-cleans page is public (8+ approved entries).
 export default function RecentCleansBlock({ areaSlug, areaName }: { areaSlug: string; areaName: string }) {
-  const entries = getRecentCleansForArea(areaSlug);
+  const entries = getRecentCleansForArea(areaSlug, 3); // two or three per focus page
   if (entries.length === 0) return null;
   return (
     <section className="py-12 bg-slate-50 border-t border-slate-100" aria-labelledby="recent-cleans-heading">
