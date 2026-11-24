@@ -54,7 +54,7 @@ Metla serves all of La Jolla — Bird Rock, the Village, Muirlands, Shores, Farm
         slug: "pacific-beach",
         type: "Coastal",
         description: "Reliable cleaning services for Pacific Beach's beach cottages and rental properties.",
-        metaDescription: "Schedule fast rental turnovers in Pacific Beach — sand removal, salt cleanup, and photo verification from Crystal Pier to Crown Point. Same-day service.",
+        metaDescription: "House cleaning in Pacific Beach for cottages, condos and rentals, Crystal Pier to Crown Point: sand, salt film, turnovers. Licensed, bonded and insured.",
         tagline: "Beach town living, professionally maintained.",
         detailedContent: `Protecting your Pacific Beach investment means staying ahead of the coastal conditions working against every surface — day in, day out. Whether you own a rental near Crystal Pier, a family home in Crown Point, or a condo in North PB, salt air corrosion and persistent beach sand require professional cleaning that goes beyond basic maintenance. In PB, where property values reflect condition and rental income depends on guest reviews, cleaning is part of the investment strategy.
 
@@ -62,17 +62,28 @@ The community stretches from the bustling boardwalk and Crystal Pier at the sout
 
 Salt spray coats every window, corrodes metal hardware, and leaves a film that attracts sand and dust. Beach sand from the boardwalk and Mission Bay tracks into homes through every opening. The marine layer pushes morning moisture into enclosed spaces. These conditions require consistent, thorough cleaning on a reliable schedule.
 
-Metla serves all of Pacific Beach — South PB, Crown Point, the boardwalk area, and North PB. We understand the PB lifestyle: fast turnovers, compact spaces, and coastal-specific challenges.`,
+Metla serves all of Pacific Beach — South PB, Crown Point, the boardwalk area, and North PB. We understand the PB lifestyle: fast turnovers, compact spaces, and coastal-specific challenges. Metla is licensed, bonded and insured, and our technicians follow our tested cleaning checklists in every PB home, rental or not.`,
         keywords: ["House cleaning Pacific Beach", "Maid service PB", "Pacific Beach cleaning", "PB house cleaners San Diego", "Crystal Pier vacation rental cleaning", "Crown Point house cleaners"],
         popularServiceIds: ["vacation-rental", "standard", "move-in-out"],
         housingTypes: ["Beach Cottages", "Condos", "Townhomes", "Multi-Unit Rentals", "Vacation Rentals", "Renovated Bungalows"],
         landmarks: ["Crystal Pier", "Mission Bay", "Garnet Avenue", "Pacific Beach Boardwalk", "Kate Sessions Park"],
         neighborhoods: ["North Pacific Beach", "Crown Point", "Mission Bay Park Area", "South PB"],
         zipCodes: ["92109"],
+        nearbySlugs: ["bay-ho", "clairemont", "bay-park", "la-jolla", "university-city", "mission-valley", "ocean-beach"],
         contentSections: [
             {
                 title: "The Pacific Beach Cleaning Challenge: Sand and Salt Air",
-                content: `Beach sand and salt spray are the two constants of Pacific Beach property ownership. Both work against your home's finishes every day.\n\nSalt spray from the Pacific deposits a corrosive film on windows, metal door hardware, cabinet pulls, and bathroom fixtures. Over time, this accumulation pits metal surfaces and dulls glass clarity. We clean glass with streak-free products and wipe metal fixtures with appropriate products that remove salt without scratching protective coatings.\n\nPB's fine beach sand tracks into homes through front doors, patio sliders, and on the bottoms of shoes. Sand scratches hardwood and tile floors when walked on and collects in every corner and under every piece of furniture. We vacuum all floors before mopping to capture sand without grinding it into finishes.\n\nFor issues beyond standard cleaning — persistent moisture buildup in grout lines, deep mineral deposits on glass, or sand embedded in carpet fibers — simply request this as a specialized add-on when booking and our team will come prepared.`
+                content: `Beach sand and salt spray are the two constants of Pacific Beach property ownership. Both work against your home's finishes every day.\n\nSalt spray from the Pacific deposits a corrosive film on windows, metal door hardware, cabinet pulls, and bathroom fixtures. Over time, this accumulation pits metal surfaces and dulls glass clarity. We clean glass with streak-free products and wipe metal fixtures with appropriate products that remove salt without scratching protective coatings.\n\nPB's fine beach sand tracks into homes through front doors, patio sliders, and on the bottoms of shoes. Sand scratches hardwood and tile floors when walked on and collects in every corner and under every piece of furniture. We vacuum all floors before mopping to capture sand without grinding it into finishes.\n\nFor issues beyond standard cleaning — persistent moisture buildup in grout lines, deep mineral deposits on glass, or sand worked deep into carpet — ask for it as an add-on when you book, and your cleaner will arrive with what that job needs.`
+            },
+            {
+                title: "Full-Time Homes in Pacific Beach",
+                content: `Pacific Beach is more than vacation rentals. Families, couples and roommates live here year-round, in cottages near the bay, condos near the beach and houses in the quieter streets of North PB below Mount Soledad. For those homes we set up recurring cleaning every week, every two weeks or once a month, with the same checklist on each visit: reachable surfaces dusted, kitchen counters and appliance exteriors wiped, the microwave cleaned inside and out, bathrooms scrubbed, beds made, trash out, and floors vacuumed before they are mopped so sand does not scratch them.
+
+Compact homes fill up with beach gear, bikes and boards, and we clean around what you keep by the door rather than moving heavy items. A deep clean a few times a year adds baseboards, blinds, sills, ceiling fans and light fixtures, which is where salt film and fine sand collect fastest near the water.`
+            },
+            {
+                title: "Pacific Beach and Its Neighbors",
+                content: `PB sits between La Jolla to the north, Mission Beach to the south, and Mission Bay to the southeast, with Interstate 5 and Rose Creek marking its eastern edge. Across the freeway, the hillside homes of Bay Ho, Clairemont and Bay Park look back toward the beach, and many of our routes link PB with those neighborhoods. Wherever the home is, the same tested checklists apply, and inside the oven, inside the fridge and interior windows can be added to any visit.`
             }
         ],
         faqs: [
@@ -224,25 +235,36 @@ Metla serves all of Mission Hills including Middletown, Reynard Village, and the
         slug: "mission-valley",
         type: "Urban Core",
         description: "Efficient cleaning services for Mission Valley's condos and apartments.",
-        metaDescription: "Schedule Mission Valley condo cleaning that handles construction dust and valley wind grit — insured teams from Fashion Valley to Hazard Center.",
+        metaDescription: "House cleaning in Mission Valley for condos and apartments, Fashion Valley to Hazard Center: construction dust and wind grit. Licensed, bonded and insured.",
         tagline: "Central San Diego, professionally maintained.",
         detailedContent: `Construction dust in Mission Valley never ends. Between the Riverwalk redevelopment, new condo towers near Hazard Center, and the ongoing transformation of the SDSU Mission Valley campus site, there is always a project sending fine particulates into the air. Inside your condo, this shows up as a persistent film on countertops, windowsills, and hard floors that standard dusting barely addresses.
 
-Mission Valley sits at San Diego's geographic center, split by the I-8 and the San Diego River corridor. The neighborhood stretches from Fashion Valley Mall on the west to the SDSU development on the east, with the trolley Green Line connecting the full corridor. It is San Diego's most transit-accessible neighborhood, attracting young professionals and busy households who make up most of our Mission Valley client base.
+Mission Valley sits at San Diego's geographic center, split by the I-8 and the San Diego River corridor. The neighborhood stretches from Fashion Valley Mall on the west to the SDSU development on the east, with the trolley Green Line connecting the full corridor. Trolley access and central freeways attract young professionals and busy households.
 
 Housing here is predominantly condos, apartments, and townhomes — from established complexes near Hotel Circle to brand-new high-rises near Hazard Center and the Riverwalk district. Modern spaces with quartz countertops, stainless steel, and LVP flooring where compact layouts mean every surface is visible and dust shows immediately. The I-8 river corridor funnels wind through the valley, intensifying dust accumulation during Santa Ana events.
 
-Metla serves all of Mission Valley from Fashion Valley through Hotel Circle, Hazard Center, and the Riverwalk district. Our teams know building protocols, concierge procedures, and parking requirements at complexes throughout the valley.`,
+Metla serves all of Mission Valley from Fashion Valley through Hotel Circle, Hazard Center, and the Riverwalk district. Our teams know building protocols, concierge procedures, and parking requirements at complexes throughout the valley. Metla is licensed, bonded and insured, and our technicians follow our tested cleaning checklists in every Mission Valley unit.`,
         keywords: ["House cleaning Mission Valley", "Maid service Mission Valley SD", "Mission Valley condo cleaning", "Hazard Center apartment cleaning"],
         popularServiceIds: ["standard", "move-in-out", "deep-cleaning"],
         housingTypes: ["High-Rise Condos", "Garden Apartments", "Townhomes", "New Construction", "Mid-Rise Apartments"],
         landmarks: ["Fashion Valley Mall", "Hazard Center", "Mission Valley YMCA", "SDSU Mission Valley", "Riverwalk", "Hotel Circle"],
         neighborhoods: ["Fashion Valley", "Hazard Center", "Hotel Circle", "Riverwalk", "Friars Road corridor"],
         zipCodes: ["92108", "92120"],
+        nearbySlugs: ["linda-vista", "serra-mesa", "kearny-mesa", "bay-park", "clairemont", "hillcrest", "mission-hills"],
         contentSections: [
             {
                 title: "The Mission Valley Cleaning Challenge: Construction Dust & Valley Winds",
                 content: `Mission Valley's ongoing development — Riverwalk, SDSU Mission Valley, new condo towers — generates persistent airborne dust that infiltrates condos through balconies, patio doors, and HVAC systems. The I-8 river corridor compounds this by funneling wind through the valley, pushing construction particulates and Santa Ana dust at higher speeds than surrounding neighborhoods.\n\nInside modern Mission Valley condos, this dust shows up fast. Stainless steel appliances fingerprint and film over. Quartz countertops show every particle. LVP flooring reveals dust in direct sunlight. Glass shower doors water-spot and haze. Our standard cleaning addresses all of these with careful attention to each surface type — steel, glass, stone, and engineered floors all get thorough cleaning — so surfaces stay clean without residue.\n\nWe follow building protocols at every complex — concierge coordination, elevator access, parking rules, and noise policies. We bring all equipment and supplies so your building just needs to let us in. For clients with tight schedules, we offer key exchange and lockbox entry so cleaning happens while you are at work.\n\nFor deeper issues — heavy post-construction dust in vents, mineral buildup from hard water on glass enclosures, or full-unit preparation for move-in/move-out — simply request this as a specialized add-on when booking and our team will come prepared.`
+            },
+            {
+                title: "Mission Valley and the Mesas Above It",
+                content: `Mission Valley is the low ground in the middle of the city, and two of our focus neighborhoods sit right on its northern rim: Linda Vista to the west of State Route 163 and Serra Mesa to the east. Kearny Mesa lies just beyond them, and Hillcrest and Mission Hills rise on the southern side. Valley condos and the single-family homes on the mesas share the same wind and the same construction dust, but the homes are very different, so we plan the visit around the unit rather than the ZIP code.
+
+In a valley condo, the work centers on hard surfaces: stainless appliances, quartz, glass shower doors and long runs of vinyl plank. Up on the mesas, single-story houses add yards, pets and more rooms. Either way, the visit follows the same checklist, and the same cleaner can come back each time, subject to availability.`
+            },
+            {
+                title: "Moving Into a New Mission Valley Unit",
+                content: `New buildings keep opening in the valley, and a freshly finished unit often still holds fine dust from the last trades to leave. If the unit has just been completed, our post-construction cleaning is the right fit: it removes fine dust from surfaces, labels and residue, and cleans the inside of cabinets, the interior windows and the fridge and oven. If the unit has been lived in before, a move-in clean covers a deep clean plus the oven, fridge, cabinet and drawer interiors and the interior windows, so you unpack into a clean home.`
             }
         ],
         faqs: [
@@ -294,7 +316,7 @@ Metla serves all of Ocean Beach — Sunset Cliffs, the Voltaire District, and th
         slug: "university-city",
         type: "Suburban",
         description: "Professional cleaning near UCSD and the UTC area.",
-        metaDescription: "Get University City cleaning that tackles canyon pollen and UTC construction dust — insured pros serving UCSD families and tech professionals.",
+        metaDescription: "House cleaning in University City for South UC family homes and UTC condos, 92122: canyon pollen and construction dust. Licensed, bonded and insured.",
         tagline: "Academic excellence, spotless homes.",
         detailedContent: `You chose University City for the proximity to UCSD, the dining and shopping at Westfield UTC, and a neighborhood where biotech professionals and established families share tree-lined streets between two of San Diego's most scenic canyon systems. Spend your weekends hiking Rose Canyon or exploring the campus — not wiping construction dust and canyon pollen off every surface in your home.
 
@@ -302,17 +324,28 @@ University City occupies a prime position in northern San Diego, bounded by the 
 
 Housing spans a wide range — established ranch and split-level homes near Doyle Park and Standley Park, newer condos and apartments near Costa Verde and Nobel Drive, and student housing near campus. Rose Canyon and San Clemente Canyon funnel afternoon breezes carrying native pollen, chaparral dust, and seasonal debris directly into canyon-adjacent neighborhoods. Ongoing construction around UTC and Nobel Drive adds persistent urban construction dust.
 
-Metla serves all of University City from the UTC core through South University City, Governor Park, and the Costa Verde corridor. We bring the same professional standard to a campus studio and a five-bedroom canyon-view home.`,
+Metla serves all of University City from the UTC core through South University City, Governor Park, and the Costa Verde corridor. We bring the same professional standard to a campus studio and a five-bedroom canyon-view home. Metla is licensed, bonded and insured, and our technicians follow our tested cleaning checklists on every University City visit.`,
         keywords: ["House cleaning University City", "Maid service UTC San Diego", "UC San Diego area cleaning", "University City deep cleaning", "Nobel Drive condo cleaning"],
         popularServiceIds: ["standard", "move-in-out", "deep-cleaning"],
         housingTypes: ["Family Homes", "Modern Condos", "Student Housing", "New Construction", "Ranch-Style Homes", "Canyon View Properties"],
         landmarks: ["UCSD", "Westfield UTC", "Costa Verde", "Nobel Drive", "Doyle Park", "Rose Canyon", "Standley Park"],
         neighborhoods: ["UTC", "Costa Verde", "South University City", "Governor Park", "Sorrento Valley border"],
         zipCodes: ["92122", "92121"],
+        nearbySlugs: ["clairemont", "bay-ho", "la-jolla", "pacific-beach", "kearny-mesa", "bay-park"],
         contentSections: [
             {
                 title: "The University City Cleaning Challenge: Canyon Pollen & Construction Dust",
                 content: `University City sits between two major canyon systems — Rose Canyon to the south and San Clemente Canyon to the north — and both funnel native plant pollen, chaparral dust, and seasonal debris directly into residential neighborhoods. During spring and early summer, blooming sage and buckwheat produce heavy pollen loads that show up as a fine yellowish film on surfaces inside and out.\n\nThe ongoing construction around Westfield UTC and along the Nobel Drive corridor adds a second dust layer. Fine concrete and drywall particulates settle on homes blocks from active building sites. Santa Ana winds compound both problems, funneling through Rose Canyon from the east and pushing hot, dry air loaded with fine inland dust through the community.\n\nOur standard cleaning addresses canyon pollen and construction dust with professional-grade vacuums and thorough surface dusting on every visit. For established ranch homes near Doyle Park, we take extra care with original hardwood. For modern UTC condos, we use streak-free products on stainless steel and glass, and residue-free cleaners on engineered floors.\n\nFor deeper issues — heavy pollen season buildup in HVAC vents, post-construction particulate cleanup, or full student housing turnovers at end of academic year — simply request this as a specialized add-on when booking and our team will come prepared.`
+            },
+            {
+                title: "South University City: Family Homes Between Two Canyons",
+                content: `South University City is the residential heart of the community: streets of single-family homes built from the mid-1960s onward, set between Rose Canyon and San Clemente Canyon, with neighborhood parks and schools within walking distance. Across State Route 52 to the south lies Clairemont, and La Jolla begins on the far side of Interstate 5 to the west, so our University City visits often sit on the same route as homes in those neighborhoods.
+
+These homes are larger than the condos near UTC and usually have yards, older bathrooms that have been updated once or twice, and family kitchens that see heavy daily use. A recurring visit every week or two keeps the kitchen, the bathrooms and the floors under control, and a deep clean once or twice a year catches the baseboards, blinds, ceiling fans and light fixtures. Inside the oven, inside the fridge and interior windows are add-ons you can choose for either visit.`
+            },
+            {
+                title: "Condos and Apartments Around UTC",
+                content: `North of Rose Canyon, the UTC area is mostly condos and apartments, and the trolley's Blue Line has served it since 2021. Units here are compact, so stainless appliances, glass shower doors and long stretches of hard flooring decide how clean the home looks. We work within each building's rules for parking, elevators and access, and you can leave entry instructions on your account for every visit. When a lease ends, a move-out clean adds the inside of the oven and fridge, the cabinets and drawers, and the interior windows to the deep-clean list.`
             }
         ],
         faqs: [
@@ -329,7 +362,7 @@ Metla serves all of University City from the UTC core through South University C
         slug: "bay-park",
         type: "Suburban",
         description: "Reliable cleaning for Bay Park's family homes and bay-view properties.",
-        metaDescription: "Book Bay Park cleaning for mid-century homes — Mission Bay salt breeze and Rose Creek canyon dust handled by insured local pros. Free estimates.",
+        metaDescription: "House cleaning in Bay Park, 92110 and 92117, for mid-century homes above Mission Bay: salt breeze, canyon dust and hardwood. Licensed, bonded and insured.",
         tagline: "Bay views, spotless interiors.",
         detailedContent: `Salt-tinged breeze from Mission Bay coats windows and patio furniture with a fine residue, while canyon dust from Rose Creek kicks up during Santa Ana events and settles on every surface inside your home. Bay Park faces a unique mix of coastal and suburban cleaning challenges that most San Diego neighborhoods never deal with simultaneously.
 
@@ -337,26 +370,39 @@ Bay Park sits tucked between Clairemont Drive and Mission Bay, minutes from the 
 
 Morning marine layer moisture from Mission Bay seeps into closets and bathrooms, encouraging surface mildew in grout lines and under sinks. Pollen from eucalyptus groves along Rose Creek blankets entryways from March through June. During Santa Ana events, the pattern reverses — hot dry air pushes fine dust and ash from the canyons directly into Bay Park homes. These alternating conditions require seasonal adjustment in cleaning protocols.
 
-Metla serves Bay Park along with neighboring Bay Ho and the Linda Vista border. Our teams know the parking situations, narrow driveways, and building quirks of mid-century Bay Park homes.`,
+Metla serves Bay Park along with neighboring Bay Ho and the Linda Vista border. Our teams know the parking situations, narrow driveways, and building quirks of mid-century Bay Park homes. Metla is licensed, bonded and insured, and every Bay Park visit follows our tested cleaning checklists.`,
         keywords: ["House cleaning Bay Park", "Maid service Bay Park SD", "Bay Park deep cleaning", "Mission Bay area house cleaners"],
         popularServiceIds: ["standard", "deep-cleaning", "move-in-out"],
         housingTypes: ["Single-Family Homes", "Bay View Properties", "Mid-Century Homes", "Updated Ranch Homes", "Split-Level Homes"],
         landmarks: ["Mission Bay", "Clairemont Drive", "Bay Park Elementary", "Rose Creek", "Sea World Drive"],
         neighborhoods: ["Bay Ho", "Clairemont Mesa East", "Linda Vista border", "Morena District"],
-        zipCodes: ["92117"],
+        zipCodes: ["92110", "92117"],
+        nearbySlugs: ["bay-ho", "clairemont", "linda-vista", "pacific-beach", "mission-valley", "kearny-mesa", "serra-mesa", "university-city"],
         contentSections: [
             {
                 title: "The Bay Park Cleaning Challenge: Coastal Moisture Meets Canyon Dust",
                 content: `Bay Park sits in a transitional zone where the marine layer from Mission Bay meets warm air funneling through Mission Valley. This creates a dual cleaning problem — morning condensation on windows and humidity in bathroom grout lines from the coast side, and canyon dust plus eucalyptus debris from Rose Creek on the inland side. During Santa Ana events, hot dry air reverses the pattern entirely, coating homes with fine grit and seasonal ash.\n\nThe eucalyptus trees lining Rose Creek shed leaves and release oily residue that stains entryway floors. Salt-tinged air from Mission Bay leaves a film on windows and exterior-facing surfaces. Hard water leaves mineral deposits on shower doors and faucets. Each of these challenges requires different products and techniques.\n\nOur standard cleaning addresses the full spectrum with safe, proven all-purpose products and professional-grade vacuums on every visit. For specialized treatments on mid-century hardwood or vintage tilework, just let us know when booking. We adjust protocols seasonally based on which environmental factor is hitting Bay Park hardest.\n\nFor deeper issues — persistent moisture buildup in grout, heavy mineral deposits on fixtures, or post-Santa Ana dust cleanup — simply request this as a specialized add-on when booking and our team will come prepared.`
+            },
+            {
+                title: "Where Bay Park Sits: Between Bay Ho, Clairemont and Linda Vista",
+                content: `Bay Park is the southern end of the Clairemont mesa, where the streets slope down toward Mission Bay and the Morena district. Bay Ho sits directly above it to the north, the rest of Clairemont spreads out to the northeast, and Tecolote Canyon separates its eastern side from Linda Vista. Most homes fall in ZIP code 92110, with the northern streets in 92117.
+
+Since the trolley's Blue Line extension opened in 2021, Bay Park has had stations at Clairemont Drive and Tecolote Road on the Morena corridor below the hill. Our Bay Park visits range from original 1950s houses up the slope to apartments near the tracks, and the cleaning plan follows the home rather than a single template.`
+            },
+            {
+                title: "What a Bay Park Visit Includes",
+                content: `Every recurring visit covers the basics room by room: reachable surfaces dusted, kitchen counters and the outside of appliances cleaned, the microwave wiped inside and out, bathrooms cleaned from the toilet to the shower glass, beds made, trash taken out, and every floor vacuumed and mopped. Homes that keep their original hardwood get a careful vacuum before any damp mop, and specialty wood or stone care is available on request.
+
+A deep clean is the right first visit for a house that has not been professionally cleaned in a while. It adds baseboards, door frames, blinds, window sills, ceiling fans, light fixtures and cabinet fronts, and it works on soap scum in tubs and showers. Inside the oven, the fridge and the cabinets, and the interior windows, can be added whenever you book.`
             }
         ],
         faqs: [
             { question: "How much does house cleaning cost in Bay Park?", answer: "Standard cleaning in Bay Park typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Contact us for a free personalized estimate for your Bay Park home." },
-            { question: "What areas of Bay Park do you serve?", answer: "We serve all of Bay Park along with neighboring Bay Ho, the Morena District, and the Linda Vista border — full coverage across the 92117 zip code." },
+            { question: "What areas of Bay Park do you serve?", answer: "We serve all of Bay Park along with neighboring Bay Ho, the Morena District, Clairemont and the Linda Vista border — full coverage across the 92110 and 92117 zip codes." },
             { question: "Do Bay Park homes need different cleaning than coastal or inland homes?", answer: "Yes. Bay Park sits in a transitional zone between coastal and inland San Diego. We address both salt air from Mission Bay and canyon dust from Rose Creek, adjusting our approach seasonally based on environmental conditions." },
-            { question: "Are your Bay Park cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Bay Park team is experienced with the mid-century ranches, split-levels, and mixed-era finishes common throughout the 92117 zip code." }
+            { question: "Are your Bay Park cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Bay Park team is experienced with the mid-century ranches, split-levels, and mixed-era finishes common across the 92110 and 92117 zip codes." }
         ],
-        propertyManagerContent: "Managing rental properties in Bay Park? We handle turnover cleaning throughout the 92117 zip code — from mid-century ranches to updated properties along the Morena District and Bay Ho corridors. Bay Park's rental market stays active year-round near Mission Bay. Same-week service available for fast preparation."
+        propertyManagerContent: "Managing rental properties in Bay Park? We handle turnover cleaning throughout the 92110 and 92117 zip codes — from mid-century ranches to updated properties along the Morena District and Bay Ho corridors. Bay Park's rental market stays active year-round near Mission Bay. Same-week service available for fast preparation."
     },
     {
         name: "Bonita",

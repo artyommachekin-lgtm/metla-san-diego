@@ -16,6 +16,10 @@ const PAGE_UPDATED: Record<string, string> = {
   '/location/linda-vista': '2026-11-24',
   '/location/serra-mesa': '2026-11-24',
   '/location/bay-ho': '2026-11-24',
+  '/location/bay-park': '2026-11-24',
+  '/location/university-city': '2026-11-24',
+  '/location/pacific-beach': '2026-11-24',
+  '/location/mission-valley': '2026-11-24',
 };
 const updated = (path: string) => new Date(PAGE_UPDATED[path] ?? CONTENT_UPDATED);
 
