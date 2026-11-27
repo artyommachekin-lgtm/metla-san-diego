@@ -36,7 +36,11 @@ export default function RecentCleanCard({ entry, linkArea = true }: { entry: Rec
             {entry.serviceLabel}
           </Link>
         </p>
-        <p className="text-slate-700 leading-relaxed">{entry.text}</p>
+        <div className="text-slate-700 leading-relaxed space-y-3">
+          {entry.text.split('\n\n').map((para) => (
+            <p key={para}>{para}</p>
+          ))}
+        </div>
       </div>
     </article>
   );

@@ -8,7 +8,7 @@ import { FOCUS_AREA_SLUGS } from '@/san-diego-locations';
 
 const pageTitle = 'Recent Cleans in San Diego | Metla House Cleaning';
 const pageDescription =
-  "Examples of Metla's work across ten San Diego neighborhoods, Clairemont to La Jolla: turnovers and standard cleans, each approved before it goes up.";
+  "Examples of Metla's work across ten San Diego neighborhoods, Clairemont to La Jolla: standard, deep, move-out and turnover cleans, each one approved.";
 
 export function generateMetadata(): Metadata {
   if (!isRecentCleansPublic()) return { robots: { index: false } };
@@ -63,13 +63,12 @@ export default function RecentCleansPage() {
           </p>
           <p>
             We clean in every one of the neighborhoods below, so the photos serve as examples of our work on the pages
-            that need them. The words under each photo describe what our cleans in that neighborhood cover and what homes
-            there usually need; they are not a description of the home in the picture, and we never name the client, the
-            cleaner, the street or the building. Most entries are{' '}
-            <Link href="/service/vacation-rental-cleaning-airbnb" className="text-teal-700 underline">vacation rental turnovers</Link>{' '}
-            and <Link href="/service/standard-cleaning" className="text-teal-700 underline">standard cleans</Link>; for the
-            bigger reset, see our <Link href="/service/deep-cleaning" className="text-teal-700 underline">deep cleaning</Link>{' '}
-            service. Browse every neighborhood we serve on our{' '}
+            that need them. The words under each photo say which service it shows and where we offer it; they are not a
+            description of the home in the picture, and we never name the client, the cleaner, the street or the building.
+            The entries cover <Link href="/service/standard-cleaning" className="text-teal-700 underline">standard cleaning</Link>,{' '}
+            <Link href="/service/deep-cleaning" className="text-teal-700 underline">deep cleaning</Link>,{' '}
+            <Link href="/service/move-in-out-cleaning" className="text-teal-700 underline">move-in and move-out cleaning</Link>{' '}
+            and <Link href="/service/vacation-rental-cleaning-airbnb" className="text-teal-700 underline">vacation rental turnovers</Link>. Browse every neighborhood we serve on our{' '}
             <Link href="/locations" className="text-teal-700 underline">San Diego service areas</Link> page.
           </p>
           <p>

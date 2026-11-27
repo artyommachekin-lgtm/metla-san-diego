@@ -43,11 +43,6 @@ export default function AboutPage() {
         "@type": "Place",
         "name": "San Diego, California",
       },
-      "numberOfEmployees": {
-        "@type": "QuantitativeValue",
-        "minValue": SITE_CONFIG.socialProof.employeeCount.min,
-        "maxValue": SITE_CONFIG.socialProof.employeeCount.max,
-      },
       "knowsAbout": [
         "House Cleaning",
         "Vacation Rental Cleaning",

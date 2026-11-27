@@ -44,11 +44,6 @@ const HomeSchema: React.FC = () => {
             "closes": SITE_CONFIG.businessHours.closesTime
         },
         "foundingDate": SITE_CONFIG.socialProof.foundingDate,
-        "numberOfEmployees": {
-            "@type": "QuantitativeValue",
-            "minValue": SITE_CONFIG.socialProof.employeeCount.min,
-            "maxValue": SITE_CONFIG.socialProof.employeeCount.max
-        },
         "areaServed": [
             {
                 "@type": "City",
