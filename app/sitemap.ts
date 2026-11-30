@@ -12,16 +12,25 @@ const PAGE_UPDATED: Record<string, string> = {
   // 11/24/2026 focus-area round: five new area pages + the /locations hub
   '/locations': '2026-11-24',
   '/location/clairemont': '2026-11-27',
-  '/location/kearny-mesa': '2026-11-27',
-  '/location/linda-vista': '2026-11-27',
+  '/location/kearny-mesa': '2026-11-30',
+  '/location/linda-vista': '2026-11-30',
   '/location/serra-mesa': '2026-11-27',
   '/location/bay-ho': '2026-11-27',
   '/location/bay-park': '2026-11-27',
-  '/location/university-city': '2026-11-27',
+  '/location/university-city': '2026-11-30',
   '/location/pacific-beach': '2026-11-27',
   '/location/mission-valley': '2026-11-27',
   '/location/la-jolla': '2026-11-27',
   '/about': '2026-11-27',
+  // 11/30/2026: Recent Cleans on the five service pages; post-construction entries on three area pages;
+  // North Park and Allied Gardens descriptions
+  '/service/standard-cleaning': '2026-11-30',
+  '/service/deep-cleaning': '2026-11-30',
+  '/service/move-in-out-cleaning': '2026-11-30',
+  '/service/vacation-rental-cleaning-airbnb': '2026-11-30',
+  '/service/post-construction-cleaning': '2026-11-30',
+  '/location/north-park': '2026-11-30',
+  '/location/allied-gardens': '2026-11-30',
 };
 const updated = (path: string) => new Date(PAGE_UPDATED[path] ?? CONTENT_UPDATED);
 

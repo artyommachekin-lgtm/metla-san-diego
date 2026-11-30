@@ -41,9 +41,11 @@ const SERVICE_FAQS: Record<string, FAQItem[]> = {
 
 interface ServicePageContentProps {
   slug: string;
+  /** Server-rendered Recent Cleans block for this service (RecentCleansServiceBlock), passed in from the route. */
+  recentCleans?: React.ReactNode;
 }
 
-const ServicePageContent: React.FC<ServicePageContentProps> = ({ slug }) => {
+const ServicePageContent: React.FC<ServicePageContentProps> = ({ slug, recentCleans }) => {
   const service = SERVICES.find(s => s.slug === slug);
   if (!service) return null;
 
@@ -189,6 +191,8 @@ const ServicePageContent: React.FC<ServicePageContentProps> = ({ slug }) => {
                 Metla is licensed, bonded and insured, and every cleaner follows our tested cleaning checklists. If anything doesn&apos;t meet your standards, our satisfaction commitment means we&apos;ll return and make it right at no extra cost. Your trust is what keeps us in business, and we work hard to earn it every visit.
               </p>
             </div>
+
+            {recentCleans}
 
             {/* Available Locations */}
             <div className="mt-12 pt-12 border-t border-slate-200">

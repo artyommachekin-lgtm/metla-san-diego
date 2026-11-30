@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SERVICES, COMPANY_NAME } from '@/constants';
 import ServicePageContent from './ServicePageContent';
+import RecentCleansServiceBlock from '@/components/RecentCleansServiceBlock';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 // SEO-optimized meta descriptions per service
@@ -57,5 +58,5 @@ export default function ServiceRoute({ params }: { params: { slug: string } }) {
   const service = SERVICES.find(s => s.slug === params.slug);
   if (!service) notFound();
 
-  return <ServicePageContent slug={params.slug} />;
+  return <ServicePageContent slug={params.slug} recentCleans={<RecentCleansServiceBlock serviceSlug={params.slug} />} />;
 }

@@ -133,7 +133,7 @@ Metla serves all of Hillcrest along with Bankers Hill, Park West, and the Uptown
         slug: "north-park",
         type: "Urban Core",
         description: "Quality cleaning for North Park's eclectic homes and creative community.",
-        metaDescription: "Get pet-friendly cleaning in North Park — safe all-purpose products, thorough hair removal, and fresh results for every home. Insured local pros.",
+        metaDescription: "Pet-friendly house cleaning in North Park: safe all-purpose products and thorough pet hair removal, every visit. Free quotes. Licensed, bonded and insured.",
         tagline: "Keeping North Park's creative spirit spotless.",
         detailedContent: `You moved to North Park for the craft breweries on 30th Street, the weekend farmers market under the North Park Sign, and a neighborhood where independent restaurants outnumber chains ten to one. Spend your Saturday at the Observatory or exploring Morley Field — not vacuuming pet hair off the couch or wiping urban dust from every windowsill in your Craftsman bungalow.
 
@@ -825,7 +825,7 @@ Metla serves all of Granite Hills including Singing Hills, Vista Grande, and sur
         slug: "allied-gardens",
         type: "East County",
         description: "Quality cleaning for Allied Gardens' established family neighborhood.",
-        metaDescription: "Schedule Allied Gardens cleaning near Navajo Canyon — canyon dust, pollen, and allergen removal from insured local pros. Free quotes.",
+        metaDescription: "Allied Gardens house cleaning near Navajo Canyon: canyon dust and pollen removed from every reachable surface. Free quotes. Licensed, bonded and insured.",
         tagline: "Mid-century charm, modern cleanliness.",
         detailedContent: `You moved to Allied Gardens for the mature trees, the quiet streets, and a neighborhood where families actually know each other. Spend your weekends hiking Mission Trails Regional Park or playing a round at Admiral Baker Golf Course — not wiping canyon dust off every surface in your home. Metla handles the cleaning so you can enjoy what brought you here.
 

@@ -8,7 +8,7 @@ import { FOCUS_AREA_SLUGS } from '@/san-diego-locations';
 
 const pageTitle = 'Recent Cleans in San Diego | Metla House Cleaning';
 const pageDescription =
-  "Examples of Metla's work across ten San Diego neighborhoods, Clairemont to La Jolla: standard, deep, move-out and turnover cleans, each one approved.";
+  "Examples of Metla's work across ten San Diego neighborhoods, Clairemont to La Jolla: standard, deep, move-out, turnover and post-construction cleans.";
 
 export function generateMetadata(): Metadata {
   if (!isRecentCleansPublic()) return { robots: { index: false } };
@@ -67,8 +67,9 @@ export default function RecentCleansPage() {
             description of the home in the picture, and we never name the client, the cleaner, the street or the building.
             The entries cover <Link href="/service/standard-cleaning" className="text-teal-700 underline">standard cleaning</Link>,{' '}
             <Link href="/service/deep-cleaning" className="text-teal-700 underline">deep cleaning</Link>,{' '}
-            <Link href="/service/move-in-out-cleaning" className="text-teal-700 underline">move-in and move-out cleaning</Link>{' '}
-            and <Link href="/service/vacation-rental-cleaning-airbnb" className="text-teal-700 underline">vacation rental turnovers</Link>. Browse every neighborhood we serve on our{' '}
+            <Link href="/service/move-in-out-cleaning" className="text-teal-700 underline">move-in and move-out cleaning</Link>,{' '}
+            <Link href="/service/vacation-rental-cleaning-airbnb" className="text-teal-700 underline">vacation rental turnovers</Link>{' '}
+            and <Link href="/service/post-construction-cleaning" className="text-teal-700 underline">post-construction cleaning</Link>. Browse every neighborhood we serve on our{' '}
             <Link href="/locations" className="text-teal-700 underline">San Diego service areas</Link> page.
           </p>
           <p>

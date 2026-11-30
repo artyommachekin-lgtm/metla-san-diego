@@ -334,6 +334,45 @@ export const RECENT_CLEANS: RecentClean[] = [
     approvedDate: '2026-11-27',
     sourcePhotoIds: ['cmwjs6pgq000cl307gxlujan4'],
   },
+  {
+    id: 'rc-2026-11-22',
+    month: '2026-11',
+    areaSlug: 'linda-vista',
+    areaLabel: 'Linda Vista',
+    serviceSlug: 'post-construction-cleaning',
+    serviceLabel: 'Post-construction cleaning',
+    photos: [{ src: `${DIR}/kitchen-post-construction-clean-22.jpg`, width: 960, height: 540, alt: 'Kitchen after a post-construction clean by Metla House Cleaning, serving Linda Vista' }],
+    text: 'The best part of a kitchen remodel is the first meal in it. Everything is new, and it is finally yours to use.\n\nWe do post-construction cleaning in Linda Vista and across San Diego, after a remodel or a renovation.',
+    approved: true,
+    approvedDate: '2026-11-30',
+    sourcePhotoIds: ['cmwed10p3000yl008g1hgi8ps'],
+  },
+  {
+    id: 'rc-2026-11-23',
+    month: '2026-11',
+    areaSlug: 'kearny-mesa',
+    areaLabel: 'Kearny Mesa',
+    serviceSlug: 'post-construction-cleaning',
+    serviceLabel: 'Post-construction cleaning',
+    photos: [{ src: `${DIR}/living-room-post-construction-clean-23.jpg`, width: 960, height: 540, alt: 'Living room after a post-construction clean by Metla House Cleaning, serving Kearny Mesa' }],
+    text: 'New floors look their best on the first day you get to use them. You stand in the doorway for a minute before anything goes back in.\n\nPost-construction cleaning is available in Kearny Mesa, Serra Mesa, Clairemont and the rest of San Diego, once the work is finished.',
+    approved: true,
+    approvedDate: '2026-11-30',
+    sourcePhotoIds: ['cmwed50fe0026l607wwyjusp8'],
+  },
+  {
+    id: 'rc-2026-11-24',
+    month: '2026-11',
+    areaSlug: 'university-city',
+    areaLabel: 'University City',
+    serviceSlug: 'post-construction-cleaning',
+    serviceLabel: 'Post-construction cleaning',
+    photos: [{ src: `${DIR}/bathroom-post-construction-clean-24.jpg`, width: 960, height: 540, alt: 'Bathroom after a post-construction clean by Metla House Cleaning, serving University City' }],
+    text: 'A remodel feels finished the day you walk through it in socks. The new room finally looks the way you pictured it.\n\nWe offer post-construction cleaning in University City, La Jolla and all over San Diego, before you move back in.',
+    approved: true,
+    approvedDate: '2026-11-30',
+    sourcePhotoIds: ['cmwiemzk60014js08cub1peoe'],
+  },
 ];
 
 function previewOn(): boolean {
@@ -360,10 +399,26 @@ export function getRecentCleansForArea(areaSlug: string, limit = 5): RecentClean
   return getApprovedRecentCleans().filter((e) => e.areaSlug === areaSlug).slice(0, limit);
 }
 
-/** Approved entries for one service (empty unless the page is public). */
-export function getRecentCleansForService(serviceSlug: string, limit = 3): RecentClean[] {
+/** Approved entries for one service page (empty unless the page is public): newest first,
+ *  one per area while there are areas left, then the next newest to fill up to `limit`. */
+export function getRecentCleansForService(serviceSlug: string, limit = 4): RecentClean[] {
   if (!isRecentCleansPublic()) return [];
-  return getApprovedRecentCleans().filter((e) => e.serviceSlug === serviceSlug).slice(0, limit);
+  const all = getApprovedRecentCleans().filter((e) => e.serviceSlug === serviceSlug);
+  const picked: RecentClean[] = [];
+  const areas = new Set<string>();
+  for (const e of all) {
+    if (picked.length >= limit) break;
+    const area = e.areaSlug ?? e.areaLabel;
+    if (!areas.has(area)) {
+      areas.add(area);
+      picked.push(e);
+    }
+  }
+  for (const e of all) {
+    if (picked.length >= limit) break;
+    if (!picked.includes(e)) picked.push(e);
+  }
+  return picked;
 }
 
 /** Newest approval date, for the sitemap. */
