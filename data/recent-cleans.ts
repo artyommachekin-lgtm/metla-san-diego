@@ -31,6 +31,8 @@ export interface RecentCleanPhoto {
   width: number;
   height: number;
   alt: string;
+  /** Optional CSS object-position for the 16:9 frame (e.g. 'center 70%') when the middle crop cuts the subject. */
+  position?: string;
 }
 
 export interface RecentClean {
@@ -248,7 +250,7 @@ export const RECENT_CLEANS: RecentClean[] = [
     areaLabel: 'University City',
     serviceSlug: 'move-in-out-cleaning',
     serviceLabel: 'Move-in/move-out cleaning',
-    photos: [{ src: `${DIR}/bedroom-move-out-clean-15.jpg`, width: 1280, height: 960, alt: 'Bedroom after a move-out clean by Metla House Cleaning, serving University City' }],
+    photos: [{ src: `${DIR}/bedroom-move-out-clean-15.jpg`, width: 1280, height: 960, alt: 'Bedroom after a move-out clean by Metla House Cleaning, serving University City', position: 'center 75%' }],
     text: 'The first night in a new place feels right when everything around you is fresh. You can put the boxes down and be home.\n\nWe do move-in and move-out cleaning in University City and all over San Diego, for renters, owners and property managers.',
     approved: true,
     approvedDate: '2026-11-27',

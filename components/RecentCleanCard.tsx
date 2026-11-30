@@ -3,22 +3,27 @@ import Link from 'next/link';
 import { formatMonth, type RecentClean } from '@/data/recent-cleans';
 
 // Server component: one job entry (photo, month, area, service, the owner's words).
+// Every photo sits in a frame of one fixed shape (16:9) and is drawn with `fill`, so the
+// site-wide `img[width][height] { height: auto }` rule cannot change its height: cards in a
+// row line up whatever the shape of the file. `position` moves the crop when the middle cuts the subject.
 export default function RecentCleanCard({ entry, linkArea = true }: { entry: RecentClean; linkArea?: boolean }) {
-  const [main, second] = entry.photos;
+  const photos = entry.photos.slice(0, 2);
+  const two = photos.length > 1;
   return (
     <article className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
-      <div className={second ? 'grid grid-cols-2 gap-1' : ''}>
-        {[main, second].filter(Boolean).map((p) => (
-          <Image
-            key={p!.src}
-            src={p!.src}
-            width={p!.width}
-            height={p!.height}
-            alt={p!.alt}
-            loading="lazy"
-            sizes="(max-width: 768px) 100vw, 480px"
-            className="w-full h-64 object-cover"
-          />
+      <div className={two ? 'grid grid-cols-2 gap-1' : ''}>
+        {photos.map((p) => (
+          <div key={p.src} className="relative aspect-[16/9] overflow-hidden bg-slate-100">
+            <Image
+              src={p.src}
+              fill
+              alt={p.alt}
+              loading="lazy"
+              sizes={two ? '(max-width: 768px) 50vw, 240px' : '(max-width: 768px) 100vw, 480px'}
+              className="object-cover"
+              style={p.position ? { objectPosition: p.position } : undefined}
+            />
+          </div>
         ))}
       </div>
       <div className="p-5">
