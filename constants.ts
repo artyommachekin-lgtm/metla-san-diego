@@ -35,6 +35,7 @@ export const SERVICES: Service[] = [
     title: "Standard Cleaning",
     slug: "standard-cleaning",
     shortDescription: "Recurring maintenance to keep your home consistently spotless.",
+    heroIntro: "Standard house cleaning in San Diego: recurring weekly, bi-weekly or monthly visits that keep your home consistently clean.",
     fullDescription: `Our Standard Cleaning is engineered for the discerning homeowner who requires a consistently spotless living environment. Designed to keep your home in showroom condition, this service works best on a recurring schedule—weekly, biweekly, or monthly—so your San Diego home stays consistently clean. We focus on maintaining the baseline of cleanliness and order that busy San Diego families deserve.
 
 ## What to Expect From Your Standard Cleaning
@@ -178,6 +179,7 @@ We focus on maintaining the baseline of cleanliness and order:`,
     title: "Deep Cleaning",
     slug: "deep-cleaning",
     shortDescription: "A top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline.",
+    heroIntro: "Deep house cleaning in San Diego: a top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline.",
     fullDescription: `Our Deep Cleaning is the foundational service for a truly healthy home. Whether it's your first professional deep clean or a quarterly reset, this rigorous detail goes far beyond surface maintenance. We target the "invisible" layer of dirt—the grime that accumulates on baseboards, the dust clinging to ceiling fans, and the residue on cabinet fronts.
 
 ## What Makes Deep Cleaning Different
@@ -358,6 +360,7 @@ We're not here for just one cleaning. We're building lasting relationships with 
     title: "Post-Construction Cleaning",
     slug: "post-construction-cleaning",
     shortDescription: "The final step of your renovation or remodel. We remove fine dust and construction residue to reveal the true beauty of your new investment.",
+    heroIntro: "Post-construction cleaning in San Diego: the final step of your renovation or remodel. We remove fine dust and construction residue to reveal the true beauty of your new investment.",
     fullDescription: `Renovation creates a unique type of mess that standard cleaning cannot handle. "Fine particulate dust" settles into the pores of your new flooring, coats your walls, and hides inside air vents. Also known as post-renovation cleaning or remodel cleaning, our Post-Construction Cleaning is a specialized detail designed to safely extract construction dust in San Diego homes without scratching your new luxury finishes. We use advanced dust-removal methods and microfiber technology to eliminate the "white haze" left behind by drywall and sanding, turning a construction site into a move-in ready home.
 
 ## Understanding Post-Construction Cleaning
@@ -658,6 +661,7 @@ Whether you manage one Airbnb, a VRBO listing, or a portfolio of San Diego vacat
     title: "Move-In / Move-Out Cleaning",
     slug: "move-in-out-cleaning",
     shortDescription: "A thorough reset for empty homes. Designed to meet strict property management standards and help you achieve a spotless fresh start for your new residence.",
+    heroIntro: "Move-in and move-out cleaning in San Diego: a thorough reset for empty homes, designed to meet strict property management standards and give you a fresh start in your new residence.",
     fullDescription: `Our Move-In / Move-Out service is our most exhaustive cleaning package, engineered exclusively for empty properties. Whether you're handing the keys back to a landlord for an end of lease cleaning in San Diego, preparing a newly purchased home for your family, or turning over a rental unit between tenants, this service leaves zero trace of the previous occupants. Unlike furnished home cleanings, this service reaches the areas usually blocked by furniture—we focus on "interior" detailing to ensure the property is truly turnkey ready.
 
 ## What Makes Move-In/Move-Out Cleaning Different
