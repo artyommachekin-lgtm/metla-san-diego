@@ -36,7 +36,7 @@ Metla serves all of La Jolla — Bird Rock, the Village, Muirlands, Shores, Farm
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in La Jolla?", answer: "Standard cleaning in La Jolla typically ranges from $150-$350 based on home size, and deep cleaning ranges from $250-$550. La Jolla's premium finishes and larger homes are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in La Jolla?", answer: "Standard cleaning in La Jolla typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. La Jolla's premium finishes and larger homes are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of La Jolla do you serve?", answer: "We serve all of La Jolla including Bird Rock, La Jolla Shores, La Jolla Village, Muirlands, La Jolla Farms, and Windansea — full coverage across the 92037 and 92038 zip codes." },
             { question: "Do you offer vacation rental cleaning in La Jolla?", answer: "Yes. We provide turnover cleaning for La Jolla vacation rentals including same-day turnovers, photo verification for remote owners, and coastal-specific attention to salt film, sand, and humidity between every guest stay." },
             { question: "Are your La Jolla cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured. We use safe, proven all-purpose products on every clean, with specialized treatments for surfaces like marble and hardwood available upon request." }
@@ -189,7 +189,7 @@ Metla serves the full island — Coronado Village, the Cays, Silver Strand, and 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Coronado?", answer: "Standard cleaning in Coronado typically ranges from $150-$350 based on home size, and deep cleaning ranges from $250-$550. Coronado's premium finishes and larger properties are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Coronado?", answer: "Standard cleaning in Coronado typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Coronado's premium finishes and larger properties are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Coronado do you serve?", answer: "We serve the entire island — Coronado Village, Coronado Cays, Silver Strand, and Coronado Shores. Full coverage across the 92118 zip code." },
             { question: "Do you offer vacation rental cleaning in Coronado?", answer: "Yes. We provide turnover cleaning for Coronado vacation rentals with same-day turnovers, photo verification for remote owners, and white-glove attention to the salt, sand, and humidity challenges that island properties face between every guest stay." },
             { question: "Are your Coronado cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured. We use safe, proven all-purpose products on every clean, with specialized treatments for surfaces like marble and hardwood available upon request." }
@@ -223,7 +223,7 @@ Metla serves all of Mission Hills including Middletown, Reynard Village, and the
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Mission Hills?", answer: "Standard cleaning in Mission Hills typically ranges from $150-$350 based on home size, and deep cleaning ranges from $250-$550. Mission Hills' historic homes and larger properties are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Mission Hills?", answer: "Standard cleaning in Mission Hills typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Mission Hills' historic homes and larger properties are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Mission Hills do you serve?", answer: "We serve all of Mission Hills including Middletown, Reynard Village, the Hillside community, and the Bankers Hill border — full coverage across the 92103 and 92110 zip codes." },
             { question: "Do you work with condo buildings in Mission Hills?", answer: "Yes. While Mission Hills is known for historic single-family homes, we also serve modern condos and multi-unit properties throughout the neighborhood. Our teams handle building access protocols and adapt to both vintage and contemporary finishes." },
             { question: "Are your Mission Hills cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured. We use safe, proven all-purpose products on every clean — and our teams are experienced cleaning homes with original hardwood, Talavera tile, and plaster walls common in Mission Hills." }
@@ -268,7 +268,7 @@ In a valley condo, the work centers on hard surfaces: stainless appliances, quar
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Mission Valley?", answer: "Standard cleaning in Mission Valley typically ranges from $120-$280 based on unit size, and deep cleaning ranges from $200-$450. Most Mission Valley condos fall on the lower end of this range. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Mission Valley?", answer: "Standard cleaning in Mission Valley typically ranges from $120-$300 based on unit size, and deep cleaning ranges from $200-$500. Most Mission Valley condos fall on the lower end of this range. Contact us for a free personalized estimate." },
             { question: "What areas of Mission Valley do you serve?", answer: "We serve all of Mission Valley including Fashion Valley, Hazard Center, Hotel Circle, the Riverwalk district, and the Friars Road corridor — full coverage across the 92108 and 92120 zip codes." },
             { question: "Do you work with condo buildings in Mission Valley?", answer: "Yes. Our teams are experienced with building protocols at complexes throughout the valley — concierge coordination, elevator access, parking restrictions, and noise rules. We handle the logistics so you do not have to." },
             { question: "Are your Mission Valley cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Mission Valley team is experienced with the modern condo finishes — stainless steel, quartz, glass, LVP flooring — common throughout Mission Valley complexes." }
@@ -349,7 +349,7 @@ These homes are larger than the condos near UTC and usually have yards, older ba
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in University City?", answer: "Standard cleaning in University City typically ranges from $120-$320 based on home size, and deep cleaning ranges from $200-$500. Contact us for a free personalized estimate for your University City home." },
+            { question: "How much does house cleaning cost in University City?", answer: "Standard cleaning in University City typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Contact us for a free personalized estimate for your University City home." },
             { question: "What areas of University City do you serve?", answer: "We serve all of University City including the UTC commercial core, Costa Verde, South University City, Governor Park, and the Sorrento Valley border — full coverage across the 92122 and 92121 zip codes." },
             { question: "Do you offer student housing cleaning near UCSD?", answer: "Yes. We handle end-of-quarter and end-of-academic-year turnovers for UCSD-area properties. Book early for peak periods so we can hold your dates." },
             { question: "Are your University City cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our University City team is experienced with both established 1970s ranch homes and modern UTC condos — adapting products and techniques to each property's specific materials." }
@@ -431,7 +431,7 @@ Metla serves all of Bonita including Sunnyside, Bonita Long Canyon, and Central 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Bonita?", answer: "Standard cleaning in Bonita typically ranges from $140-$350 based on home size, and deep cleaning ranges from $250-$550. Bonita's larger floor plans are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Bonita?", answer: "Standard cleaning in Bonita typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Bonita's larger floor plans are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Bonita do you serve?", answer: "We serve all of Bonita including Sunnyside, Bonita Long Canyon, Central Bonita, and the Sweetwater area — full coverage across the 91902 zip code." },
             { question: "Do you clean homes with horse properties in Bonita?", answer: "Yes. We work with Bonita homeowners who have equestrian facilities. We manage the transition zones between outdoor areas and interior living spaces, focusing on entryway floors and high-traffic areas where rural debris tracks inside." },
             { question: "Are your Bonita cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Bonita team is experienced with the larger semi-rural properties and diverse surface materials common throughout the 91902 zip code." }
@@ -504,7 +504,7 @@ Metla serves all of Poway from the historic core through Green Valley, Heritage 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Poway?", answer: "Standard cleaning in Poway typically ranges from $150-$400 based on home size, and deep cleaning ranges from $300-$650. Poway's larger estate homes are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Poway?", answer: "Standard cleaning in Poway typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Poway's larger estate homes are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Poway do you serve?", answer: "We serve all of Poway including Green Valley, Heritage Estates, Old Coach Estates, Rancho Arbolitos, High Valley, and the historic core — full coverage across the 92064 zip code." },
             { question: "Can you clean larger estate homes in Poway?", answer: "Yes. We send teams sized for properties up to 8,000+ square feet. We plan each visit around the property's specific layout and square footage — cathedral ceilings, vaulted spaces, and large floor plans are all part of our regular service. For specialized surface treatments on custom stone or imported hardwood, just let us know when booking." },
             { question: "Are your Poway cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Poway team is experienced with estate-level properties and North Inland environmental challenges. We use safe, proven all-purpose products on every clean, with specialized surface treatments available upon request." }
@@ -538,7 +538,7 @@ Metla serves all of Scripps Ranch including Stonebridge Estates, Old Scripps Ran
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Scripps Ranch?", answer: "Standard cleaning in Scripps Ranch typically ranges from $150-$400 based on home size, and deep cleaning ranges from $250-$600. Scripps Ranch's larger executive homes are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Scripps Ranch?", answer: "Standard cleaning in Scripps Ranch typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Scripps Ranch's larger executive homes are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Scripps Ranch do you serve?", answer: "We serve all of Scripps Ranch including Stonebridge Estates, Old Scripps Ranch, the Villages, and Scripps Highlands — full coverage across the 92131 zip code." },
             { question: "How do you handle eucalyptus debris in Scripps Ranch homes?", answer: "We treat entryway and transition floors with appropriate cleaners that cut through eucalyptus oils, then detail all surfaces where bark, leaves, and seed debris accumulate. We adjust our approach seasonally based on what the trees are producing." },
             { question: "Are your Scripps Ranch cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Scripps Ranch team is experienced with the executive-level homes and unique eucalyptus and fire-season challenges throughout the 92131 zip code." }
@@ -572,7 +572,7 @@ Metla serves all Rancho Bernardo neighborhoods including Seven Oaks, Oaks North,
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Rancho Bernardo?", answer: "Standard cleaning in Rancho Bernardo typically ranges from $130-$350 based on home size, and deep cleaning ranges from $220-$550. Contact us for a free personalized estimate for your RB home." },
+            { question: "How much does house cleaning cost in Rancho Bernardo?", answer: "Standard cleaning in Rancho Bernardo typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Contact us for a free personalized estimate for your RB home." },
             { question: "What areas of Rancho Bernardo do you serve?", answer: "We serve all RB neighborhoods including Seven Oaks, Oaks North, The Trails, Westwood, and High Country West — full coverage across the 92128 and 92127 zip codes." },
             { question: "Do you serve 55+ communities in Rancho Bernardo?", answer: "Yes. We serve Seven Oaks, Oaks North, and other senior communities in RB. Our teams work quietly and respectfully while clients are home, focusing on the details that matter — spotless bathrooms, dust-free surfaces, and safely clean floors throughout single-story layouts." },
             { question: "Are your Rancho Bernardo cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our RB team is experienced with both family homes and senior residences throughout Rancho Bernardo's diverse neighborhoods." }
@@ -606,7 +606,7 @@ Metla serves all of 4S Ranch along with Del Sur, Pacific Highlands Ranch, and pa
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in 4S Ranch?", answer: "Standard cleaning in 4S Ranch typically ranges from $140-$350 based on home size, and deep cleaning ranges from $250-$550. Contact us for a free personalized estimate for your 4S Ranch home." },
+            { question: "How much does house cleaning cost in 4S Ranch?", answer: "Standard cleaning in 4S Ranch typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Contact us for a free personalized estimate for your 4S Ranch home." },
             { question: "What areas of 4S Ranch do you serve?", answer: "We serve all of 4S Ranch along with Del Sur, Pacific Highlands Ranch, and parts of Santaluz — full coverage across the 92127 and 92130 zip codes." },
             { question: "Do you handle gated community access in 4S Ranch?", answer: "Yes. Our teams are experienced with gated community entry procedures, HOA parking rules, and access coordination throughout 4S Ranch, Del Sur, and Santaluz. We handle the logistics so cleaning happens on schedule without complications." },
             { question: "Are your 4S Ranch cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and every 4S Ranch cleaner follows our tested cleaning checklists on newer construction materials — quartz, stainless steel, engineered flooring, and frameless glass — common throughout the community." }
@@ -640,7 +640,7 @@ Metla serves all Eastlake neighborhoods including Eastlake Woods, Rolling Hills 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Eastlake?", answer: "Standard cleaning in Eastlake typically ranges from $150-$400 based on home size, and deep cleaning ranges from $250-$600. Eastlake's larger floor plans are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Eastlake?", answer: "Standard cleaning in Eastlake typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Eastlake's larger floor plans are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Eastlake do you serve?", answer: "We serve all Eastlake neighborhoods including Eastlake Woods, Rolling Hills Ranch, Eastlake Greens, and Eastlake Vistas — full coverage across the 91914 and 91915 zip codes." },
             { question: "Do you handle gated community access in Eastlake?", answer: "Yes. Our teams are experienced with Eastlake's gated entry procedures, HOA parking requirements, and community-specific logistics. We coordinate access in advance so cleaning happens on schedule." },
             { question: "Are your Eastlake cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Eastlake team is experienced with the premium finishes — natural stone, frameless glass, custom cabinetry — common in South Bay's most desirable community." }
@@ -744,7 +744,7 @@ Metla serves all of Encinitas — Leucadia, Cardiff-by-the-Sea, Old Encinitas, a
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Encinitas?", answer: "Standard cleaning in Encinitas typically ranges from $130-$320 based on home size, and deep cleaning ranges from $220-$500. Eco-friendly, plant-based products are available on request. Contact us for a free estimate." },
+            { question: "How much does house cleaning cost in Encinitas?", answer: "Standard cleaning in Encinitas typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Eco-friendly, plant-based products are available on request. Contact us for a free estimate." },
             { question: "What areas of Encinitas do you serve?", answer: "We serve all of Encinitas including Leucadia, Cardiff-by-the-Sea, Old Encinitas, and Olivenhain — full coverage across the 92024 zip code, from beach cottages to inland estates." },
             { question: "Do you offer vacation rental cleaning in Encinitas?", answer: "Yes. We provide turnover cleaning for Encinitas rentals, with plant-based products on request. Same-day turnovers and photo verification included." },
             { question: "Are your Encinitas cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Encinitas team is experienced with both coastal properties and inland estates. Eco-friendly, plant-based supplies and specialized surface treatments are available on request." }
@@ -779,7 +779,7 @@ Metla serves Lemon Grove and the surrounding areas including the Encanto border 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Lemon Grove?", answer: "Standard cleaning in Lemon Grove typically ranges from $100-$250 based on home size, and deep cleaning ranges from $180-$400. Lemon Grove's compact ranch homes keep pricing accessible. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Lemon Grove?", answer: "Standard cleaning in Lemon Grove typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Lemon Grove's compact ranch homes keep pricing accessible. Contact us for a free personalized estimate." },
             { question: "What areas of Lemon Grove do you serve?", answer: "We serve all of Lemon Grove along with the Encanto border and Spring Valley — full coverage across the 91945 zip code." },
             { question: "Do you offer affordable recurring cleaning in Lemon Grove?", answer: "Yes. We offer weekly, bi-weekly, and monthly schedules with no contracts and no hidden fees. Most Lemon Grove families prefer bi-weekly service to maintain a consistently fresh home." },
             { question: "Are your Lemon Grove cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Lemon Grove team is experienced with the East County dust and hard water challenges common throughout the 91945 zip code." }
@@ -813,7 +813,7 @@ Metla serves all of Granite Hills including Singing Hills, Vista Grande, and sur
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Granite Hills?", answer: "Standard cleaning in Granite Hills typically ranges from $150-$400 based on home size, and deep cleaning ranges from $300-$700. Granite Hills' larger estate properties are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Granite Hills?", answer: "Standard cleaning in Granite Hills typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Granite Hills' larger estate properties are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Granite Hills do you serve?", answer: "We serve all of Granite Hills including Singing Hills, Vista Grande, and surrounding unincorporated areas east of El Cajon — full coverage across the 92019 zip code." },
             { question: "Do you handle large estate homes in Granite Hills?", answer: "Yes. We send teams sized for Granite Hills' 3,500 to 6,000+ square foot estates and allocate the time these properties require. Deep cleaning is our most popular service for estate-scale homes — learn more on our deep cleaning page." },
             { question: "Are your Granite Hills cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Granite Hills team is experienced cleaning estate-level homes with custom finishes and premium stone. We use safe, proven all-purpose products on every clean, with specialized surface treatments available upon request." }
@@ -849,7 +849,7 @@ Metla serves Allied Gardens along with neighboring Del Cerro and Grantville. We 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Allied Gardens?", answer: "Standard cleaning in Allied Gardens typically ranges from $100-$280 based on home size, and deep cleaning ranges from $180-$450. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Allied Gardens?", answer: "Standard cleaning in Allied Gardens typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Contact us for a free personalized estimate." },
             { question: "What areas of Allied Gardens do you serve?", answer: "We serve all of Allied Gardens along with Del Cerro, Grantville, and the San Carlos border — full coverage across the 92120 zip code." },
             { question: "Do you handle homes with mixed-era materials in Allied Gardens?", answer: "Yes. Allied Gardens' mid-century homes often mix original hardwood, vintage tile, and modern renovation finishes. We use safe, proven all-purpose products that work well across all these surfaces, with specialized treatments available upon request." },
             { question: "Are your Allied Gardens cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Allied Gardens team is experienced with mid-century homes and the canyon dust conditions specific to East County neighborhoods near Mission Trails." }
@@ -883,7 +883,7 @@ Metla serves the full College Area from the SDSU campus perimeter through Montez
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in the College Area?", answer: "Standard cleaning in the College Area typically ranges from $100-$280 based on home size, and deep cleaning ranges from $180-$450. Student apartments generally fall on the lower end. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in the College Area?", answer: "Standard cleaning in the College Area typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Student apartments generally fall on the lower end. Contact us for a free personalized estimate." },
             { question: "What areas of the College Area do you serve?", answer: "We serve the full College Area including Montezuma Mesa, El Cerrito, the SDSU campus perimeter, and the Rolando and Del Cerro borders — full coverage across the 92115 and 92182 zip codes." },
             { question: "Do you offer student rental turnover cleaning?", answer: "Yes. We schedule capacity in advance for SDSU's May and August turnover peaks. We handle full move-in/move-out cleaning for student rentals and coordinate with property managers for volume scheduling across multiple units." },
             { question: "Are your College Area cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our College Area team is experienced with both student rentals and established family homes throughout the 92115 zip code." }
@@ -919,7 +919,7 @@ Metla has grown in Rolando Village through neighbor-to-neighbor referrals. We se
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Rolando Village?", answer: "Standard cleaning in Rolando Village typically ranges from $100-$250 based on home size, and deep cleaning ranges from $180-$400. These compact family homes are priced affordably. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Rolando Village?", answer: "Standard cleaning in Rolando Village typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. These compact family homes are priced affordably. Contact us for a free personalized estimate." },
             { question: "What areas of Rolando Village do you serve?", answer: "We serve all of Rolando Village including Rolando Park, Central Rolando, and the El Cerrito and College Area borders — full coverage across the 92115 zip code." },
             { question: "Do you offer recurring cleaning in Rolando Village?", answer: "Yes. Most of our Rolando Village clients are on weekly or biweekly schedules. With East County's faster dust accumulation, regular service keeps surfaces consistently clean between visits. Deep cleaning is available as a first-visit reset." },
             { question: "Are your Rolando Village cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Rolando Village team is experienced with the mid-century bungalows and mixed-era finishes common throughout the 92115 zip code." }
@@ -953,7 +953,7 @@ Metla considers South Escondido a core territory. We serve Felicita, San Pasqual
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Escondido?", answer: "Standard cleaning in Escondido typically ranges from $150-$400 based on home size, and deep cleaning ranges from $300-$700. Escondido's larger estate properties are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Escondido?", answer: "Standard cleaning in Escondido typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Escondido's larger estate properties are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Escondido do you serve?", answer: "We serve Felicita, San Pasqual Valley, South Escondido, Kit Carson, and the Lake Hodges corridor — full coverage across the 92025 and 92029 zip codes." },
             { question: "Do you actually service Escondido regularly?", answer: "Yes. Metla considers South Escondido a core territory, not a peripheral add-on. We plan routes for consistent, on-time arrival and send experienced teams who understand estate-level cleaning. We deliver the same quality our coastal clients receive." },
             { question: "Are your Escondido cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Escondido team is experienced cleaning estate-level homes with imported stone, custom hardwood, and premium fixtures. We use safe, proven all-purpose products on every clean, with specialized surface treatments available upon request." }
@@ -987,7 +987,7 @@ Metla serves La Presa along with neighboring Spring Valley and the Jamacha Road 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in La Presa?", answer: "Standard cleaning in La Presa typically ranges from $100-$280 based on home size, and deep cleaning ranges from $180-$450. La Presa's larger lots and ranch-style floor plans are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in La Presa?", answer: "Standard cleaning in La Presa typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. La Presa's larger lots and ranch-style floor plans are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of La Presa do you serve?", answer: "We serve all of La Presa along with Spring Valley, the Jamacha corridor, and the Sweetwater area — full coverage across the 91977 zip code." },
             { question: "Do you handle large-lot homes in La Presa?", answer: "Yes. La Presa's generous lots and ranch-style floor plans often mean more square footage and more outdoor-to-indoor contamination. We send teams sized for these properties and focus on the entryways and transition areas where tracked-in dust accumulates fastest." },
             { question: "Are your La Presa cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our La Presa team is experienced with East County's heavy dust conditions and the mixed-era finishes common in Sweetwater corridor homes." }
@@ -1023,7 +1023,7 @@ Metla serves all of Del Mar — the Village, Beach Colony, Del Mar Heights, and 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Del Mar?", answer: "Standard cleaning in Del Mar typically ranges from $150-$350 based on home size, and deep cleaning ranges from $250-$550. Del Mar's premium finishes and larger homes are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Del Mar?", answer: "Standard cleaning in Del Mar typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Del Mar's premium finishes and larger homes are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Del Mar do you serve?", answer: "We serve all of Del Mar including the Village, Beach Colony, Del Mar Heights, and Via De La Valle — full coverage across the 92014 zip code." },
             { question: "Do you offer vacation rental cleaning in Del Mar?", answer: "Yes. We provide turnover cleaning for Del Mar vacation rentals with same-day turnovers, photo verification for remote owners, and premium attention to the salt, sand, and humidity that coastal properties face between every guest stay." },
             { question: "Are your Del Mar cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured. We use safe, proven all-purpose products on every clean, with specialized treatments for surfaces like marble, travertine, and hardwood available upon request." }
@@ -1059,7 +1059,7 @@ Metla serves all of Solana Beach — the Cedros corridor, Fletcher Cove area, So
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Solana Beach?", answer: "Standard cleaning in Solana Beach typically ranges from $130-$320 based on home size, and deep cleaning ranges from $220-$500. Eco-friendly, plant-based products are available on request. Contact us for a free estimate." },
+            { question: "How much does house cleaning cost in Solana Beach?", answer: "Standard cleaning in Solana Beach typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Eco-friendly, plant-based products are available on request. Contact us for a free estimate." },
             { question: "What areas of Solana Beach do you serve?", answer: "We serve all of Solana Beach including the Cedros Design District corridor, Fletcher Cove area, Solana Circle, and Lomas Santa Fe — full coverage across the 92075 zip code." },
             { question: "Do you offer vacation rental cleaning in Solana Beach?", answer: "Yes. We provide turnover cleaning for Solana Beach rentals, with plant-based products on request. Same-day turnovers, photo verification, and coastal-specific attention included." },
             { question: "Are your Solana Beach cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and eco-friendly, plant-based supplies are available on request." }
@@ -1093,7 +1093,7 @@ Metla serves Mt. Helix along with neighboring Grossmont and Calavo Gardens. We b
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost on Mt. Helix?", answer: "Standard cleaning on Mt. Helix typically ranges from $150-$400 based on home size and levels, and deep cleaning ranges from $250-$600. Multi-level hillside homes with custom materials are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost on Mt. Helix?", answer: "Standard cleaning on Mt. Helix typically ranges from $120-$300 based on home size and levels, and deep cleaning ranges from $200-$500. Multi-level hillside homes with custom materials are reflected in pricing. Contact us for a free personalized estimate." },
             { question: "What areas of Mt. Helix do you serve?", answer: "We serve the full Mt. Helix community along with neighboring Grossmont and Calavo Gardens — full coverage across the 91941 zip code." },
             { question: "Can you clean multi-level hillside homes?", answer: "Yes. Our teams are experienced with Mt. Helix's multi-level floor plans, steep driveways, and split-level entries. We plan each visit around the property's specific layout and carry portable equipment between levels for thorough coverage." },
             { question: "Are your Mt. Helix cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Mt. Helix team is experienced cleaning homes with imported stone, hand-selected hardwood, and specialty plaster. We use safe all-purpose products on every visit, with specialized surface treatments available upon request." }

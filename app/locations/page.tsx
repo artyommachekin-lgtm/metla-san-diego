@@ -11,7 +11,6 @@ import FAQBlock from '@/components/FAQBlock';
 const DOMAIN = 'metlahousecleaningsandiego.com';
 
 // "Areas served" FAQ: one array feeds both the visible block and the FAQPage data.
-// The cost question is held until prices are confirmed (12/1/2026).
 const LOCATIONS_FAQS: FAQItem[] = [
   {
     question: 'What areas does Metla House Cleaning serve in San Diego?',
@@ -20,6 +19,10 @@ const LOCATIONS_FAQS: FAQItem[] = [
   {
     question: 'Do you offer same-day house cleaning in San Diego?',
     answer: 'Yes! We offer same-day cleaning services throughout San Diego County, subject to availability. Call us early in the day for the best chance of same-day scheduling.',
+  },
+  {
+    question: 'How much does house cleaning cost in San Diego?',
+    answer: 'Pricing varies by service type and home size. Standard cleaning runs $120-$300 for most homes. Deep cleaning ranges from $200-$500. Request a quote online or call for a custom estimate.',
   },
 ];
 

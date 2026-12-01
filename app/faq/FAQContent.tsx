@@ -36,7 +36,7 @@ export default function FAQContent() {
       questions: [
         {
           question: "What does standard cleaning generally cost in San Diego?",
-          answer: "Standard cleaning in San Diego typically ranges from $120 to $200 depending on home size and condition. A 2-bedroom home averages $120-150, while a 3-4 bedroom home runs $150-200. We provide free, transparent quotes based on your specific needs and home layout."
+          answer: "Standard cleaning in San Diego typically ranges from $120 to $300 depending on home size and condition. Most homes fall between $150 and $250. We provide free, transparent quotes based on your specific needs and home layout."
         },
         {
           question: "How and when do I pay for service?",
