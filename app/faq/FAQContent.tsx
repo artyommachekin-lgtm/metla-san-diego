@@ -298,7 +298,7 @@ export default function FAQContent() {
           </h2>
           <p className="text-xl text-teal-100 mb-8 max-w-2xl mx-auto">
             We&apos;re happy to answer any questions about our San Diego cleaning services.
-            Get a free quote in 60 seconds or give us a call.
+            Request a free quote in 60 seconds or give us a call.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

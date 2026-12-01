@@ -5,7 +5,7 @@ import { SITE_CONFIG } from '@/src/config/site-config';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = `Request a Quote | ${COMPANY_NAME}`;
-const pageDescription = 'Get a free quote for professional house cleaning in San Diego. Book online in 60 seconds. No phone call required.';
+const pageDescription = 'Request a free quote for professional house cleaning in San Diego. The form takes 60 seconds and we call you back with your price.';
 
 export const metadata: Metadata = {
   title: pageTitle,
