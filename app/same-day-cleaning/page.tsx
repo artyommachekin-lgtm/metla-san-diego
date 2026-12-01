@@ -39,6 +39,7 @@ export const metadata: Metadata = {
   description: pageDescription,
   alternates: { canonical: '/same-day-cleaning' },
   openGraph: {
+    type: 'website',
     images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,

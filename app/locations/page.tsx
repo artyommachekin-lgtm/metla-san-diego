@@ -5,8 +5,23 @@ import { FOCUS_AREA_SLUGS } from '@/san-diego-locations';
 import { MapPin, CheckCircle, Phone, ArrowRight, Clock, Shield, Star, Users, Home } from 'lucide-react';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 import { isRecentCleansPublic } from '@/data/recent-cleans';
+import FAQSchema, { FAQItem } from '@/components/FAQSchema';
+import FAQBlock from '@/components/FAQBlock';
 
 const DOMAIN = 'metlahousecleaningsandiego.com';
+
+// "Areas served" FAQ: one array feeds both the visible block and the FAQPage data.
+// The cost question is held until prices are confirmed (12/1/2026).
+const LOCATIONS_FAQS: FAQItem[] = [
+  {
+    question: 'What areas does Metla House Cleaning serve in San Diego?',
+    answer: `We serve ${LOCATIONS.length}+ neighborhoods across San Diego County, including coastal areas like La Jolla and Pacific Beach, urban neighborhoods like Hillcrest and North Park, and suburban communities like Rancho Santa Fe, Poway, and Scripps Ranch.`,
+  },
+  {
+    question: 'Do you offer same-day house cleaning in San Diego?',
+    answer: 'Yes! We offer same-day cleaning services throughout San Diego County, subject to availability. Call us early in the day for the best chance of same-day scheduling.',
+  },
+];
 
 interface LocationsByType {
   [key: string]: typeof LOCATIONS;
@@ -20,6 +35,7 @@ export const metadata: Metadata = {
   description: pageDescription,
   alternates: { canonical: '/locations' },
   openGraph: {
+    type: 'website',
     images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
@@ -335,6 +351,16 @@ export default function LocationsPage() {
         </div>
       </section>
 
+      {/* FAQ (same array as the FAQPage data) */}
+      <FAQSchema faqs={LOCATIONS_FAQS} />
+      <section className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <FAQBlock heading="Frequently Asked Questions" faqs={LOCATIONS_FAQS} className="" />
+          </div>
+        </div>
+      </section>
+
       {/* Coverage Map CTA */}
       <section className="py-16 bg-teal-600 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
@@ -358,46 +384,13 @@ export default function LocationsPage() {
               href="/booking"
               className="inline-flex items-center justify-center bg-teal-700 hover:bg-teal-800 text-white font-bold px-8 py-4 rounded-lg transition-all border border-teal-500"
             >
-              Get an Instant Quote
+              Get a Free Quote
               <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* FAQ Schema for "Areas Served" Questions */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What areas does Metla House Cleaning serve in San Diego?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": `We serve ${LOCATIONS.length}+ neighborhoods across San Diego County, including coastal areas like La Jolla and Pacific Beach, urban neighborhoods like Hillcrest and North Park, and suburban communities like Rancho Santa Fe, Poway, and Scripps Ranch.`
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do you offer same-day house cleaning in San Diego?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes! We offer same-day cleaning services throughout San Diego County, subject to availability. Call us early in the day for the best chance of same-day scheduling."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How much does house cleaning cost in San Diego?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pricing varies by service type and home size. Standard cleaning starts around $120-$180 for typical homes. Deep cleaning ranges from $200-$400+. Get an instant quote online or call for a custom estimate."
-              }
-            }
-          ]
-        })
-      }} />
     </div>
   );
 }

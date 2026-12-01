@@ -41,6 +41,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     description,
     alternates: { canonical: `/service/${params.slug}` },
     openGraph: {
+      type: 'website',
       images: DEFAULT_OG_IMAGES,
       title,
       description,

@@ -193,36 +193,36 @@ const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug, recentC
                   {location.housingTypes && location.housingTypes.length > 0 && (
                     <div className="mb-6">
                       <h3 className="text-lg font-bold text-slate-900 mb-3">Property Types We Clean</h3>
-                      <div className="flex flex-wrap gap-2">
+                      <ul className="flex flex-wrap gap-2">
                         {location.housingTypes.map((type, i) => (
-                          <span key={i} className="px-3 py-1 bg-teal-50 text-teal-700 rounded-full text-sm">{type}</span>
+                          <li key={i} className="px-3 py-1 bg-teal-50 text-teal-700 rounded-full text-sm">{type}</li>
                         ))}
-                      </div>
+                      </ul>
                     </div>
                   )}
 
                   {location.landmarks && location.landmarks.length > 0 && (
                     <div className="mb-6">
                       <h3 className="text-lg font-bold text-slate-900 mb-3">Key Landmarks Near Our Service Routes</h3>
-                      <div className="grid grid-cols-2 md:grid-cols-3 gap-2">
+                      <ul className="grid grid-cols-2 md:grid-cols-3 gap-2">
                         {location.landmarks.map((landmark, i) => (
-                          <div key={i} className="flex items-center gap-2 text-slate-600 text-sm">
+                          <li key={i} className="flex items-center gap-2 text-slate-600 text-sm">
                             <MapPin className="w-4 h-4 text-teal-500 flex-shrink-0" />
                             {landmark}
-                          </div>
+                          </li>
                         ))}
-                      </div>
+                      </ul>
                     </div>
                   )}
 
                   {location.neighborhoods && location.neighborhoods.length > 0 && (
                     <div className="mb-6">
                       <h3 className="text-lg font-bold text-slate-900 mb-3">{location.name} Areas Served</h3>
-                      <div className="flex flex-wrap gap-2">
+                      <ul className="flex flex-wrap gap-2">
                         {location.neighborhoods.map((area, i) => (
-                          <span key={i} className="px-3 py-1 bg-slate-100 text-slate-700 rounded text-sm">{area}</span>
+                          <li key={i} className="px-3 py-1 bg-slate-100 text-slate-700 rounded text-sm">{area}</li>
                         ))}
-                      </div>
+                      </ul>
                     </div>
                   )}
 
@@ -329,6 +329,13 @@ const LocationPageContent: React.FC<LocationPageContentProps> = ({ slug, recentC
                   <Phone className="w-4 h-4 inline mr-2" />
                   {location.phone ? `Call ${location.name}: ${location.phone}` : 'Call Now'}
                 </a>
+
+                {location.address && (
+                  <p className="flex items-center justify-center gap-2 text-sm text-slate-600 mt-3">
+                    <MapPin className="w-4 h-4 text-teal-500 flex-shrink-0" />
+                    {`${location.address.street}, ${location.address.city}, ${location.address.state} ${location.address.zip}`}
+                  </p>
+                )}
 
                 <div className="mt-4">
                   <GoogleMap height="200" embedUrl={location.mapEmbedUrl} title={location.name ? `Metla House Cleaning - ${location.name}` : undefined} />

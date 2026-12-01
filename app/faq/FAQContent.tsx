@@ -236,13 +236,12 @@ export default function FAQContent() {
                               <ChevronDown className="w-5 h-5 text-slate-400 flex-shrink-0" />
                             )}
                           </button>
-                          {isOpen && (
-                            <div className="px-5 pb-5 bg-slate-50 border-t border-slate-100">
-                              <p className="text-slate-600 leading-relaxed pt-4">
-                                {faq.answer}
-                              </p>
-                            </div>
-                          )}
+                          {/* Answer always in the HTML (readable without JavaScript); collapsed with CSS until clicked. */}
+                          <div className={`px-5 pb-5 bg-slate-50 border-t border-slate-100${isOpen ? '' : ' hidden'}`}>
+                            <p className="text-slate-600 leading-relaxed pt-4">
+                              {faq.answer}
+                            </p>
+                          </div>
                         </div>
                       );
                     })}

@@ -1,6 +1,6 @@
 # Metla House Cleaning San Diego
 
-> Metla House Cleaning is a locally owned residential cleaning company serving San Diego County since 2022. We operate two Google Business Profiles — Main San Diego covering greater San Diego County, and a dedicated La Jolla profile serving the coastal community. We specialize in deep cleaning, recurring standard cleaning, vacation rental turnovers, move-in/move-out cleaning, and post-construction cleaning. Licensed, bonded and insured. 4.9-star rated across 240+ Google reviews.
+> Metla House Cleaning is a locally owned residential cleaning company serving San Diego County since 2022. We operate two Google Business Profiles — Main San Diego covering greater San Diego County, and a dedicated La Jolla profile serving the coastal community. We specialize in deep cleaning, recurring standard cleaning, vacation rental turnovers, move-in/move-out cleaning, and post-construction cleaning. Licensed, bonded and insured. 4.9-star rated across 280+ Google reviews.
 
 ## About
 
@@ -43,7 +43,7 @@ Metla serves 30+ neighborhoods across San Diego County, organized by zone:
 ## Key Pages
 
 - [Home](https://www.metlahousecleaningsandiego.com/): Service overview, trust signals, and quick booking entry point.
-- [Book a Cleaning](https://www.metlahousecleaningsandiego.com/booking): Online booking form with instant quote calculator.
+- [Book a Cleaning](https://www.metlahousecleaningsandiego.com/booking): Online form to request a quote; Metla calls back with the price.
 - [About Us](https://www.metlahousecleaningsandiego.com/about): Company story, team background, licensing and insurance details.
 - [All Services](https://www.metlahousecleaningsandiego.com/services): Complete service directory with descriptions and pricing guidance.
 - [All Locations](https://www.metlahousecleaningsandiego.com/locations): Directory of every neighborhood we serve with location-specific landing pages.

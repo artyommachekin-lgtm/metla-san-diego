@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   openGraph: {
+    type: 'website',
     images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,

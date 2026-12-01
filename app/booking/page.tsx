@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   description: pageDescription,
   alternates: { canonical: '/booking' },
   openGraph: {
+    type: 'website',
     images: DEFAULT_OG_IMAGES,
     title: pageTitle,
     description: pageDescription,
