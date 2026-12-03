@@ -22,7 +22,7 @@ const LOCATIONS_FAQS: FAQItem[] = [
   },
   {
     question: 'How much does house cleaning cost in San Diego?',
-    answer: 'Pricing varies by service type and home size. Standard cleaning runs $120-$300 for most homes. Deep cleaning ranges from $200-$500. Request a quote online or call for a custom estimate.',
+    answer: 'Standard cleaning runs $120-$300 for most homes, and deep cleaning ranges from $200-$500. The price depends on the service type and home size. Request a quote online or call for a custom estimate.',
   },
 ];
 
