@@ -54,9 +54,10 @@ const DeepCleaningCostPage: React.FC = () => {
     const pricingFactors = [
         { factor: "Home Condition", impact: "Priced with your quote", description: "Heavily soiled or previously neglected homes cost more" },
         { factor: "Number of Bathrooms", impact: "Priced with your quote", description: "Additional bathrooms add time and complexity" },
-        { factor: "Pets", impact: "Priced with your quote", description: "Pet hair, dander, and odor removal adds labor" },
+        { factor: "Pets", impact: "No pet fee", description: "Heavy pet hair, dander, and odor removal can add labor, which is reflected in your quote." },
         { factor: "Kitchen Appliances", impact: "Priced with your quote", description: "Inside oven or refrigerator cleaning (add-on services)" },
-        { factor: "Windows (interior)", impact: "Priced with your quote", description: "Detailed window cleaning beyond basic wipe-down" }
+        { factor: "Windows (interior)", impact: "Priced with your quote", description: "Detailed window cleaning beyond basic wipe-down" },
+        { factor: "Frequency Discount", impact: "Discount with your quote", description: "Recurring customers typically receive discounts" }
     ];
 
     const featuredLocations = LOCATIONS.slice(0, 6);
@@ -159,7 +160,7 @@ const DeepCleaningCostPage: React.FC = () => {
                         </div>
 
                         <p className="text-slate-500 text-sm">
-                            *Prices reflect 2026 San Diego market rates based on average home conditions. Actual quotes may vary.
+                            *Prices are approximate ranges for San Diego homes. Actual quotes may vary.
                         </p>
 
                         {/* What Affects Price */}
@@ -188,7 +189,7 @@ const DeepCleaningCostPage: React.FC = () => {
                         </div>
 
                         <p className="text-slate-600">
-                            Our relatively higher costs reflect San Diego's cost of living, labor market, and high demand for cleaning services. In neighborhoods like <Link href="/location/north-park" className="text-teal-700 font-medium hover:text-teal-800 underline">North Park</Link> and East County areas like <Link href="/blog/house-cleaning-la-mesa-guide" className="text-teal-700 font-medium hover:text-teal-800 underline">La Mesa</Link>, prices also tend to be higher than national averages.
+                            Deep cleaning prices in San Diego reflect the local cost of living, labor market, and demand for cleaning services, including in neighborhoods like <Link href="/location/north-park" className="text-teal-700 font-medium hover:text-teal-800 underline">North Park</Link> and East County areas like <Link href="/blog/house-cleaning-la-mesa-guide" className="text-teal-700 font-medium hover:text-teal-800 underline">La Mesa</Link>.
                         </p>
 
                         {/* What's Included */}
@@ -272,6 +273,10 @@ const DeepCleaningCostPage: React.FC = () => {
                             <li className="flex items-start gap-2">
                                 <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
                                 <span><strong>Get multiple quotes:</strong> Compare at least 3 companies. Beware quotes significantly below market—they often mean cutting corners.</span>
+                            </li>
+                            <li className="flex items-start gap-2">
+                                <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
+                                <span><strong>Ask about recurring discounts:</strong> Many companies offer a discount if you book recurring service after your deep clean.</span>
                             </li>
                             <li className="flex items-start gap-2">
                                 <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
