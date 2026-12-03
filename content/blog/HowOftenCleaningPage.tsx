@@ -35,7 +35,7 @@ const HowOftenCleaningPage: React.FC = () => {
                         </div>
                         <h1 className="text-3xl md:text-5xl font-serif font-bold mb-4">How Often Should You Get Your House Cleaned in San Diego?</h1>
                         <p className="text-xl text-slate-300 mb-4">Weekly, biweekly, or monthly? Here is how to pick the right recurring cleaning frequency for your household, budget, and lifestyle.</p>
-                        <div className="flex items-center gap-2 text-slate-500 text-sm">
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published March 11, 2026</span>
                             <span className="text-slate-600">&middot;</span>
