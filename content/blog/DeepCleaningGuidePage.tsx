@@ -89,7 +89,7 @@ const DeepCleaningGuidePage: React.FC = () => {
                 description="Learn how to deep clean your San Diego home like a professional. Our detailed guide covers coastal conditions considerations, room-by-room techniques, and expert tips."
                 slug="deep-cleaning-guide-san-diego"
                 datePublished="2024-01-15"
-                dateModified="2026-02-17"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -143,7 +143,7 @@ const DeepCleaningGuidePage: React.FC = () => {
                             <Calendar className="w-4 h-4" />
                             <span>Published January 15, 2024</span>
                             <span className="text-slate-600">&middot;</span>
-                            <span>Updated February 17, 2026</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

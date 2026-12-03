@@ -93,7 +93,7 @@ const ScrippsRanchQuarterlyGuidePage: React.FC = () => {
                 description="A season-by-season deep cleaning calendar for Scripps Ranch homes. Covers eucalyptus debris, fire season ash, Lake Miramar dust, and what to clean each quarter in the 92131."
                 slug="scripps-ranch-quarterly-cleaning-guide"
                 datePublished="2026-03-17"
-                dateModified="2026-03-17"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -144,6 +144,8 @@ const ScrippsRanchQuarterlyGuidePage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published March 17, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

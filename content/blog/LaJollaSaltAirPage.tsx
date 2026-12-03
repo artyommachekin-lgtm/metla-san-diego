@@ -92,7 +92,7 @@ const LaJollaSaltAirPage: React.FC = () => {
                 description="How salt air, sand tracking, and marine layer moisture affect La Jolla homes — and what professional house cleaning in San Diego addresses in coastal properties across Bird Rock, Shores, and the Village."
                 slug="salt-air-la-jolla-home-cleaning"
                 datePublished="2026-03-29"
-                dateModified="2026-03-29"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -143,6 +143,8 @@ const LaJollaSaltAirPage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published March 29, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

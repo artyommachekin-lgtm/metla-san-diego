@@ -69,7 +69,7 @@ const DeepCleaningCostPage: React.FC = () => {
                 description="Complete guide to deep cleaning prices in San Diego. See typical costs, factors that affect pricing, and how to get the best value."
                 slug="how-much-does-a-deep-house-cleaning-cost"
                 datePublished="2024-01-10"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -101,7 +101,7 @@ const DeepCleaningCostPage: React.FC = () => {
                             <Calendar className="w-4 h-4" />
                             <span>Published January 10, 2024</span>
                             <span className="text-slate-600">&middot;</span>
-                            <span>Updated November 20, 2026</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

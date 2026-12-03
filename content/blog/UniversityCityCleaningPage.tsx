@@ -67,7 +67,7 @@ const UniversityCityCleaningPage: React.FC = () => {
                 description="A University City homeowner's guide to house cleaning in San Diego. Covers canyon pollen, UTC construction dust, Santa Ana winds, ranch homes vs condos, and UCSD student housing turnover scheduling."
                 slug="university-city-house-cleaning-guide"
                 datePublished="2026-03-27"
-                dateModified="2026-03-27"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -98,6 +98,8 @@ const UniversityCityCleaningPage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published March 27, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

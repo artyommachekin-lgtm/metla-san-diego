@@ -93,7 +93,7 @@ function NorthParkEcoFriendlyCleaningPageInner() {
                 description="A practical guide to eco-friendly house cleaning in North Park (92104) — safer all-purpose products around kids and pets, fragrance-free options for sensitive households, and honest framing on what's standard versus request-only on heritage Craftsman surfaces."
                 slug="north-park-eco-friendly-cleaning"
                 datePublished="2026-05-23"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -146,6 +146,8 @@ function NorthParkEcoFriendlyCleaningPageInner() {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published May 23, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

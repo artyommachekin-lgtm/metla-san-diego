@@ -89,7 +89,7 @@ function LargeHomePowayPageInner() {
                 description="A practical house cleaning guide for large Poway homes — the time math for 2,500–4,500 sqft, multi-bathroom sequencing, room-by-room workflow, and the booking cadence for 4-to-6-bedroom homes."
                 slug="large-home-cleaning-poway"
                 datePublished="2026-05-09"
-                dateModified="2026-05-09"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -142,6 +142,8 @@ function LargeHomePowayPageInner() {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published May 9, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

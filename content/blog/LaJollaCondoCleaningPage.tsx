@@ -100,7 +100,7 @@ const LaJollaCondoCleaningPage: React.FC = () => {
                 description="A practical guide to apartment and condo cleaning in La Jolla — covering high-rise logistics, beachfront salt and sand challenges, compact layout strategies, UCSD turnover, and sub-neighborhood differences from Bird Rock to UTC."
                 slug="la-jolla-condo-cleaning-guide"
                 datePublished="2026-05-02"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -151,6 +151,8 @@ const LaJollaCondoCleaningPage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published May 2, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

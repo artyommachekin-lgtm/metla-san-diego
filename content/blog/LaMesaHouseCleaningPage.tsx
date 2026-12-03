@@ -61,7 +61,7 @@ const LaMesaHouseCleaningPage: React.FC = () => {
                 description="Everything you need to know about professional house cleaning in La Mesa, CA. Covers La Mesa Village, Grossmont, Lake Murray neighborhoods — plus East County cleaning challenges and tips."
                 slug="house-cleaning-la-mesa-guide"
                 datePublished="2026-02-25"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -92,6 +92,8 @@ const LaMesaHouseCleaningPage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published February 25, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

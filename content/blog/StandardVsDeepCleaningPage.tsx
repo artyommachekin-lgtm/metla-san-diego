@@ -57,7 +57,7 @@ const StandardVsDeepCleaningPage: React.FC = () => {
                 description="Compare standard and deep cleaning services in San Diego. Learn what each includes, pricing differences, and which option fits your home."
                 slug="standard-vs-deep-cleaning-san-diego"
                 datePublished="2026-03-11"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -89,6 +89,8 @@ const StandardVsDeepCleaningPage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published March 11, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                             <span className="text-slate-600">&middot;</span>
                             <span>8 min read</span>
                             <span className="text-slate-600">&middot;</span>

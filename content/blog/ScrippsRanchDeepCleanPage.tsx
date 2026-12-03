@@ -92,7 +92,7 @@ const ScrippsRanchDeepCleanPage: React.FC = () => {
                 description="Real before-and-after results from a professional deep clean in Scripps Ranch (92131). Room-by-room walkthrough covering master bedroom, marble bathroom vanity, jetted bathtub, and breakfast nook."
                 slug="deep-cleaning-scripps-ranch-before-after"
                 datePublished="2026-03-06"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -142,6 +142,8 @@ const ScrippsRanchDeepCleanPage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published March 6, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

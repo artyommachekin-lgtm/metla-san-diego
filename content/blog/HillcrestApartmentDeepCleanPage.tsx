@@ -96,7 +96,7 @@ function HillcrestApartmentDeepCleanPageInner() {
                 description="A practical deep cleaning guide for Hillcrest apartments — HOA quiet hours, century-old plaster and original hardwood, vintage tile, cast-iron radiators, and compact urban layout priorities."
                 slug="hillcrest-apartment-deep-cleaning"
                 datePublished="2026-04-29"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -149,6 +149,8 @@ function HillcrestApartmentDeepCleanPageInner() {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published April 29, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

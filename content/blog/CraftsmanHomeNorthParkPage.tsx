@@ -89,7 +89,7 @@ function CraftsmanHomeNorthParkPageInner() {
                 description="A practical house cleaning guide for North Park Craftsman bungalows — original Douglas fir floors, picture rails, built-in cabinetry, vintage bathroom tile, and the deep-vs-standard rhythm for 1900s–1920s heritage homes."
                 slug="craftsman-home-cleaning-north-park"
                 datePublished="2026-05-07"
-                dateModified="2026-05-07"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -140,6 +140,8 @@ function CraftsmanHomeNorthParkPageInner() {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published May 7, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

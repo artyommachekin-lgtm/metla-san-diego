@@ -93,7 +93,7 @@ function PowayWildfireSeasonPageInner() {
                 description="A practical house cleaning guide for Poway homes after wildfire ash and Santa Ana dust — a damp-first workflow that does not re-suspend fine ash, honest scope on what's interior-only, and a fire-season booking cadence for 92064."
                 slug="poway-wildfire-season-home-cleaning"
                 datePublished="2026-06-03"
-                dateModified="2026-06-03"
+                dateModified="2026-12-03"
                 authorName="Art Machekin"
                 authorType="Person"
                 authorJobTitle="Founder"
@@ -144,6 +144,8 @@ function PowayWildfireSeasonPageInner() {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published June 3, 2026</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>
