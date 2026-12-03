@@ -36,7 +36,7 @@ const UniversityCityCleaningPage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "How much does house cleaning cost in University City?",
-            answer: "Standard cleaning in University City typically ranges from $150 to $300, depending on your home's size and whether it's a ranch house or a modern condo. Deep cleaning runs $250 to $600. Smaller UTC condos near Costa Verde fall toward the lower end, while larger 1970s ranch homes near Doyle Park fall toward the higher end. We provide an exact quote before scheduling based on your home's square footage and condition."
+            answer: "Standard cleaning in University City typically ranges from $120 to $300, depending on your home's size. Deep cleaning runs $200 to $500. We provide an exact quote before scheduling based on your home's square footage and condition."
         },
         {
             question: "How often should University City homes be cleaned?",

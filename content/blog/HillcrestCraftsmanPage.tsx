@@ -35,7 +35,7 @@ const HillcrestCraftsmanPage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "What does house cleaning in Hillcrest cost?",
-            answer: "House cleaning in Hillcrest typically runs $150 to $320 for standard recurring service and $260 to $620 for a deep clean, depending on square footage and condition. Smaller Bankers Hill condos and Park West one-bedrooms fall toward the lower end. Larger Craftsman homes north of Robinson Avenue with original hardwood and multiple bathrooms fall toward the higher end. You receive an exact quote before we schedule based on your home's layout and current condition."
+            answer: "House cleaning in Hillcrest typically runs $120 to $300 for standard recurring service and $200 to $500 for a deep clean, depending on square footage and condition. You receive an exact quote before we schedule based on your home's layout and current condition."
         },
         {
             question: "Can you clean a 100-year-old Craftsman without damaging the original finishes?",
@@ -445,14 +445,14 @@ const HillcrestCraftsmanPage: React.FC = () => {
                             Cost and Scheduling in Hillcrest 92103
                         </h2>
                         <p className="text-slate-600">
-                            Hillcrest house cleaning pricing depends on square footage, number of bathrooms, and the current condition of the home. Standard cleaning typically runs $150 to $320. Deep cleaning typically runs $260 to $620. Add-ons like inside refrigerator, inside oven, interior windows, and grout scrubbing are priced separately.
+                            Hillcrest house cleaning pricing depends on square footage, number of bathrooms, and the current condition of the home. Standard cleaning typically runs $120 to $300. Deep cleaning typically runs $200 to $500. Add-ons like inside refrigerator, inside oven, interior windows, and grout scrubbing are priced separately.
                         </p>
                         <div className="space-y-3 my-6 not-prose">
                             <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg">
                                 <DollarSign className="w-5 h-5 text-teal-600 flex-shrink-0 mt-1" />
                                 <div>
                                     <h3 className="font-bold text-slate-900 text-sm">Typical Hillcrest pricing ranges</h3>
-                                    <p className="text-slate-600 text-sm">One-bedroom condo in Bankers Hill or Park West: standard $150-$200, deep $260-$380. Two-bedroom Craftsman near Robinson Avenue: standard $200-$260, deep $380-$490. Three-plus-bedroom Craftsman north of University Avenue: standard $260-$320, deep $490-$620.</p>
+                                    <p className="text-slate-600 text-sm">Most homes: standard $150-$250, deep $250-$450.</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg">

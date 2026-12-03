@@ -35,7 +35,7 @@ function NorthParkEcoFriendlyCleaningPageInner() {
     const faqs: FAQItem[] = [
         {
             question: "How much does eco-friendly house cleaning in North Park cost?",
-            answer: "Eco-friendly house cleaning in North Park typically runs $160 to $300 for a standard recurring service and $260 to $520 for a deep clean. Most North Park homes fall between 900 and 1,800 square feet. We use safe, tested all-purpose products on every visit. Eco-friendly products, pet-safe shampoos, plant-based stone polishes and fragrance-free swaps are available on request. We confirm pricing before scheduling."
+            answer: "Eco-friendly house cleaning in North Park typically runs $120 to $300 for a standard recurring service and $200 to $500 for a deep clean. We use safe, tested all-purpose products on every visit. Eco-friendly products, pet-safe shampoos, plant-based stone polishes and fragrance-free swaps are available on request. We confirm pricing before scheduling."
         },
         {
             question: "What's different about cleaning a North Park home with pets or kids?",

@@ -30,7 +30,7 @@ const StandardVsDeepCleaningPage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "How much does standard cleaning cost vs deep cleaning in San Diego?",
-            answer: "Standard cleaning for a typical 3-bedroom San Diego home runs $120\u2013$200 per visit. Deep cleaning starts at $250 and can reach $450+ for larger homes. The price difference reflects the extra time and detail involved."
+            answer: "Standard cleaning in San Diego runs $120\u2013$300 per visit. Deep cleaning runs $200\u2013$500. The price difference reflects the extra time and detail involved."
         },
         {
             question: "How often should I schedule standard cleaning?",
@@ -238,15 +238,15 @@ const StandardVsDeepCleaningPage: React.FC = () => {
                                         <td className="px-4 py-3 text-slate-600">Everything + baseboards, fans, blinds, door frames, walls</td>
                                     </tr>
                                     <tr className="hover:bg-slate-50">
-                                        <td className="px-4 py-3 font-medium text-slate-900">Starting price</td>
-                                        <td className="px-4 py-3 text-teal-700 font-bold">~$120–$200</td>
-                                        <td className="px-4 py-3 text-teal-700 font-bold">~$250–$450+</td>
+                                        <td className="px-4 py-3 font-medium text-slate-900">Price range</td>
+                                        <td className="px-4 py-3 text-teal-700 font-bold">~$120–$300</td>
+                                        <td className="px-4 py-3 text-teal-700 font-bold">~$200–$500</td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
                         <p className="text-slate-500 text-sm">
-                            *Prices are approximate ranges for a typical 3-bedroom San Diego home. Actual quotes vary based on home size and condition.
+                            *Prices are approximate ranges for San Diego homes. Actual quotes vary based on home size and condition.
                         </p>
 
                         {/* When to Choose Standard Cleaning */}

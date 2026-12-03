@@ -34,7 +34,7 @@ function UniversityCityCondoCleaningPageInner() {
     const faqs: FAQItem[] = [
         {
             question: "How much does deep cleaning a University City condo cost?",
-            answer: "Deep cleaning for a University City condo typically runs $220 to $450, depending on square footage, layout, and condition. Most UC condos in 92122 fall between 700 and 1,300 square feet and land in the $250 to $380 range. Units near Nobel Drive construction or long-vacant rentals with heavy dust buildup may price toward the higher end due to the extra time needed. We provide an exact quote before scheduling."
+            answer: "Deep cleaning in University City typically runs $200 to $500, with most homes between $250 and $450, depending on square footage, layout, and condition. Homes with heavy dust buildup may price toward the higher end due to the extra time needed. We provide an exact quote before scheduling."
         },
         {
             question: "What does a deep clean actually include in a UC condo?",
@@ -376,28 +376,14 @@ function UniversityCityCondoCleaningPageInner() {
                             Cost and Scheduling in University City
                         </h2>
                         <p className="text-slate-600">
-                            Deep cleaning a University City condo typically runs $220 to $450. Most UC units land in the $250 to $380 range. Pricing depends on square footage, condition, and add-ons.
+                            Deep cleaning in University City typically runs $200 to $500. Pricing depends on square footage, condition, and add-ons.
                         </p>
                         <div className="space-y-3 my-6 not-prose">
                             <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg">
                                 <DollarSign className="w-6 h-6 text-teal-600 flex-shrink-0 mt-1" />
                                 <div>
-                                    <h3 className="font-bold text-slate-900">Studio / 1-bedroom (under 800 sqft)</h3>
-                                    <p className="text-slate-600 text-sm">Typical range: $220 to $300. Common in UTC high-rises and older Costa Verde complexes. 3 to 4 hours with 1 to 2 cleaners.</p>
-                                </div>
-                            </div>
-                            <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg">
-                                <DollarSign className="w-6 h-6 text-blue-500 flex-shrink-0 mt-1" />
-                                <div>
-                                    <h3 className="font-bold text-slate-900">2-bedroom (800–1,200 sqft)</h3>
-                                    <p className="text-slate-600 text-sm">Typical range: $280 to $380. Most common UC condo size. 4 to 5 hours with 1 to 2 cleaners.</p>
-                                </div>
-                            </div>
-                            <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg">
-                                <DollarSign className="w-6 h-6 text-purple-500 flex-shrink-0 mt-1" />
-                                <div>
-                                    <h3 className="font-bold text-slate-900">Large 2-bed / 3-bedroom (1,200–1,600 sqft)</h3>
-                                    <p className="text-slate-600 text-sm">Typical range: $360 to $450. Found in newer UTC high-rises and South University City townhomes. 5 hours with 1 to 2 cleaners.</p>
+                                    <h3 className="font-bold text-slate-900">Most homes: $250 to $450</h3>
+                                    <p className="text-slate-600 text-sm">3 to 5 hours with 1 to 2 cleaners.</p>
                                 </div>
                             </div>
                         </div>

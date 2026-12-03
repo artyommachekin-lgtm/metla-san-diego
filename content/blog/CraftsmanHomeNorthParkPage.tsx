@@ -35,7 +35,7 @@ function CraftsmanHomeNorthParkPageInner() {
     const faqs: FAQItem[] = [
         {
             question: "How much does house cleaning in North Park cost for a Craftsman bungalow?",
-            answer: "House cleaning in North Park for a Craftsman bungalow typically runs $180 to $340 for standard recurring service and $280 to $560 for a deep clean. Most North Park bungalows fall between 900 and 1,800 square feet with 2 to 3 bedrooms. Homes near Switzer Canyon or along 30th Street with original Douglas fir floors, vintage tile bathrooms, and built-in cabinetry sometimes land toward the higher end because the detail work takes longer with gentler products. We confirm pricing before scheduling."
+            answer: "House cleaning in North Park typically runs $120 to $300 for standard recurring service and $200 to $500 for a deep clean. Homes with original Douglas fir floors, vintage tile bathrooms, and built-in cabinetry sometimes land toward the higher end because the detail work takes longer with gentler products. We confirm pricing before scheduling."
         },
         {
             question: "What makes a North Park Craftsman different from a newer home?",

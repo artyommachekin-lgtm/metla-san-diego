@@ -39,7 +39,7 @@ function PowayWildfireSeasonPageInner() {
         },
         {
             question: "How much does house cleaning in Poway cost after a fire-season dust event?",
-            answer: "A fire-season reset in Poway typically runs $220 to $480 for a standard recurring clean and $420 to $780 for a deep clean, depending on square footage, condition, and how much settled ash needs detail work. Ash and heavy-dust resets often price like a deep clean because the fine-particle dusting takes longer than a routine visit. Most Poway homes are larger than the regional median, which moves pricing toward the higher end. We confirm exact pricing before scheduling."
+            answer: "A fire-season reset in Poway typically runs $120 to $300 for a standard recurring clean and $200 to $500 for a deep clean, depending on square footage, condition, and how much settled ash needs detail work. Ash and heavy-dust resets often price like a deep clean because the fine-particle dusting takes longer than a routine visit. We confirm exact pricing before scheduling."
         },
         {
             question: "Should I dust or vacuum wildfire ash first?",

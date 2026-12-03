@@ -123,7 +123,7 @@ const StandardCleaningBenefitsPage: React.FC = () => {
                         <div className="quick-answer bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg mb-8 not-prose">
                             <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
                             <p className="text-slate-700">
-                                Regular <Link href="/service/standard-cleaning" className="text-teal-600 hover:text-teal-700 underline">standard cleaning</Link> in San Diego saves you 5+ hours per week, reduces allergens and bacteria, protects your home's surfaces from buildup damage, and costs $100-150 weekly — roughly what your time is worth doing it yourself.
+                                Regular <Link href="/service/standard-cleaning" className="text-teal-600 hover:text-teal-700 underline">standard cleaning</Link> in San Diego saves you 5+ hours per week, reduces allergens and bacteria, protects your home's surfaces from buildup damage, and costs $120-$300 per visit.
                             </p>
                         </div>
 
@@ -154,7 +154,7 @@ const StandardCleaningBenefitsPage: React.FC = () => {
                             The Real Cost of DIY Cleaning
                         </h2>
                         <p className="text-slate-600">
-                            When you factor in the value of your time, professional cleaning often makes financial sense. Consider this: if you earn $30/hour at work and spend 5 hours weekly cleaning, that's $150 worth of your time. Professional weekly cleaning for a typical San Diego home costs $100-150—meaning you break even while getting professional results and actual rest.
+                            When you factor in the value of your time, professional cleaning often makes financial sense. Consider this: if you earn $30/hour at work and spend 5 hours weekly cleaning, that's $150 worth of your time. Professional cleaning for a San Diego home costs $120-$300 per visit, and you get professional results and actual rest.
                         </p>
                         <p className="text-slate-600 mt-4">
                             Plus, professionals bring professional equipment and products that deliver deeper cleaning than most household supplies. They know which products work best on different surfaces, reducing the risk of damage to your finishes.

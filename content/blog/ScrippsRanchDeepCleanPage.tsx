@@ -34,7 +34,7 @@ const ScrippsRanchDeepCleanPage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "How much does deep cleaning cost in Scripps Ranch?",
-            answer: "Deep cleaning in Scripps Ranch typically ranges from $250 to $600 depending on home size and condition. Larger executive homes in Stonebridge Estates (4,000-6,000+ sq ft) fall toward the higher end, while semi-custom homes in Scripps Highlands (3,000-4,000 sq ft) are usually mid-range. Contact Metla for a free estimate based on your home's specifics."
+            answer: "Deep cleaning in Scripps Ranch typically ranges from $200 to $500 depending on home size and condition. Contact Metla for a free estimate based on your home's specifics."
         },
         {
             question: "What areas of Scripps Ranch do you serve?",
@@ -156,7 +156,7 @@ const ScrippsRanchDeepCleanPage: React.FC = () => {
                         <div className="quick-answer bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg mb-8 not-prose">
                             <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
                             <p className="text-slate-700">
-                                <strong>A professional deep clean of a Scripps Ranch home</strong> typically covers 3-5 rooms and takes 4-8 hours depending on square footage. This before-and-after walkthrough shows the results of a single-visit deep clean in <strong>Stonebridge Estates</strong> — master bedroom, bathroom vanity, bathtub area, and breakfast nook. Deep cleaning in the <strong>92131</strong> zip code ranges from $250 to $600.
+                                <strong>A professional deep clean of a Scripps Ranch home</strong> typically covers 3-5 rooms and takes 4-8 hours depending on square footage. This before-and-after walkthrough shows the results of a single-visit deep clean in <strong>Stonebridge Estates</strong> — master bedroom, bathroom vanity, bathtub area, and breakfast nook. Deep cleaning in the <strong>92131</strong> zip code ranges from $200 to $500.
                             </p>
                         </div>
 

@@ -50,7 +50,7 @@ const LaJollaSaltAirPage: React.FC = () => {
         },
         {
             question: "How much does house cleaning cost in La Jolla?",
-            answer: "Standard biweekly cleaning in La Jolla typically ranges from $150 to $350 per visit depending on home size and condition. Deep cleaning runs $250 to $600+. La Jolla homes often have larger square footage and premium materials that require additional time and care. We provide transparent quotes based on your home's specific layout and needs — no hidden charges."
+            answer: "Standard biweekly cleaning in La Jolla typically ranges from $120 to $300 per visit depending on home size and condition. Deep cleaning runs $200 to $500. Larger homes and premium materials require additional time and care. We provide transparent quotes based on your home's specific layout and needs — no hidden charges."
         },
         {
             question: "What cleaning products do you use in coastal homes?",

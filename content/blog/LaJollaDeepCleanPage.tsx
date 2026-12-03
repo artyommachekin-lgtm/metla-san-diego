@@ -36,7 +36,7 @@ const LaJollaDeepCleanPage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "How much does deep cleaning cost in La Jolla?",
-            answer: "Deep cleaning in La Jolla typically ranges from $250 to $600+ depending on home size, condition, and surface types. Homes with extensive natural stone or large square footage (common in the Muirlands and Shores) fall toward the higher end. Contact Metla for a free estimate based on your home's specifics."
+            answer: "Deep cleaning in La Jolla typically ranges from $200 to $500 depending on home size, condition, and surface types. Homes with extensive natural stone fall toward the higher end. Contact Metla for a free estimate based on your home's specifics."
         },
         {
             question: "How often should La Jolla homes be deep cleaned?",
@@ -167,7 +167,7 @@ const LaJollaDeepCleanPage: React.FC = () => {
                         <div className="quick-answer bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-xl my-8 not-prose">
                             <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
                             <p className="text-slate-700">
-                                <strong>Deep cleaning a La Jolla home</strong> means addressing salt corrosion on bathroom fixtures and door hardware, extracting sand from floors and crevices, removing marine layer mildew from bathrooms and closets, and cleaning the salt film that coats interior windows. Coastal homes in the <strong>92037</strong> zip code need deep cleaning at least <strong>quarterly</strong> — some neighborhoods like Bird Rock and La Jolla Shores benefit from every two months. Deep cleaning in La Jolla typically ranges from <strong>$250 to $600+</strong> depending on home size and condition.
+                                <strong>Deep cleaning a La Jolla home</strong> means addressing salt corrosion on bathroom fixtures and door hardware, extracting sand from floors and crevices, removing marine layer mildew from bathrooms and closets, and cleaning the salt film that coats interior windows. Coastal homes in the <strong>92037</strong> zip code need deep cleaning at least <strong>quarterly</strong> — some neighborhoods like Bird Rock and La Jolla Shores benefit from every two months. Deep cleaning in La Jolla typically ranges from <strong>$200 to $500</strong> depending on home size and condition.
                             </p>
                         </div>
 

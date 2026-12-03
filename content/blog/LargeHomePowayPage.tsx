@@ -39,7 +39,7 @@ function LargeHomePowayPageInner() {
         },
         {
             question: "How much does it cost to clean a large Poway home?",
-            answer: "Large Poway homes typically run $260 to $560 for standard recurring cleaning and $420 to $780 for a deep clean. Pricing is based on square footage, number of bathrooms, condition, and whether add-ons (inside oven, inside fridge, inside cabinets, interior windows) are requested. Old Poway homes with original features or Green Valley estates with extensive hard-floor surfaces sometimes price toward the higher end. We confirm exact pricing before scheduling."
+            answer: "Large Poway homes are priced with a custom quote. Pricing is based on square footage, number of bathrooms, condition, and add-ons."
         },
         {
             question: "How often should a large home in Poway be cleaned?",

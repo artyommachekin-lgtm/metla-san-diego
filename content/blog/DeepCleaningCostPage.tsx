@@ -13,8 +13,7 @@ import {
     DollarSign,
     Home,
     MapPin,
-    Calculator,
-    TrendingUp
+    Calculator
 } from 'lucide-react';
 import { COMPANY_NAME, PHONE_NUMBER, LOCATIONS } from '../../constants';
 import ArticleSchema from '../../components/ArticleSchema';
@@ -27,7 +26,7 @@ const DeepCleaningCostPage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "How much does deep cleaning cost in San Diego?",
-            answer: "Deep cleaning in San Diego typically costs $200-$400 for a standard 2-3 bedroom home. Prices range from $200-$300 for apartments, $300-$450 for single-family homes, and $400-$600+ for large homes over 3,000 sq ft. Factors include home size, condition, and specific services needed."
+            answer: "Deep cleaning in San Diego typically costs $200-$500 for most homes, with most deep cleans between $250 and $450. Factors include home size, condition, and specific services needed."
         },
         {
             question: "Is deep cleaning worth the cost?",
@@ -35,7 +34,7 @@ const DeepCleaningCostPage: React.FC = () => {
         },
         {
             question: "How much do house cleaners charge per hour in San Diego?",
-            answer: "San Diego house cleaners typically charge $35-$55 per hour per cleaner. However, most deep cleaning services quote flat rates based on home size and condition rather than hourly, which protects you from unexpected costs if the job takes longer."
+            answer: "We price by the job, not by the hour. Request a quote for your home."
         },
         {
             question: "Why is deep cleaning more expensive than regular cleaning?",
@@ -45,49 +44,19 @@ const DeepCleaningCostPage: React.FC = () => {
 
     const pricingTiers = [
         {
-            type: "Studio/1-Bedroom",
-            sqft: "Under 800 sq ft",
-            priceRange: "$150 - $250",
-            timeRange: "2-3 hours",
-            notes: "Typical San Diego condo or apartment"
-        },
-        {
-            type: "2-Bedroom",
-            sqft: "800-1,200 sq ft",
-            priceRange: "$200 - $300",
-            timeRange: "3-4 hours",
-            notes: "Standard apartment or small home"
-        },
-        {
-            type: "3-Bedroom",
-            sqft: "1,200-2,000 sq ft",
-            priceRange: "$300 - $400",
-            timeRange: "4-6 hours",
-            notes: "Typical single-family home"
-        },
-        {
-            type: "4-Bedroom",
-            sqft: "2,000-3,000 sq ft",
-            priceRange: "$400 - $500",
-            timeRange: "5-7 hours",
-            notes: "Larger family home"
-        },
-        {
-            type: "5+ Bedroom / Estate",
-            sqft: "3,000+ sq ft",
-            priceRange: "$500 - $800+",
-            timeRange: "6-10 hours",
-            notes: "Large homes, custom quotes"
+            type: "Deep cleaning",
+            mostHomes: "$250 - $450",
+            priceRange: "$200 - $500",
+            timeRange: "4-8 hours"
         }
     ];
 
     const pricingFactors = [
-        { factor: "Home Condition", impact: "Up to +50%", description: "Heavily soiled or previously neglected homes cost more" },
-        { factor: "Number of Bathrooms", impact: "+$25-50 each", description: "Additional bathrooms add time and complexity" },
-        { factor: "Pets", impact: "+10-20%", description: "Pet hair, dander, and odor removal adds labor" },
-        { factor: "Kitchen Appliances", impact: "+$20-50 each", description: "Inside oven or refrigerator cleaning (add-on services)" },
-        { factor: "Windows (interior)", impact: "+$5-10 each", description: "Detailed window cleaning beyond basic wipe-down" },
-        { factor: "Frequency Discount", impact: "-10-15%", description: "Recurring customers typically receive discounts" }
+        { factor: "Home Condition", impact: "Priced with your quote", description: "Heavily soiled or previously neglected homes cost more" },
+        { factor: "Number of Bathrooms", impact: "Priced with your quote", description: "Additional bathrooms add time and complexity" },
+        { factor: "Pets", impact: "Priced with your quote", description: "Pet hair, dander, and odor removal adds labor" },
+        { factor: "Kitchen Appliances", impact: "Priced with your quote", description: "Inside oven or refrigerator cleaning (add-on services)" },
+        { factor: "Windows (interior)", impact: "Priced with your quote", description: "Detailed window cleaning beyond basic wipe-down" }
     ];
 
     const featuredLocations = LOCATIONS.slice(0, 6);
@@ -96,7 +65,7 @@ const DeepCleaningCostPage: React.FC = () => {
         <div className="bg-white min-h-screen">
             <ArticleSchema
                 title="How Much Does Deep House Cleaning Cost in San Diego? (2026 Pricing Guide)"
-                description="Complete guide to deep cleaning prices in San Diego. See costs by home size, factors that affect pricing, and how to get the best value."
+                description="Complete guide to deep cleaning prices in San Diego. See typical costs, factors that affect pricing, and how to get the best value."
                 slug="how-much-does-a-deep-house-cleaning-cost"
                 datePublished="2024-01-10"
                 dateModified="2026-11-20"
@@ -146,7 +115,7 @@ const DeepCleaningCostPage: React.FC = () => {
                         <div className="quick-answer bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg mb-8 not-prose">
                             <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
                             <p className="text-slate-700">
-                                <strong>Deep cleaning in San Diego costs $200-$400</strong> for a typical 2-3 bedroom home. Studios and 1-bedrooms run $150-$250, while larger homes (4+ bedrooms) cost $400-$800+. Prices vary based on home condition, number of bathrooms, pets, and specific services requested. Most companies quote flat rates rather than hourly to protect you from unexpected costs.
+                                <strong>Deep cleaning in San Diego costs $200-$500</strong> for most homes, with most deep cleans between $250 and $450. Prices vary based on home condition, number of bathrooms, pets, and specific services requested. Most companies quote flat rates rather than hourly to protect you from unexpected costs.
                             </p>
                         </div>
 
@@ -163,15 +132,15 @@ const DeepCleaningCostPage: React.FC = () => {
 
                         {/* Pricing Table */}
                         <h2 className="text-2xl font-serif font-bold text-slate-900 mt-10 mb-4">
-                            San Diego Deep Cleaning Prices by Home Size
+                            San Diego Deep Cleaning Prices
                         </h2>
 
                         <div className="overflow-x-auto my-6 not-prose">
                             <table className="w-full bg-white border border-slate-200 rounded-xl overflow-hidden">
                                 <thead className="bg-slate-900 text-white">
                                     <tr>
-                                        <th className="px-4 py-3 text-left font-bold">Home Size</th>
-                                        <th className="px-4 py-3 text-left font-bold">Sq Ft</th>
+                                        <th className="px-4 py-3 text-left font-bold">Service</th>
+                                        <th className="px-4 py-3 text-left font-bold">Most Homes</th>
                                         <th className="px-4 py-3 text-left font-bold">Price Range</th>
                                         <th className="px-4 py-3 text-left font-bold">Time</th>
                                     </tr>
@@ -180,7 +149,7 @@ const DeepCleaningCostPage: React.FC = () => {
                                     {pricingTiers.map((tier, idx) => (
                                         <tr key={idx} className="hover:bg-slate-50">
                                             <td className="px-4 py-3 font-medium text-slate-900">{tier.type}</td>
-                                            <td className="px-4 py-3 text-slate-600">{tier.sqft}</td>
+                                            <td className="px-4 py-3 text-slate-600">{tier.mostHomes}</td>
                                             <td className="px-4 py-3 text-teal-600 font-bold">{tier.priceRange}</td>
                                             <td className="px-4 py-3 text-slate-600">{tier.timeRange}</td>
                                         </tr>
@@ -218,33 +187,8 @@ const DeepCleaningCostPage: React.FC = () => {
                             ))}
                         </div>
 
-                        {/* San Diego Market Context */}
-                        <h2 className="text-2xl font-serif font-bold text-slate-900 mt-10 mb-4">
-                            San Diego Cleaning Costs vs. Other Cities
-                        </h2>
                         <p className="text-slate-600">
-                            San Diego's cleaning costs fall in the middle-to-upper range for major California cities:
-                        </p>
-
-                        <div className="bg-slate-50 p-6 rounded-xl my-6 not-prose">
-                            <div className="flex items-center gap-3 mb-4">
-                                <TrendingUp className="w-6 h-6 text-teal-600" />
-                                <h3 className="font-bold text-slate-900">Deep Cleaning Market Comparison</h3>
-                            </div>
-                            <ul className="space-y-2 text-slate-600">
-                                <li className="flex justify-between"><span>San Francisco Bay Area</span><span className="font-bold">$350-$550</span></li>
-                                <li className="flex justify-between"><span>Los Angeles</span><span className="font-bold">$250-$450</span></li>
-                                <li className="flex justify-between text-teal-600"><span><strong>San Diego</strong></span><span className="font-bold">$200-$400</span></li>
-                                <li className="flex justify-between"><span>Sacramento</span><span className="font-bold">$175-$350</span></li>
-                                <li className="flex justify-between"><span>Phoenix</span><span className="font-bold">$150-$300</span></li>
-                            </ul>
-                            <p className="text-slate-500 text-sm mt-4">
-                                *Ranges represent typical costs for a 3-bedroom home in average condition.
-                            </p>
-                        </div>
-
-                        <p className="text-slate-600">
-                            Our relatively higher costs reflect San Diego's cost of living, labor market, and high demand for cleaning services -- especially in beach communities and affluent neighborhoods like La Jolla, Coronado, and Rancho Santa Fe. Even in more affordable neighborhoods like <Link href="/location/north-park" className="text-teal-700 font-medium hover:text-teal-800 underline">North Park</Link> or East County areas like <Link href="/blog/house-cleaning-la-mesa-guide" className="text-teal-700 font-medium hover:text-teal-800 underline">La Mesa</Link>, prices tend to be higher than national averages.
+                            Our relatively higher costs reflect San Diego's cost of living, labor market, and high demand for cleaning services. In neighborhoods like <Link href="/location/north-park" className="text-teal-700 font-medium hover:text-teal-800 underline">North Park</Link> and East County areas like <Link href="/blog/house-cleaning-la-mesa-guide" className="text-teal-700 font-medium hover:text-teal-800 underline">La Mesa</Link>, prices also tend to be higher than national averages.
                         </p>
 
                         {/* What's Included */}
@@ -294,27 +238,27 @@ const DeepCleaningCostPage: React.FC = () => {
                                 <ul className="space-y-2 text-slate-600 text-sm">
                                     <li className="flex items-start gap-2">
                                         <DollarSign className="w-4 h-4 text-teal-500 flex-shrink-0 mt-0.5" />
-                                        Inside oven cleaning ($20-40)
+                                        Inside oven cleaning (priced with your quote)
                                     </li>
                                     <li className="flex items-start gap-2">
                                         <DollarSign className="w-4 h-4 text-teal-500 flex-shrink-0 mt-0.5" />
-                                        Inside refrigerator ($20-50)
+                                        Inside refrigerator (priced with your quote)
                                     </li>
                                     <li className="flex items-start gap-2">
                                         <DollarSign className="w-4 h-4 text-teal-500 flex-shrink-0 mt-0.5" />
-                                        Interior windows ($5-10 each)
+                                        Interior windows (priced with your quote)
                                     </li>
                                     <li className="flex items-start gap-2">
                                         <DollarSign className="w-4 h-4 text-teal-500 flex-shrink-0 mt-0.5" />
-                                        Inside cabinets/closets ($25-50)
+                                        Inside cabinets/closets (priced with your quote)
                                     </li>
                                     <li className="flex items-start gap-2">
                                         <DollarSign className="w-4 h-4 text-teal-500 flex-shrink-0 mt-0.5" />
-                                        Wall washing ($50-100)
+                                        Wall washing (priced with your quote)
                                     </li>
                                     <li className="flex items-start gap-2">
                                         <DollarSign className="w-4 h-4 text-teal-500 flex-shrink-0 mt-0.5" />
-                                        Garage cleaning ($75-150)
+                                        Garage cleaning (priced with your quote)
                                     </li>
                                 </ul>
                             </div>
@@ -328,10 +272,6 @@ const DeepCleaningCostPage: React.FC = () => {
                             <li className="flex items-start gap-2">
                                 <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
                                 <span><strong>Get multiple quotes:</strong> Compare at least 3 companies. Beware quotes significantly below market—they often mean cutting corners.</span>
-                            </li>
-                            <li className="flex items-start gap-2">
-                                <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
-                                <span><strong>Ask about recurring discounts:</strong> Many companies offer 10-15% off if you book recurring service after your deep clean.</span>
                             </li>
                             <li className="flex items-start gap-2">
                                 <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />

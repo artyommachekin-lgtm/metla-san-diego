@@ -33,7 +33,7 @@ const PostConstructionChecklistPage: React.FC = () => {
         },
         {
             question: "How much does post-construction cleaning cost in San Diego?",
-            answer: "Post-construction cleaning in San Diego typically costs $0.15-$0.35 per square foot, or $300-$700 for a standard home. Major renovations or new builds may run $500-$1,000+. The price depends on project scope, debris level, and whether it's rough clean, final clean, or touch-up."
+            answer: "Post-construction cleaning in San Diego is quoted after photos or a walkthrough. The price depends on project scope, debris level, and whether it's rough clean, final clean, or touch-up."
         },
         {
             question: "Can you clean construction dust yourself?",

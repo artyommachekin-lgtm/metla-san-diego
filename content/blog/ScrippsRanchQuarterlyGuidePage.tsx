@@ -51,7 +51,7 @@ const ScrippsRanchQuarterlyGuidePage: React.FC = () => {
         },
         {
             question: "How much does quarterly deep cleaning cost in Scripps Ranch?",
-            answer: "Deep cleaning in Scripps Ranch typically ranges from $250 to $600 per visit depending on home size and condition. A 2,000 sq ft home falls toward the lower end, while executive homes in Stonebridge Estates at 5,000+ sq ft are at the higher end. Some homeowners set up recurring quarterly service for consistent scheduling and pricing."
+            answer: "Deep cleaning in Scripps Ranch typically ranges from $200 to $500 per visit depending on home size and condition. Some homeowners set up recurring quarterly service for consistent scheduling and pricing."
         },
         {
             question: "Is quarterly cleaning enough between deep cleans?",

@@ -32,7 +32,7 @@ const MoveOutChecklistPage: React.FC = () => {
         },
         {
             question: "How much does move-out cleaning cost in San Diego?",
-            answer: "Professional move-out cleaning in San Diego typically ranges from $200-$400 for apartments and $350-$600 for houses, depending on size and condition. This is usually less than what landlords deduct for cleaning."
+            answer: "Professional move-out cleaning in San Diego typically ranges from $250-$500, depending on size and condition."
         },
         {
             question: "How far in advance should I schedule move-out cleaning?",
@@ -212,7 +212,7 @@ const MoveOutChecklistPage: React.FC = () => {
                         <div className="quick-answer bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg mb-8 not-prose">
                             <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
                             <p className="text-slate-700">
-                                A thorough move-out cleaning in San Diego covers the kitchen (inside appliances, cabinets), bathrooms (grout, fixtures), all floors, walls, and windows. Budget 6-8 hours for DIY or $200-400 for <Link href="/service/move-in-out-cleaning" className="text-teal-600 hover:text-teal-700 underline">professional move-out cleaning</Link>. Start with the kitchen, work room by room, and finish with floors.
+                                A thorough move-out cleaning in San Diego covers the kitchen (inside appliances, cabinets), bathrooms (grout, fixtures), all floors, walls, and windows. Budget 6-8 hours for DIY or $250-500 for <Link href="/service/move-in-out-cleaning" className="text-teal-600 hover:text-teal-700 underline">professional move-out cleaning</Link>. Start with the kitchen, work room by room, and finish with floors.
                             </p>
                         </div>
 
@@ -238,7 +238,7 @@ const MoveOutChecklistPage: React.FC = () => {
                             </div>
                             <div className="bg-teal-50 p-4 rounded-xl text-center">
                                 <Sparkles className="w-8 h-8 text-teal-600 mx-auto mb-2" />
-                                <div className="text-2xl font-bold text-slate-900">$200-400</div>
+                                <div className="text-2xl font-bold text-slate-900">$250-500</div>
                                 <div className="text-sm text-slate-600">Pro cleaning cost</div>
                             </div>
                         </div>

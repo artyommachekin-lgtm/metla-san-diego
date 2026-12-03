@@ -34,7 +34,7 @@ function HillcrestApartmentDeepCleanPageInner() {
     const faqs: FAQItem[] = [
         {
             question: "How much does a Hillcrest apartment deep clean cost?",
-            answer: "Deep cleaning a Hillcrest apartment typically runs $200 to $380, depending on square footage, layout, and condition. Most Hillcrest apartments fall between 500 and 1,000 square feet and land in the $220 to $320 range. Older buildings on Sixth Avenue or Park Boulevard with original hardwood and vintage tile sometimes price toward the higher end because of the gentler products and detail work involved. We confirm pricing before scheduling."
+            answer: "Deep cleaning in Hillcrest typically runs $200 to $500, with most homes between $250 and $450, depending on square footage, layout, and condition. Original hardwood and vintage tile sometimes price toward the higher end because of the gentler products and detail work involved. We confirm pricing before scheduling."
         },
         {
             question: "What's different about cleaning an apartment vs a house in Hillcrest?",

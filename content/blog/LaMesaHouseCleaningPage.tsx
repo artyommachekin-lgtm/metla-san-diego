@@ -28,7 +28,7 @@ const LaMesaHouseCleaningPage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "How much does house cleaning cost in La Mesa?",
-            answer: "Standard house cleaning in La Mesa typically ranges from $120–$300 depending on the size of your home, and deep cleaning ranges from $200–$500. Older Village homes with detailed woodwork or larger Lake Murray properties may fall toward the higher end. Contact Metla for a free personalized estimate."
+            answer: "Standard house cleaning in La Mesa typically ranges from $120–$300 depending on the size of your home, and deep cleaning ranges from $200–$500. Homes with detailed woodwork may fall toward the higher end. Contact Metla for a free personalized estimate."
         },
         {
             question: "What areas of La Mesa do you clean?",

@@ -38,7 +38,7 @@ const LaJollaCondoCleaningPage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "How much does apartment cleaning cost in La Jolla?",
-            answer: "Standard cleaning for a La Jolla condo or apartment typically ranges from $130 to $250 per visit, depending on square footage, layout, and condition. Most La Jolla condos fall between 800 and 1,400 square feet. Deep cleaning runs $220 to $450. Beachfront units with heavier salt and sand buildup may fall toward the higher end due to additional time needed. We provide an exact quote based on your unit's specifics before scheduling."
+            answer: "Standard cleaning in La Jolla typically ranges from $120 to $300 per visit, depending on square footage, layout, and condition. Deep cleaning runs $200 to $500. Homes with heavier salt and sand buildup may fall toward the higher end due to additional time needed. We provide an exact quote based on your home's specifics before scheduling."
         },
         {
             question: "Do you work with La Jolla condo building access requirements?",
