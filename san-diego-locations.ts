@@ -1095,7 +1095,7 @@ Metla serves Mt. Helix along with neighboring Grossmont and Calavo Gardens. We b
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost on Mt. Helix?", answer: "Standard cleaning in Mt. Helix runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
+            { question: "How much does house cleaning cost on Mt. Helix?", answer: "Standard cleaning on Mt. Helix runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Mt. Helix do you serve?", answer: "We serve the full Mt. Helix community along with neighboring Grossmont and Calavo Gardens — full coverage across the 91941 zip code." },
             { question: "Can you clean multi-level hillside homes?", answer: "Yes. Our teams are experienced with Mt. Helix's multi-level floor plans, steep driveways, and split-level entries. We plan each visit around the property's specific layout and carry portable equipment between levels for thorough coverage." },
             { question: "Are your Mt. Helix cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Mt. Helix team is experienced cleaning homes with imported stone, hand-selected hardwood, and specialty plaster. We use safe all-purpose products on every visit, with specialized surface treatments available upon request." }
