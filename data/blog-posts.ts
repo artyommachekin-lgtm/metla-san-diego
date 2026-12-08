@@ -192,7 +192,7 @@ export const BLOG_POSTS: BlogPost[] = [
         slug: 'how-much-does-a-deep-house-cleaning-cost',
         metaTitle: "Deep House Cleaning Cost in San Diego | Metla",
         title: 'How Much Does a Deep House Cleaning Cost in San Diego?',
-        excerpt: 'Deep cleaning in San Diego runs $200–$500. See exactly what drives pricing — home size, condition, add-ons — and request a quote in 60 seconds.',
+        excerpt: 'Deep cleaning in San Diego costs $200-$500; most homes $250-$450. Metla prices by the job, not the hour. Request a quote in 60 seconds.',
         category: 'Pricing',
         readTime: '7 min read',
         datePublished: '2024-02-02',

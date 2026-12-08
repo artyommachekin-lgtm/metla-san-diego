@@ -14,9 +14,11 @@ export const LOCATIONS: Location[] = [
         slug: "la-jolla",
         type: "Coastal",
         description: "Premium house cleaning for La Jolla's oceanfront estates and village homes.",
-        metaDescription: "5-star house cleaning in La Jolla, from Bird Rock to The Shores, for homes that live with salt air and sand. Licensed, bonded and insured.",
+        metaDescription: "House cleaning in La Jolla, Bird Rock to the Shores: standard $120-$300, deep $200-$500, priced by the job. Licensed, bonded and insured.",
         tagline: "Where coastal elegance meets thorough cleanliness.",
-        detailedContent: `You moved to La Jolla for Sunday brunch overlooking the Cove, evening walks along the Shores, and an address where Torrey Pines is your backyard and the Birch Aquarium is a quick family trip. Spend your weekends kayaking at the Sea Caves or shopping in the Village — not polishing salt residue off marble countertops and vacuuming beach sand from under the furniture.
+        detailedContent: `Metla House Cleaning cleans homes, condos and vacation rentals across La Jolla, from Bird Rock and Windansea to the Village, Muirlands and La Jolla Shores. Standard cleaning runs $120 to $300 and deep cleaning $200 to $500, priced by the job, not by the hour. Request a quote in 60 seconds and we call you back with your price.
+
+You moved to La Jolla for Sunday brunch overlooking the Cove, evening walks along the Shores, and an address where Torrey Pines is your backyard and the Birch Aquarium is a quick family trip. Spend your weekends kayaking at the Sea Caves or shopping in the Village — not polishing salt residue off marble countertops and vacuuming beach sand from under the furniture.
 
 La Jolla stretches from Bird Rock at the south through the charming Village core, up to La Jolla Farms and La Jolla Shores at the north, with UCSD and the I-5 at La Jolla Village Drive defining the eastern edge. Homes feature premium finishes — marble, travertine, custom woodwork, and high-end fixtures — from Bird Rock's mid-century builds to Muirlands' secluded estates and Windansea's surf cottages.
 
@@ -36,7 +38,7 @@ Metla serves all of La Jolla — Bird Rock, the Village, Muirlands, Shores, Farm
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in La Jolla?", answer: "Standard cleaning in La Jolla typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. La Jolla's premium finishes and larger homes are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in La Jolla?", answer: "Standard cleaning in La Jolla runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of La Jolla do you serve?", answer: "We serve all of La Jolla including Bird Rock, La Jolla Shores, La Jolla Village, Muirlands, La Jolla Farms, and Windansea — full coverage across the 92037 and 92038 zip codes." },
             { question: "Do you offer vacation rental cleaning in La Jolla?", answer: "Yes. We provide turnover cleaning for La Jolla vacation rentals including same-day turnovers, photo verification for remote owners, and coastal-specific attention to salt film, sand, and humidity between every guest stay." },
             { question: "Are your La Jolla cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured. We use safe, proven all-purpose products on every clean, with specialized treatments for surfaces like marble and hardwood available upon request." }
@@ -189,7 +191,7 @@ Metla serves the full island — Coronado Village, the Cays, Silver Strand, and 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Coronado?", answer: "Standard cleaning in Coronado typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Coronado's premium finishes and larger properties are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Coronado?", answer: "Standard cleaning in Coronado runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Coronado do you serve?", answer: "We serve the entire island — Coronado Village, Coronado Cays, Silver Strand, and Coronado Shores. Full coverage across the 92118 zip code." },
             { question: "Do you offer vacation rental cleaning in Coronado?", answer: "Yes. We provide turnover cleaning for Coronado vacation rentals with same-day turnovers, photo verification for remote owners, and white-glove attention to the salt, sand, and humidity challenges that island properties face between every guest stay." },
             { question: "Are your Coronado cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured. We use safe, proven all-purpose products on every clean, with specialized treatments for surfaces like marble and hardwood available upon request." }
@@ -223,7 +225,7 @@ Metla serves all of Mission Hills including Middletown, Reynard Village, and the
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Mission Hills?", answer: "Standard cleaning in Mission Hills typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Mission Hills' historic homes and larger properties are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Mission Hills?", answer: "Standard cleaning in Mission Hills runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Mission Hills do you serve?", answer: "We serve all of Mission Hills including Middletown, Reynard Village, the Hillside community, and the Bankers Hill border — full coverage across the 92103 and 92110 zip codes." },
             { question: "Do you work with condo buildings in Mission Hills?", answer: "Yes. While Mission Hills is known for historic single-family homes, we also serve modern condos and multi-unit properties throughout the neighborhood. Our teams handle building access protocols and adapt to both vintage and contemporary finishes." },
             { question: "Are your Mission Hills cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured. We use safe, proven all-purpose products on every clean — and our teams are experienced cleaning homes with original hardwood, Talavera tile, and plaster walls common in Mission Hills." }
@@ -431,7 +433,7 @@ Metla serves all of Bonita including Sunnyside, Bonita Long Canyon, and Central 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Bonita?", answer: "Standard cleaning in Bonita typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Bonita's larger floor plans are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Bonita?", answer: "Standard cleaning in Bonita runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Bonita do you serve?", answer: "We serve all of Bonita including Sunnyside, Bonita Long Canyon, Central Bonita, and the Sweetwater area — full coverage across the 91902 zip code." },
             { question: "Do you clean homes with horse properties in Bonita?", answer: "Yes. We work with Bonita homeowners who have equestrian facilities. We manage the transition zones between outdoor areas and interior living spaces, focusing on entryway floors and high-traffic areas where rural debris tracks inside." },
             { question: "Are your Bonita cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Bonita team is experienced with the larger semi-rural properties and diverse surface materials common throughout the 91902 zip code." }
@@ -504,7 +506,7 @@ Metla serves all of Poway from the historic core through Green Valley, Heritage 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Poway?", answer: "Standard cleaning in Poway typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Poway's larger estate homes are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Poway?", answer: "Standard cleaning in Poway runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Poway do you serve?", answer: "We serve all of Poway including Green Valley, Heritage Estates, Old Coach Estates, Rancho Arbolitos, High Valley, and the historic core — full coverage across the 92064 zip code." },
             { question: "Can you clean larger estate homes in Poway?", answer: "Yes. We send teams sized for properties up to 8,000+ square feet. We plan each visit around the property's specific layout and square footage — cathedral ceilings, vaulted spaces, and large floor plans are all part of our regular service. For specialized surface treatments on custom stone or imported hardwood, just let us know when booking." },
             { question: "Are your Poway cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Poway team is experienced with estate-level properties and North Inland environmental challenges. We use safe, proven all-purpose products on every clean, with specialized surface treatments available upon request." }
@@ -538,7 +540,7 @@ Metla serves all of Scripps Ranch including Stonebridge Estates, Old Scripps Ran
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Scripps Ranch?", answer: "Standard cleaning in Scripps Ranch typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Scripps Ranch's larger executive homes are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Scripps Ranch?", answer: "Standard cleaning in Scripps Ranch runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Scripps Ranch do you serve?", answer: "We serve all of Scripps Ranch including Stonebridge Estates, Old Scripps Ranch, the Villages, and Scripps Highlands — full coverage across the 92131 zip code." },
             { question: "How do you handle eucalyptus debris in Scripps Ranch homes?", answer: "We treat entryway and transition floors with appropriate cleaners that cut through eucalyptus oils, then detail all surfaces where bark, leaves, and seed debris accumulate. We adjust our approach seasonally based on what the trees are producing." },
             { question: "Are your Scripps Ranch cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Scripps Ranch team is experienced with the executive-level homes and unique eucalyptus and fire-season challenges throughout the 92131 zip code." }
@@ -640,7 +642,7 @@ Metla serves all Eastlake neighborhoods including Eastlake Woods, Rolling Hills 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Eastlake?", answer: "Standard cleaning in Eastlake typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Eastlake's larger floor plans are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Eastlake?", answer: "Standard cleaning in Eastlake runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Eastlake do you serve?", answer: "We serve all Eastlake neighborhoods including Eastlake Woods, Rolling Hills Ranch, Eastlake Greens, and Eastlake Vistas — full coverage across the 91914 and 91915 zip codes." },
             { question: "Do you handle gated community access in Eastlake?", answer: "Yes. Our teams are experienced with Eastlake's gated entry procedures, HOA parking requirements, and community-specific logistics. We coordinate access in advance so cleaning happens on schedule." },
             { question: "Are your Eastlake cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Eastlake team is experienced with the premium finishes — natural stone, frameless glass, custom cabinetry — common in South Bay's most desirable community." }
@@ -813,7 +815,7 @@ Metla serves all of Granite Hills including Singing Hills, Vista Grande, and sur
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Granite Hills?", answer: "Standard cleaning in Granite Hills typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Granite Hills' larger estate properties are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Granite Hills?", answer: "Standard cleaning in Granite Hills runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Granite Hills do you serve?", answer: "We serve all of Granite Hills including Singing Hills, Vista Grande, and surrounding unincorporated areas east of El Cajon — full coverage across the 92019 zip code." },
             { question: "Do you handle large estate homes in Granite Hills?", answer: "Yes. We send teams sized for Granite Hills' 3,500 to 6,000+ square foot estates and allocate the time these properties require. Deep cleaning is our most popular service for estate-scale homes — learn more on our deep cleaning page." },
             { question: "Are your Granite Hills cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Granite Hills team is experienced cleaning estate-level homes with custom finishes and premium stone. We use safe, proven all-purpose products on every clean, with specialized surface treatments available upon request." }
@@ -953,7 +955,7 @@ Metla considers South Escondido a core territory. We serve Felicita, San Pasqual
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Escondido?", answer: "Standard cleaning in Escondido typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Escondido's larger estate properties are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Escondido?", answer: "Standard cleaning in Escondido runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Escondido do you serve?", answer: "We serve Felicita, San Pasqual Valley, South Escondido, Kit Carson, and the Lake Hodges corridor — full coverage across the 92025 and 92029 zip codes." },
             { question: "Do you actually service Escondido regularly?", answer: "Yes. Metla considers South Escondido a core territory, not a peripheral add-on. We plan routes for consistent, on-time arrival and send experienced teams who understand estate-level cleaning. We deliver the same quality our coastal clients receive." },
             { question: "Are your Escondido cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Escondido team is experienced cleaning estate-level homes with imported stone, custom hardwood, and premium fixtures. We use safe, proven all-purpose products on every clean, with specialized surface treatments available upon request." }
@@ -987,7 +989,7 @@ Metla serves La Presa along with neighboring Spring Valley and the Jamacha Road 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in La Presa?", answer: "Standard cleaning in La Presa typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. La Presa's larger lots and ranch-style floor plans are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in La Presa?", answer: "Standard cleaning in La Presa runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of La Presa do you serve?", answer: "We serve all of La Presa along with Spring Valley, the Jamacha corridor, and the Sweetwater area — full coverage across the 91977 zip code." },
             { question: "Do you handle large-lot homes in La Presa?", answer: "Yes. La Presa's generous lots and ranch-style floor plans often mean more square footage and more outdoor-to-indoor contamination. We send teams sized for these properties and focus on the entryways and transition areas where tracked-in dust accumulates fastest." },
             { question: "Are your La Presa cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our La Presa team is experienced with East County's heavy dust conditions and the mixed-era finishes common in Sweetwater corridor homes." }
@@ -1023,7 +1025,7 @@ Metla serves all of Del Mar — the Village, Beach Colony, Del Mar Heights, and 
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost in Del Mar?", answer: "Standard cleaning in Del Mar typically ranges from $120-$300 based on home size, and deep cleaning ranges from $200-$500. Del Mar's premium finishes and larger homes are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost in Del Mar?", answer: "Standard cleaning in Del Mar runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Del Mar do you serve?", answer: "We serve all of Del Mar including the Village, Beach Colony, Del Mar Heights, and Via De La Valle — full coverage across the 92014 zip code." },
             { question: "Do you offer vacation rental cleaning in Del Mar?", answer: "Yes. We provide turnover cleaning for Del Mar vacation rentals with same-day turnovers, photo verification for remote owners, and premium attention to the salt, sand, and humidity that coastal properties face between every guest stay." },
             { question: "Are your Del Mar cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured. We use safe, proven all-purpose products on every clean, with specialized treatments for surfaces like marble, travertine, and hardwood available upon request." }
@@ -1093,7 +1095,7 @@ Metla serves Mt. Helix along with neighboring Grossmont and Calavo Gardens. We b
             }
         ],
         faqs: [
-            { question: "How much does house cleaning cost on Mt. Helix?", answer: "Standard cleaning on Mt. Helix typically ranges from $120-$300 based on home size and levels, and deep cleaning ranges from $200-$500. Multi-level hillside homes with custom materials are reflected in pricing. Contact us for a free personalized estimate." },
+            { question: "How much does house cleaning cost on Mt. Helix?", answer: "Standard cleaning in Mt. Helix runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across San Diego. We price by the job, not by the hour. Request a quote and we call you back with your price." },
             { question: "What areas of Mt. Helix do you serve?", answer: "We serve the full Mt. Helix community along with neighboring Grossmont and Calavo Gardens — full coverage across the 91941 zip code." },
             { question: "Can you clean multi-level hillside homes?", answer: "Yes. Our teams are experienced with Mt. Helix's multi-level floor plans, steep driveways, and split-level entries. We plan each visit around the property's specific layout and carry portable equipment between levels for thorough coverage." },
             { question: "Are your Mt. Helix cleaners insured?", answer: "Yes. Metla is licensed, bonded and insured, and our Mt. Helix team is experienced cleaning homes with imported stone, hand-selected hardwood, and specialty plaster. We use safe all-purpose products on every visit, with specialized surface treatments available upon request." }
